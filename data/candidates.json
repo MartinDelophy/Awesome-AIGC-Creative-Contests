@@ -788,7 +788,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
     "source_tier": "official-page",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -803,7 +803,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
     "source_tier": "official-page",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -844,7 +844,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
     "source_tier": "official-page",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:prize",
@@ -858,7 +858,7 @@
     "discovered_url": "https://tts.gsa.gov/challenges/find-active-challenge/",
     "source_tier": "official-page",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -872,7 +872,7 @@
     "discovered_url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
     "source_tier": "trusted-platform",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:黑客松",
@@ -886,7 +886,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
     "source_tier": "official-page",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "match_reason": [
       "title:challenge",
