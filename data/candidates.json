@@ -872,7 +872,7 @@
     "discovered_url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
     "source_tier": "trusted-platform",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "new",
     "match_reason": [
       "title:黑客松",
@@ -891,6 +891,20 @@
     "match_reason": [
       "title:challenge",
       "url:/prize"
+    ]
+  },
+  {
+    "id": "modelscope-events-88142a1ea589bedc",
+    "source_id": "modelscope-events",
+    "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+    "discovered_url": "https://modelscope.cn/events/463/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "new",
+    "match_reason": [
+      "title:大赛",
+      "url:/events/"
     ]
   },
   {
