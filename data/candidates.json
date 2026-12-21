@@ -788,7 +788,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
     "source_tier": "official-page",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -803,7 +803,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
     "source_tier": "official-page",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -844,7 +844,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
     "source_tier": "official-page",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "new",
     "match_reason": [
       "title:prize",
@@ -858,7 +858,7 @@
     "discovered_url": "https://tts.gsa.gov/challenges/find-active-challenge/",
     "source_tier": "official-page",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -886,7 +886,7 @@
     "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
     "source_tier": "official-page",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "new",
     "match_reason": [
       "title:challenge",
@@ -904,6 +904,20 @@
     "status": "new",
     "match_reason": [
       "title:大赛",
+      "url:/events/"
+    ]
+  },
+  {
+    "id": "modelscope-events-71a9a3d18e61ac2b",
+    "source_id": "modelscope-events",
+    "title": "VentureD黑客松2027上海站正式开启招募！",
+    "discovered_url": "https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "new",
+    "match_reason": [
+      "title:黑客松",
       "url:/events/"
     ]
   },
