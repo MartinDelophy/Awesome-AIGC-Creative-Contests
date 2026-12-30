@@ -212,7 +212,7 @@ class ExtractorTests(unittest.TestCase):
         )
 
 
-from contest_fixtures import sample_opportunity
+from tests.contest_fixtures import sample_opportunity
 
 
 class CandidateTests(unittest.TestCase):
