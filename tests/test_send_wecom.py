@@ -15,7 +15,7 @@ assert SPEC.loader
 SPEC.loader.exec_module(send_wecom)
 
 
-from contest_fixtures import sample_contest
+from tests.contest_fixtures import sample_contest
 
 
 class FakeResponse:

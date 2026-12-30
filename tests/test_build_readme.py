@@ -13,7 +13,7 @@ assert SPEC.loader
 SPEC.loader.exec_module(build_readme)
 
 
-from contest_fixtures import sample_contest
+from tests.contest_fixtures import sample_contest
 
 
 class BuildReadmeTests(unittest.TestCase):

@@ -13,7 +13,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 import build_readme  # noqa: E402
 import validate_opportunities  # noqa: E402
-from contest_fixtures import sample_contest, sample_opportunity
+from tests.contest_fixtures import sample_contest, sample_opportunity
 
 
 class OpportunityDatasetTests(unittest.TestCase):
