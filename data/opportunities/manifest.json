@@ -1,7 +1,7 @@
 {
   "$schema": "./manifest.schema.json",
   "version": 1,
-  "updated_on": "2026-09-03",
+  "updated_on": "2026-12-30",
   "default_core_path": "../contests.json",
   "datasets": [
     {

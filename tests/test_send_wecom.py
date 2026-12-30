@@ -15,6 +15,9 @@ assert SPEC.loader
 SPEC.loader.exec_module(send_wecom)
 
 
+from contest_fixtures import sample_contest
+
+
 class FakeResponse:
     def __init__(self, payload):
         self.payload = payload
@@ -31,7 +34,15 @@ class FakeResponse:
 
 class SendWecomTests(unittest.TestCase):
     def setUp(self):
-        self.contests = send_wecom.load_contests()
+        self.contests = []
+        for index in range(10):
+            contest = sample_contest()
+            contest["id"] = f"example-{index}"
+            contest["title"] = f"示例 AI 电影节 {index}"
+            contest["official_url"] = f"https://example.org/contest/{index}"
+            contest["start_date"] = "2026-08-01"
+            contest["eligibility"] += "；" + "原创新作品与完整说明材料" * 8
+            self.contests.append(contest)
         self.today = date(2026, 8, 26)
 
     def test_digest_contains_requested_contest_fields(self):
