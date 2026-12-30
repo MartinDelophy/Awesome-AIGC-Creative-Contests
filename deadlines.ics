@@ -6,134 +6,163 @@ METHOD:PUBLISH
 X-WR-CALNAME:AIGC Creative Contest Deadlines
 X-WR-CALDESC:Current deadlines from Awesome AIGC Creative Contests
 BEGIN:VEVENT
-UID:ai-song-contest-bangkok-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-SUMMARY:Deadline: AI Song Contest 2026 — Bangkok
-DESCRIPTION:Human–AI co-created songs up to 4 minutes\; prompt-only gener
- ation without human post-production is ineligible\nTime zone: AoE (UTC−1
- 2)\nFee: Free\nPrize: US$1\,000 plus a trip to the Bangkok award show
-URL:https://www.aisongcontest.com/join
+UID:slapjam-ai-4-2026@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Slapjam #4 AI Game Jam
+DESCRIPTION:Solo creators\, teams or AI agents\; build a new AI-assisted ga
+ me within the 48-hour jam on the theme 10 Seconds\; mobile portrait touch-
+ friendly HTML5\, playable on itch.io\nTime zone: UTC\, 15:00\nFee: Free\nP
+ rize: US$500 cash pool\; US$150 first place\, US$125 theme award
+URL:https://itch.io/jam/slapjam-ai-4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:next-art-ai-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:Deadline: AI ART AWARD — NEXT ART AI 2026
-DESCRIPTION:Open to all professions\, nationalities\, and ages\; AI image a
- nd AI video categories\nTime zone: Korea Standard Time\, 23:59\nFee: See o
- fficial guidelines\nPrize: KRW 21\,000\,000 total prize pool
-URL:https://next-art-ai.com/en/apply/overview
+UID:jiangsu-fire-safety-aigc-2026@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: First Jiangsu Fire Safety AIGC Short Video Competition
+DESCRIPTION:Individuals\, teams or organizations\; unpublished original 15 
+ sec–2 min fire-safety videos or 3–10 episode series\; AI labeling\; Ch
+ inese subtitles for other languages\; open as of Dec 10 notice\nTime zone:
+  Time zone not stated\; December 31 at 24:00\, email receipt controls\nFee
+ : Free\nPrize: Cash awards (amounts not stated)\, certificates\, trophies 
+ and medals
+URL:https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.ht
+ ml
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:on-art-ai-film-festival-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:Deadline: On Art AI Film Festival 2026
-DESCRIPTION:Films completed after January 1\, 2025 in which AI plays a key 
- role\; non-English and non-Polish films need English subtitles\nTime zone:
-  Not stated on the official site\nFee: Paid via FilmFreeway\; varies by ca
- tegory and deadline stage\nPrize: Diplomas in six categories\; no cash or 
- material prizes
-URL:https://filmfreeway.com/OnAI
+UID:omni-tokyo-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: OMNI International AI Film Festival Tokyo 2027
+DESCRIPTION:Individuals or teams of any nationality and age\; guardian cons
+ ent for minors\; 1–10 min short/animation or 30 sec ±1 sec commercial\;
+  disclose generative AI use\; 50% Kling only for special award\nTime zone:
+  JST\, 16:59:59 (Dec 31 23:59:59 PST\; opening date per FilmFreeway)\nFee:
+  Free\nPrize: Over JPY 500\,000 total\; JPY 100\,000 each for short/animat
+ ion and JPY 50\,000 commercial
+URL:https://www.omnitokyo.com/2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gento-toronto-ai-film-festival-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:Deadline: GenTO: Toronto AI Film Festival 2026
-DESCRIPTION:AI-assisted\, hybrid\, or traditionally made short films\, show
- case films\, music videos\, and ads\; non-English films need English subti
- tles\nTime zone: Not stated on the official site\nFee: Regular US$30 / stu
- dent US$25\; late US$40 / student US$35\nPrize: Festival recognition and p
- artner prizes\; some categories may include mentorship or technology credi
- ts
-URL:https://filmfreeway.com/GenTOAIFilmFestival
+UID:indian-pixels-ai-film-2026-27@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Indian Pixels AI Film Festival 2026–27
+DESCRIPTION:India residents\, 18+ or minors with guardian consent\; new 1
+ –3 min film made mostly with AI on Stories of India\; up to three films\
+ ; disclose tools\nTime zone: IST\, 23:59 (UTC+5:30)\nFee: Free\; platform 
+ award has separate tool requirement\nPrize: INR 230\,000 total cash\; INR 
+ 100\,000 best film\; INR 50\,000 platform award
+URL:https://www.indianpixels.com/ai-film-festival
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cuc-aigc-visualization-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:Deadline: First 2026 AIGC and Visualization Creation Competition
-DESCRIPTION:Institutional and individual divisions\; individual division in
- cludes university students and adults\nTime zone: China Standard Time\; ex
- act time not stated\nFee: Free\nPrize: Certificates and commemorative gift
- s
-URL:https://aigc.capt.cn/
+UID:twilio-voice-ai-hackathon-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Twilio Voice AI Hackathon
+DESCRIPTION:Individuals of local age of majority\, teams or organizations\;
+  excluded jurisdictions include Brazil and Quebec\; build a live voice AI 
+ agent or NPC using required Twilio tools\; public open-source repo\, demo 
+ and testable call\nTime zone: PST\, 17:00 (UTC−8)\nFee: Free entry\; lim
+ ited trial and optional credits\, build costs separate\nPrize: US$30\,000 
+ cash total\; US$7\,500 first prize in each track
+URL:https://twilio.devpost.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ai-filmfest-athens-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:Deadline: AI Filmfest Athens 2026 — Myths Meet Machine
-DESCRIPTION:Fully AI-generated short films of 3–15 minutes\; no live-acti
- on hybrids\; non-English films require English subtitles\nTime zone: Not s
- tated on the official site\nFee: €30 through September 3 / €45 final d
- eadline\nPrize: Four competitive awards of €1\,000 each
-URL:https://www.aifilmfestathens.gr/en
+UID:slapjam-ai-5-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Slapjam #5 AI Game Jam
+DESCRIPTION:Solo creators\, teams or AI agents\; build a new AI-assisted ga
+ me during the 48-hour jam\; theme at start\; mobile portrait touch-friendl
+ y HTML5\, playable on itch.io\nTime zone: UTC\, 15:00\nFee: Free (organize
+ r's monthly jam FAQ)\nPrize: US$500 cash pool\; US$150 first place\, US$12
+ 5 theme award
+URL:https://itch.io/jam/slapjam-ai-5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aigc-global-competition-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Deadline: AIGC Global Competition 2026
-DESCRIPTION:Age-group divisions from Primary 4 through an adult open divisi
- on\; themes and durations vary\nTime zone: Not stated on the official site
- \nFee: Paid\; see registration page\nPrize: HK$120\,000 total prize pool
-URL:https://www.aigcglobal.com.cn/
+UID:in-silico-awards-fiction-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: The In Silico Awards 2027 — Human + Machine Fiction
+DESCRIPTION:Worldwide\; named human author responsible for AI-assisted work
+ \; short fiction up to 10\,000 words\, longform 10\,001–180\,000\; autho
+ r statement and process dossier\; guardian consent for youth citation\nTim
+ e zone: PST\, 23:59 (UTC−8)\nFee: US$45 short fiction\; US$125 longform\
+ ; waiver applications available\nPrize: Grand\, category and special honor
+ s\; prize amounts announced after submissions close
+URL:https://insilicoawards.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:disrupt-ai-film-festival-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Deadline: Disrupt AI Film Festival (DAIFF 2026)
-DESCRIPTION:Generative AI must be used for visuals\, audio\, effects\, or a
- nimation\; entrants must describe their creative process\nTime zone: Not s
- tated on the official site\nFee: Via FilmFreeway\; see submission page\nPr
- ize: Grand Prix and category awards\; amounts not stated
-URL:https://www.daiff.com.au/
+UID:rain-film-festival-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: +RAIN Film Festival 2027
+DESCRIPTION:Adults worldwide\, solo or groups\; produced after Jan 1\, 2025
+ \; significant generative AI contribution with process disclosure\; Englis
+ h subtitles\; no music videos\, trailers or advertising\nTime zone: CET (U
+ TC+1)\, 23:59\nFee: Free\nPrize: €1\,500 Best International Film\; €1\
+ ,000 Catalonia award\; €150 selected-film screening fee (gross)
+URL:https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wechat-mini-program-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Deadline: 2026 WeChat Mini Program Development Competition
-DESCRIPTION:Open regardless of education or profession\; teams of 1–3\; e
- ntries must be original published mini programs\, not mini games\nTime zon
- e: China Standard Time\; see submission page for exact time\nFee: Free\nPr
- ize: CNY 490\,000 total\; CNY 100\,000 first prize
-URL:https://watcha.cn/activities/activity-74
+UID:ai-film-festival-nz-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Deadline: AI Film Festival New Zealand 2027
+DESCRIPTION:Worldwide filmmakers\; Open 16+ and under-16 Rangatahi division
+ s\; up to 20 min\; English subtitles\, disclose generative tools and human
+  credits\; rights clearance\; no premiere requirement\nTime zone: Not stat
+ ed on official site\nFee: Open: NZ$20 through Dec 31\, NZ$35 through Feb 1
+ 4\, NZ$50 final\; under-16 free\nPrize: Open Best AI Film NZ$5\,000\; trop
+ hies and partner awards
+URL:https://aiffnz.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aima-london-2026@awesome-aigc-creative-contests
-DTSTAMP:20260826T000000Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Deadline: AIMA — AI Movie Awards London 2026
-DESCRIPTION:Accepts AI film\, motion art\, image art\, advertising\, and mu
- sic\; scripts and text must be in English or include a translation\nTime z
- one: Not stated on the official site\nFee: Paid and non-refundable\; see t
- he official submission page\nPrize: Trophies and certificates by category\
- ; selected shorts may opt into a distribution and revenue-sharing offer
-URL:https://www.aimovieawards.org/
+UID:aigc-asia-university-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: 2027 Global University AIGC Creative Competition: Histori
+ c Buildings
+DESCRIPTION:University students or graduates within three years worldwide\;
+  solo or teams of 2–5\; posters or 30 sec–3 min film\; core generation
+  via MiniMax on Zopia\; priority registration open\nTime zone: China Stand
+ ard Time\, 23:59:59\nFee: Free\nPrize: HK$20\,000 gold prize in each poste
+ r and film track\; silver\, bronze and merit awards
+URL:https://www.aigcasia.org/events/world-university-aigc-2027?lang=zh-CN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runway-ai-festival-film-2027@awesome-aigc-creative-contests
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Runway AI Festival 2027 — Film Track
+DESCRIPTION:Adults 18+ or higher local age of majority\; individuals or tea
+ ms\; 3–10 min narrative featuring AI-generated video\; disclose AI techn
+ iques\; Runway\, YouTube or Vimeo links\; film track only\nTime zone: East
+ ern time\, 11:59:59 (EDT\, UTC−4)\nFee: Free\nPrize: Film Grand Prix US$
+ 50\,000 + 1\,000\,000 Runway credits\; other placement awards
+URL:https://aif.runwayml.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

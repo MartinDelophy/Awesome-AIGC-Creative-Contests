@@ -1,6 +1,7 @@
 import importlib.util
 import json
 import unittest
+import tempfile
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
@@ -211,13 +212,18 @@ class ExtractorTests(unittest.TestCase):
         )
 
 
+from contest_fixtures import sample_opportunity
+
+
 class CandidateTests(unittest.TestCase):
     def test_opt_in_shards_are_loaded_only_for_publication_deduplication(self):
-        opportunities = collect_sources.load_opt_in_opportunities()
-        self.assertEqual(
-            {item["id"] for item in opportunities},
-            {"arc-white-box-estimation-2026", "nasa-orbital-clarity-challenge-2026"},
-        )
+        published = sample_opportunity()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "manifest.json").write_text(json.dumps({"datasets": [{"path": "global.json"}]}), encoding="utf-8")
+            (path / "global.json").write_text(json.dumps([published]), encoding="utf-8")
+            opportunities = collect_sources.load_opt_in_opportunities(path / "manifest.json")
+        self.assertEqual(opportunities, [published])
 
         source = source_fixture()
         published = opportunities[0]

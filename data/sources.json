@@ -682,5 +682,50 @@
     "cadence_hours": 24,
     "enabled": false,
     "collector": { "type": "manual" }
+  },
+  {
+    "id": "hkust-ai-music-festival",
+    "name": "香港科技大学 AI 音乐节",
+    "url": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL",
+      "CN"
+    ],
+    "industries": [
+      "music-audio",
+      "ai-ml"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方征集及规则；不自动采集。"
+  },
+  {
+    "id": "file-art-technology-festival",
+    "name": "FILE Festival — Art and Technology",
+    "url": "https://file.org.br/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL",
+      "BR"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio",
+      "games",
+      "design"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方征集及规则；不自动采集。"
   }
 ]

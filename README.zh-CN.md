@@ -4,11 +4,11 @@
 
 > 持续更新的国内外 AIGC 创作比赛清单：视频、图像、音频、写作与 AI 应用。
 
-![Contests](https://img.shields.io/badge/active-10-2ea44f) ![Last verified](https://img.shields.io/badge/verified-2026-08-26-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+![Contests](https://img.shields.io/badge/active-11-2ea44f) ![Last verified](https://img.shields.io/badge/verified-2026-12-30-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
 错过比赛往往不是能力问题，而是信息没有在正确的时间出现。本项目由“已核验 AIGC 核心清单”和“来源发现管线”组成。核心清单只保留仍可报名或已经官宣、即将开放的 AIGC 机会；更广泛的机会放在独立的可选数据集中。截止条目由自动任务移除，仍可通过 Git 历史查阅。
 
-**数据核验日期：2026-08-26。** 截止时间、参赛资格和授权条款可能临时调整，提交前请再次阅读官方规则。
+**数据核验日期：2026-12-30。** 截止时间、参赛资格和授权条款可能临时调整，提交前请再次阅读官方规则。
 
 ## 订阅截止提醒
 
@@ -19,9 +19,9 @@ RSS 和 ICS 只由 AIGC 核心数据生成；核心清单更新后，订阅内�
 
 ## 来源覆盖
 
-- 已登记 **52 个来源**，包括国内及海外政府部门、主办方、协会、赛事平台和仅用于发现线索的聚合入口。
+- 已登记 **54 个来源**，包括国内及海外政府部门、主办方、协会、赛事平台和仅用于发现线索的聚合入口。
 - 首批有 **5 个来源进入低频自动采集试运行**；遇到 robots 限制、验证码、纯客户端渲染或无法识别开放状态的来源，会保持人工核验，直到有合规的专用适配器。
-- [`data/candidates.json`](data/candidates.json) 中有 **18 条待核验候选**。候选在官方页面、规则和截止时间通过核验前，不会进入网站公开清单、RSS 或日历。
+- [`data/candidates.json`](data/candidates.json) 中有 **66 条待核验候选**。候选在官方页面、规则和截止时间通过核验前，不会进入网站公开清单、RSS 或日历。
 
 来源注册表位于 [`data/sources.json`](data/sources.json)。定时发现任务只检查已启用的公开来源，并与正式赛事及历史候选去重，同时保留人工审核状态。
 
@@ -40,20 +40,22 @@ RSS 和 ICS 只由 AIGC 核心数据生成；核心清单更新后，订阅内�
 
 | 状态 | 截止时间 | 类别 | 赛事与要求 | 地区 / 资格 | 奖励 / 费用 |
 |---|---|---|---|---|---|
-| 🟢 报名中 | 2026-09-27<br><sub>AoE（UTC−12）</sub> | 🎵 音频 | **[AI Song Contest 2026 — Bangkok](https://www.aisongcontest.com/join)**<br><sub>人类与 AI 共创歌曲，最长 4 分钟；仅靠提示词生成、无人类后期参与的作品不合格 · [规则](https://www.aisongcontest.com/join)</sub> | 泰国 / 全球开放 | US$1,000 + 曼谷颁奖礼行程<br><sub>费用：免费</sub> |
-| 🟢 报名中 | 2026-09-30<br><sub>韩国时间 23:59</sub> | 🖼️ 图像<br>🎬 视频 | **[AI ART AWARD — NEXT ART AI 2026](https://next-art-ai.com/en/apply/overview)**<br><sub>不限职业、国籍与年龄；AI 图像与 AI 视频两类 · [规则](https://next-art-ai.com/en/apply/overview)</sub> | 韩国 / 全球开放 | 总奖金 KRW 21,000,000<br><sub>费用：以官方细则为准</sub> |
-| 🟢 报名中 | 2026-09-30<br><sub>官网未注明</sub> | 🎬 视频 | **[On Art AI Film Festival 2026](https://filmfreeway.com/OnAI)**<br><sub>2025 年 1 月 1 日后完成、AI 发挥关键作用的影片；非英语或波兰语作品需英文字幕 · [规则](https://filmfreeway.com/OnAI)</sub> | 波兰 / 全球开放 | 六个单元颁发获奖证书，无现金或实物奖金<br><sub>费用：通过 FilmFreeway 收费，金额依单元与阶段而定</sub> |
-| 🟢 报名中 | 2026-10-01<br><sub>官网未注明</sub> | 🎬 视频 | **[GenTO：Toronto AI Film Festival 2026](https://filmfreeway.com/GenTOAIFilmFestival)**<br><sub>接受 AI 辅助、混合或传统方式制作的短片、展示片、音乐视频与广告；非英语作品需英文字幕 · [规则](https://filmfreeway.com/GenTOAIFilmFestival)</sub> | 加拿大 / 全球开放 | 官方荣誉、合作方奖励；部分单元可能提供辅导与技术积分<br><sub>费用：常规 US$30 / 学生 US$25；逾期 US$40 / 学生 US$35</sub> |
-| 🟢 报名中 | 2026-10-11<br><sub>北京时间（具体时刻以官网为准）</sub> | ✍️ 文字<br>🖼️ 图像<br>🎬 视频<br>🎵 音频<br>🧩 应用 | **[首届（2026）AIGC 与可视化创作大赛](https://aigc.capt.cn/)**<br><sub>机构组与个人组；个人组含大学生组、成人组 · [规则](https://www.cuc.edu.cn/_t86/2026/0811/c1761a273225/page.htm)</sub> | 中国 | 证书及纪念品<br><sub>费用：免费</sub> |
-| 🟢 报名中 | 2026-10-15<br><sub>官网未注明</sub> | 🎬 视频<br>🎵 音频 | **[AI Filmfest Athens 2026 — Myths Meet Machine](https://www.aifilmfestathens.gr/en)**<br><sub>3–15 分钟全 AI 生成短片；不接受实拍混合作品；非英语片需英文字幕 · [规则](https://www.aifilmfestathens.gr/en)</sub> | 希腊 / 全球开放 | 四个竞赛奖项各 €1,000<br><sub>费用：€30（9 月 3 日前）/ €45（最终截止）</sub> |
-| 🟢 报名中 | 2026-10-16<br><sub>官网未注明</sub> | 🎬 视频 | **[AIGC 国际大赛 2026](https://www.aigcglobal.com.cn/)**<br><sub>小学四年级至成人公开组；按年龄分组，主题与时长各异 · [规则](https://www.aigcglobal.com.cn/?a=index&c=Lists&m=home&tid=1)</sub> | 中国香港 / 全球开放 | 总奖金 HK$120,000<br><sub>费用：收费，金额以报名页为准</sub> |
-| 🟢 报名中 | 2026-10-16<br><sub>官网未注明</sub> | 🎬 视频<br>🎵 音频 | **[Disrupt AI Film Festival（DAIFF 2026）](https://www.daiff.com.au/)**<br><sub>作品须以生成式 AI 制作视觉、音频、特效或动画，并提交创作过程说明 · [规则](https://www.daiff.com.au/)</sub> | 澳大利亚 / 全球开放 | Grand Prix 及分类奖；金额以官网为准<br><sub>费用：通过 FilmFreeway，以提交页为准</sub> |
-| 🟢 报名中 | 2026-10-17<br><sub>北京时间（具体时刻以报名页为准）</sub> | 🧩 应用 | **[2026 微信小程序开发大赛](https://watcha.cn/activities/activity-74)**<br><sub>不限学历与职业；1–3 人；作品须为已上线的原创小程序（非小游戏） · [规则](https://watcha.cn/activities/activity-74)</sub> | 中国 / 全球开放 | 总奖金 ¥490,000；一等奖 ¥100,000<br><sub>费用：免费</sub> |
-| 🟢 报名中 | 2026-10-17<br><sub>官网未注明</sub> | 🎬 视频<br>🖼️ 图像<br>🎵 音频 | **[AIMA — AI Movie Awards London 2026](https://www.aimovieawards.org/)**<br><sub>接受 AI 电影、动态图像、静态图像、广告与音乐作品；文字内容须为英文或附英文翻译 · [规则](https://www.aimovieawards.org/)</sub> | 英国 / 全球开放 | 各官方单元奖杯与证书；入选短片可选择接受发行与收益分成方案<br><sub>费用：收费且不退款，金额以官方提交页为准</sub> |
+| 🔥 1 天内截止 | 2026-12-31<br><sub>UTC 15:00（北京时间23:00）</sub> | 🧩 应用 | **[Slapjam #4 AI 游戏创作赛](https://itch.io/jam/slapjam-ai-4)**<br><sub>个人、团队或自主AI；48小时内用AI制作新游戏，主题10 Seconds；竖屏触控 HTML5 游戏，itch.io 在线可玩 · [规则](https://slapjam.ai/)</sub> | 全球线上 | 现金奖池 US$500；第一名 US$150，主题奖 US$125<br><sub>费用：免费</sub> |
+| 🔥 1 天内截止 | 2026-12-31<br><sub>官网未明确时区；12月31日24时（邮箱记录为准）</sub> | 🎬 视频 | **[首届江苏省消防宣传 AIGC 短视频创作大赛](https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.html)**<br><sub>个人、团队或单位；原创未公开的消防科普短视频15秒–2分钟或3–10集短剧；AI标注，非中文需中文字幕；12月10日公告已开放 · [规则](https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.html)</sub> | 中国江苏 | 奖金（金额未公布）、证书、奖杯、奖牌<br><sub>费用：免费</sub> |
+| 🔥 2 天内截止 | 2027-01-01<br><sub>日本时间 16:59:59（12月31日23:59:59 PST；开报名日期按 FilmFreeway）</sub> | 🎬 视频 | **[OMNI TOKYO 2027 国际 AI 电影节](https://www.omnitokyo.com/2027/)**<br><sub>个人或团队；不限国籍年龄，未成年需监护人同意；短片/动画1–10分钟，广告30秒±1秒；生成AI须参与并披露，Kling 50%仅专项奖 · [规则](https://filmfreeway.com/omni-tokyo)</sub> | 日本 / 全球开放 | 总奖金超 ¥500,000（日元）；短片/动画各 ¥100,000，广告 ¥50,000<br><sub>费用：免费</sub> |
+| 🟢 报名中 | 2027-01-15<br><sub>印度标准时间 23:59（UTC+5:30）</sub> | 🎬 视频 | **[Indian Pixels AI 电影节 2026–27](https://www.indianpixels.com/ai-film-festival)**<br><sub>印度居民；18岁以上或未成年获监护人同意；开赛后原创、主要用AI制作1–3分钟「Stories of India」影片；最多3部；披露工具 · [规则](https://www.indianpixels.com/ai-film-festival)</sub> | 印度（仅印度居民） | 总现金奖 ₹230,000；最佳影片 ₹100,000；平台专项 ₹50,000<br><sub>费用：免费；特定平台奖另有工具要求</sub> |
+| 🟢 报名中 | 2027-01-25<br><sub>PST 17:00（UTC−8）</sub> | 🧩 应用 | **[Twilio Voice AI 黑客松](https://twilio.devpost.com/)**<br><sub>达当地成年年龄个人、团队、机构；规则排除巴西、魁北克等地区；用指定 Twilio 工具构建实时语音 AI 助手或 NPC；公开开源仓库、演示和可测试通话 · [规则](https://twilio.devpost.com/rules)</sub> | 美国 / 全球线上（部分地区除外） | 总现金奖 US$30,000；两赛道各一等奖 US$7,500<br><sub>费用：免费参赛；试用及可选额度有限，制作成本另计</sub> |
+| 🟢 报名中 | 2027-02-01<br><sub>PST 23:59（UTC−8）</sub> | ✍️ 文字 | **[The In Silico Awards 2027 AI 协作小说奖](https://insilicoawards.org/)**<br><sub>全球作者；须有至少一名人类作者负责，AI须参与并披露；短篇至10,000词、长篇10,001–180,000词；附作者声明及创作过程档案；青年奖须监护人同意 · [规则](https://insilicoawards.org/)</sub> | 全球线上 | 大奖、分类奖和特别表彰；奖金金额将在征稿后公布<br><sub>费用：短篇 US$45；长篇 US$125；可申请减免</sub> |
+| 🟢 报名中 | 2027-02-15<br><sub>CET（UTC+1）23:59</sub> | 🎬 视频 | **[+RAIN Film Festival 2027](https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027)**<br><sub>全球成年人个人或团队；2025年1月1日后制作，生成AI有实质贡献并说明创作流程；英语字幕；不收MV、预告或广告 · [规则](https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027)</sub> | 西班牙 / 全球开放 | 最佳国际影片 €1,500；加泰罗尼亚影片奖 €1,000；入选影片放映费 €150（均税前）<br><sub>费用：免费</sub> |
+| 🟢 报名中 | 2027-03-21<br><sub>官网未注明</sub> | 🎬 视频 | **[新西兰 AI 电影节 2027](https://aiffnz.com/)**<br><sub>全球创作者；16岁以上公开组及16岁以下青少年组；最长20分钟，英语字幕、披露生成工具和人类贡献、合法权利；无首映要求 · [规则](https://aiffnz.com/)</sub> | 新西兰 / 全球开放 | 公开组最佳AI影片 NZ$5,000；奖杯及合作伙伴奖<br><sub>费用：公开组：至12月31日 NZ$20、至2月14日 NZ$35、最终 NZ$50；未满16岁免费</sub> |
+| 🟢 报名中 | 2027-04-05<br><sub>美国东部时间 11:59:59（EDT, UTC−4）</sub> | 🎬 视频 | **[Runway AI Festival 2027 — 电影赛道](https://aif.runwayml.com/)**<br><sub>达到当地成年年龄且至少18岁；个人或团队；3–10分钟完整故事，必须含AI生成视频并描述AI使用；可提交 Runway、YouTube、Vimeo 链接；仅电影赛道 · [规则](https://aif.runway.com/terms-film)</sub> | 美国 / 全球开放（法律限制地区除外） | 电影大奖 US$50,000 + 1,000,000 Runway 积分；另有其他名次奖<br><sub>费用：免费</sub> |
 
 ## 即将开始
 
-_暂无已核验赛事。欢迎提交补充。_
+| 状态 | 截止时间 | 类别 | 赛事与要求 | 地区 / 资格 | 奖励 / 费用 |
+|---|---|---|---|---|---|
+| 🔵 2027-01-29 开放 | 2027-01-31<br><sub>UTC 15:00（北京时间23:00）</sub> | 🧩 应用 | **[Slapjam #5 AI 游戏创作赛](https://itch.io/jam/slapjam-ai-5)**<br><sub>个人、团队或自主AI；48小时内用AI制作新游戏，主题开赛公布；手机竖屏触控 HTML5 游戏，itch.io 在线可玩 · [规则](https://slapjam.ai/)</sub> | 全球线上 | 现金奖池 US$500；第一名 US$150，主题奖 US$125<br><sub>费用：免费（主办方月赛通则）</sub> |
+| 🔵 2027-01-01 开放 | 2027-03-31<br><sub>北京时间 23:59:59</sub> | 🖼️ 图像<br>🎬 视频 | **[2027 全球高校 AIGC 创作大赛：历史建筑](https://www.aigcasia.org/events/world-university-aigc-2027?lang=zh-CN)**<br><sub>全球高校在读或毕业三年内青年；个人或2–5人；海报或30秒–3分钟影片，核心生成内容须使用 Zopia 内 MiniMax 模型；优先报名已开 · [规则](https://zopia.ai/zh/aigcasia-2027)</sub> | 中国香港 / 全球开放 | 海报、影片赛道各金奖 HK$20,000，另有银、铜、优异奖<br><sub>费用：免费</sub> |
 
 ## 类别说明
 

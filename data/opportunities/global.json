@@ -1,27 +1,98 @@
 [
   {
-    "id": "arc-white-box-estimation-2026",
-    "title": "ARC 白盒估计挑战赛 2026（WhestBench）",
-    "region": "线上 / 资格以官方规则为准",
+    "id": "hkust-pulsant-ai-music-2027",
+    "title": "首届香港科技大学 AI 音乐节 Pulsant",
+    "region": "中国香港 / 全球开放",
     "categories": [
-      "code"
+      "audio"
     ],
-    "organizer": "Alignment Research Center、AIcrowd",
-    "start_date": "2026-05-28",
-    "deadline": "2026-09-19",
-    "timezone": "UTC 23:59",
-    "eligibility": "AIcrowd 注册参赛者或团队；须提交符合官方 starter kit 规范的可执行 Python 估计器，奖金资格以官方规则为准",
-    "fee": "官网未列报名费",
-    "prize": "总奖池 US$150,000+；其中第二阶段奖池 US$100,000",
-    "official_url": "https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026",
-    "rules_url": "https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026/challenge_rules",
-    "verified_on": "2026-09-02",
+    "organizer": "香港科技大学艺术与机器创造学部、JOOX",
+    "start_date": "2026-12-01",
+    "deadline": "2027-02-14",
+    "timezone": "香港时间 23:59（UTC+8）",
+    "eligibility": "全球18岁以上个人或团队；每人最多2件；AI须发挥实质技术或批判性概念作用；音乐制作、作曲、实时表演及声音艺术；JOOX非必需",
+    "fee": "免费",
+    "prize": "总现金奖 HK$10,000；每项金奖 HK$1,000",
+    "official_url": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+    "rules_url": "https://filmfreeway.com/HKUST-AI-Music",
+    "verified_on": "2026-12-30",
+    "en": {
+      "title": "HKUST AI Music Festival — Pulsant 2027",
+      "region": "Hong Kong, China / Open worldwide",
+      "organizer": "HKUST Division of Arts and Machine Creativity and JOOX",
+      "timezone": "Hong Kong time, 23:59 (UTC+8)",
+      "eligibility": "Worldwide individuals or teams aged 18+; up to two works; substantive technical or critical conceptual AI role; songwriting, composition, live performance and sound art; JOOX optional",
+      "fee": "Free",
+      "prize": "HK$10,000 total cash prizes; HK$1,000 per gold award"
+    },
     "scope": "ai-compatible",
-    "opportunity_type": "innovation-challenge",
+    "opportunity_type": "contest",
     "industries": [
       "ai-ml",
-      "data-science",
-      "science-engineering"
+      "music-audio"
+    ],
+    "audiences": [
+      "individual",
+      "team",
+      "professional",
+      "student"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "hybrid",
+      "eligibility_scope": "global",
+      "country_code": "CN",
+      "administrative_area": "Hong Kong"
+    },
+    "source_meta": {
+      "source_id": "hkust-ai-music-festival",
+      "source_tier": "official-page",
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
+      "evidence_urls": [
+        "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+        "https://filmfreeway.com/HKUST-AI-Music"
+      ]
+    }
+  },
+  {
+    "id": "file-2027-art-technology",
+    "title": "FILE 2027 巴西电子语言国际艺术节作品征集",
+    "region": "巴西圣保罗 / 线上投稿",
+    "categories": [
+      "video",
+      "audio",
+      "app",
+      "image",
+      "other"
+    ],
+    "organizer": "FILE Festival Internacional de Linguagem Eletrônica",
+    "start_date": "2026-12-10",
+    "deadline": "2027-02-10",
+    "timezone": "官网未注明时区；23:59",
+    "eligibility": "艺术家、研究人员等；最多3件2024–2026年完成的作品；含数字/AI游戏、电影、动画、音乐等；AI非全场必需；提供可访问材料与技术/成本说明；未成年入选需监护人许可；工作坊另限巴西居民",
+    "fee": "免费申请；作品制作及展示成本另计",
+    "prize": "入选艺术节展览；无公布现金奖金",
+    "official_url": "https://file.org.br/highlight/file-2027-inscricoes-abertas-para-festival-de-arte-e-tecnologia/",
+    "rules_url": "https://archive.file.org.br/regulamento/",
+    "verified_on": "2026-12-30",
+    "en": {
+      "title": "FILE 2027 Electronic Language International Festival — Art & Technology Call",
+      "region": "São Paulo, Brazil / Online submissions",
+      "organizer": "FILE Festival Internacional de Linguagem Eletrônica",
+      "timezone": "23:59; time zone not stated",
+      "eligibility": "Artists and researchers; up to three works completed in 2024–2026, including digital/AI games, films, animation and music; AI optional across festival; accessible materials and technical/cost information; guardian consent if selected minors; separate workshop residency rules",
+      "fee": "Free application; production/exhibition costs separate",
+      "prize": "Curated exhibition selection; no cash prize announced"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "call-for-works",
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio",
+      "games",
+      "design"
     ],
     "audiences": [
       "individual",
@@ -31,89 +102,20 @@
     ],
     "ai_policy": "allowed",
     "geography": {
-      "event_mode": "online",
-      "eligibility_scope": "unknown"
+      "event_mode": "hybrid",
+      "eligibility_scope": "unknown",
+      "country_code": "BR",
+      "city": "São Paulo"
     },
     "source_meta": {
-      "source_id": "aicrowd-challenges",
-      "source_tier": "trusted-platform",
-      "first_seen": "2026-09-02",
-      "last_checked": "2026-09-02",
-      "evidence_urls": [
-        "https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026",
-        "https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026/challenge_rules",
-        "https://discourse.aicrowd.com/t/arc-white-box-estimation-challenge-is-now-open/17997"
-      ]
-    },
-    "en": {
-      "title": "ARC White-Box Estimation Challenge 2026 (WhestBench)",
-      "region": "Online / Eligibility subject to the official rules",
-      "organizer": "Alignment Research Center and AIcrowd",
-      "timezone": "23:59 UTC",
-      "eligibility": "Registered AIcrowd participants or teams must submit an executable Python estimator that follows the official starter-kit contract; prize eligibility is subject to the official rules",
-      "fee": "No entry fee is listed on the official page",
-      "prize": "US$150,000+ total across phases, including a US$100,000 Phase 2 prize pool"
-    }
-  },
-  {
-    "id": "nasa-orbital-clarity-challenge-2026",
-    "title": "NASA TechLeap Prize：Orbital Clarity Challenge",
-    "region": "美国 / 线上 / 资格受限",
-    "categories": [
-      "hardware"
-    ],
-    "organizer": "NASA",
-    "start_date": "2026-08-19",
-    "deadline": "2026-11-11",
-    "timezone": "美国东部时间 17:00；须于 10 月 28 日 17:00 前注册",
-    "eligibility": "个人须为年满 18 岁的美国公民或永久居民；机构须在美国注册并以美国为主要营业地；团队须由合资格人士领队，外籍成员另受官方规则限制",
-    "fee": "官网未列报名费；潜在获奖者须证明具备 US$250,000 责任险或同等财务能力",
-    "prize": "总奖池 US$2,000,000；最多四名获奖者各可获最高 US$500,000，并有机会免费进行在轨测试",
-    "official_url": "https://occ.nasatechleap.org/",
-    "rules_url": "https://occ.nasatechleap.org/rules-terms-and-conditions/",
-    "verified_on": "2026-09-02",
-    "scope": "general",
-    "opportunity_type": "grant-prize",
-    "industries": [
-      "innovation",
-      "science-engineering"
-    ],
-    "audiences": [
-      "individual",
-      "team",
-      "company",
-      "nonprofit",
-      "researcher"
-    ],
-    "ai_policy": "unknown",
-    "geography": {
-      "event_mode": "online",
-      "country_code": "US",
-      "eligibility_scope": "restricted",
-      "eligible_regions": [
-        "United States"
-      ]
-    },
-    "source_meta": {
-      "source_id": "nasa-prizes-challenges",
+      "source_id": "file-art-technology-festival",
       "source_tier": "official-page",
-      "first_seen": "2026-09-02",
-      "last_checked": "2026-09-02",
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
       "evidence_urls": [
-        "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/",
-        "https://occ.nasatechleap.org/",
-        "https://occ.nasatechleap.org/rules-terms-and-conditions/",
-        "https://occ.nasatechleap.org/technical-guidelines/"
+        "https://file.org.br/highlight/file-2027-inscricoes-abertas-para-festival-de-arte-e-tecnologia/",
+        "https://archive.file.org.br/regulamento/"
       ]
-    },
-    "en": {
-      "title": "NASA TechLeap Prize: Orbital Clarity Challenge",
-      "region": "United States / Online / Restricted eligibility",
-      "organizer": "NASA",
-      "timezone": "5:00 PM ET; registration is required by 5:00 PM ET on October 28",
-      "eligibility": "Individuals must be U.S. citizens or permanent residents aged 18+; organizations must be incorporated and primarily based in the U.S.; teams need an eligible lead, with foreign members subject to the official restrictions",
-      "fee": "No entry fee is listed; potential winners must show US$250,000 in liability coverage or equivalent financial responsibility",
-      "prize": "US$2,000,000 total; up to four winners may receive up to US$500,000 each plus an opportunity for a no-cost orbital test"
     }
   }
 ]

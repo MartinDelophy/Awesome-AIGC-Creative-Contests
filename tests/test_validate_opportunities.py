@@ -13,13 +13,15 @@ sys.path.insert(0, str(SCRIPTS))
 
 import build_readme  # noqa: E402
 import validate_opportunities  # noqa: E402
+from contest_fixtures import sample_contest, sample_opportunity
 
 
 class OpportunityDatasetTests(unittest.TestCase):
     def test_repository_bundle_is_valid_and_opt_in(self):
-        manifest, shards = validate_opportunities.validate_repository(today=date(2026, 9, 3))
+        manifest, shards = validate_opportunities.validate_repository(today=date.today())
         self.assertTrue(all(dataset["default_included"] is False for dataset in manifest["datasets"]))
-        self.assertEqual(sum(len(records) for _, records in shards.values()), 2)
+        self.assertEqual(sum(len(records) for _, records in shards.values()),
+                         sum(dataset["record_count"] for dataset in manifest["datasets"]))
         self.assertEqual(set(shards), {"global", "cn-national", "cn-local"})
 
     def test_core_and_extension_use_separate_schemas(self):
@@ -39,7 +41,7 @@ class OpportunityDatasetTests(unittest.TestCase):
         )
         manifest["datasets"][0]["path"] = "../global.json"
         with self.assertRaisesRegex(ValueError, "当前目录下"):
-            validate_opportunities.validate_manifest(manifest, today=date(2026, 9, 3))
+            validate_opportunities.validate_manifest(manifest, today=date.today())
 
     def test_manifest_rejects_default_inclusion(self):
         manifest = json.loads(
@@ -47,7 +49,7 @@ class OpportunityDatasetTests(unittest.TestCase):
         )
         manifest["datasets"][0]["default_included"] = True
         with self.assertRaisesRegex(ValueError, "必须为 false"):
-            validate_opportunities.validate_manifest(manifest, today=date(2026, 9, 3))
+            validate_opportunities.validate_manifest(manifest, today=date.today())
 
     def test_record_count_must_match_shard(self):
         with self.copied_bundle() as bundle:
@@ -60,22 +62,30 @@ class OpportunityDatasetTests(unittest.TestCase):
                     manifest_path=manifest_path,
                     core_path=ROOT / "data" / "contests.json",
                     sources_path=ROOT / "data" / "sources.json",
-                    today=date(2026, 9, 3),
+                    today=date.today(),
                 )
 
     def test_ids_must_be_unique_across_core_and_shards(self):
-        core_record = build_readme.load_contests()[0]
+        core_record = sample_contest()
         with self.copied_bundle() as bundle:
             global_path = bundle / "global.json"
-            records = json.loads(global_path.read_text(encoding="utf-8"))
-            records[0]["id"] = core_record["id"]
+            sample = sample_opportunity()
+            sample["id"] = core_record["id"]
+            records = [sample]
             global_path.write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
+            manifest_path = bundle / "manifest.json"
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            next(item for item in manifest["datasets"] if item["id"] == "global")["record_count"] = 1
+            manifest_path.write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+            core_path = bundle.parent / f"{bundle.name}-core.json"
+            self.addCleanup(core_path.unlink)
+            core_path.write_text(json.dumps([core_record], ensure_ascii=False), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "重复 id"):
                 validate_opportunities.validate_repository(
                     manifest_path=bundle / "manifest.json",
-                    core_path=ROOT / "data" / "contests.json",
+                    core_path=core_path,
                     sources_path=ROOT / "data" / "sources.json",
-                    today=date(2026, 9, 3),
+                    today=date.today(),
                 )
 
     def copied_bundle(self):
