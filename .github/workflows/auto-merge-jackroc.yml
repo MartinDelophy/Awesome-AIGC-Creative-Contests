@@ -1,0 +1,136 @@
+name: Auto-merge jackroc PRs
+
+on:
+  workflow_run:
+    workflows: ["Verify jackroc PR"]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  merge:
+    if: >-
+      github.repository_id == '1346834544' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.path == '.github/workflows/verify-jackroc-pr.yml' &&
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      actions: read
+      checks: read
+      statuses: read
+      pull-requests: read
+      contents: write
+    outputs:
+      merged: ${{ steps.merge.outputs.merged }}
+    steps:
+      # This privileged job only reads GitHub metadata. Never check out PR code
+      # or load artifacts, dependencies or caches from the triggering workflow.
+      - name: Check the live PR and merge only the tested head
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python3 {0}
+        run: |
+          import json
+          import os
+          import re
+          import subprocess
+          import time
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          with open(os.environ["GITHUB_EVENT_PATH"]) as event:
+              run = json.load(event)["workflow_run"]
+
+          def api(path, *args):
+              return json.loads(subprocess.check_output(
+                  ["gh", "api", f"repos/{repo}/{path}", *args], timeout=30))
+
+          def skip(reason):
+              print(f"Leaving PR for manual review: {reason}")
+              raise SystemExit(0)
+
+          # A skipped workflow can report success. Require its actual test job.
+          jobs = api(f"actions/runs/{run['id']}/attempts/{run['run_attempt']}/jobs")["jobs"]
+          if len(jobs) != 1 or jobs[0]["conclusion"] != "success":
+              skip("the test job did not pass")
+          match = re.fullmatch(r"Verify PR #([1-9][0-9]*)", jobs[0]["name"])
+          if not match:
+              skip("no verified PR number")
+          path = f"pulls/{match[1]}"
+          sha = run["head_sha"]
+
+          def current_pr():
+              pr = api(path)
+              head = pr["head"]
+              source = head["repo"]
+              if not (pr["user"]["id"] == 30396946 and pr["user"]["login"] == "jackroc"
+                      and pr["base"]["repo"]["id"] == 1346834544 and pr["base"]["ref"] == "main"
+                      and pr["state"] == "open" and pr["draft"] is False
+                      and source and source["id"] == run["head_repository"]["id"]
+                      and (source["id"] == 1346834544 or
+                           (source["fork"] and source["owner"]["id"] == 30396946))
+                      and head["ref"] == run["head_branch"] and head["sha"] == sha):
+                  skip("author, source, target, state or commit no longer matches")
+              if pr["mergeable"] is False:
+                  skip("conflict")
+              return pr
+
+          # A proposal to change its own verification or merge policy needs a human.
+          pr = current_pr()
+          policy = {".github/workflows/verify-jackroc-pr.yml",
+                    ".github/workflows/auto-merge-jackroc.yml"}
+          pages = api(f"{path}/files?per_page=100", "--paginate", "--slurp")
+          files = [f for page in pages for f in page]
+          if len(files) != pr["changed_files"] or any(
+                  f.get(key) in policy for f in files for key in ("filename", "previous_filename")):
+              skip("policy change or incomplete file list")
+
+          # Include other Actions jobs and external checks. Cron-only jobs are
+          # normally skipped on PRs. An empty legacy status list means no checks.
+          for _ in range(60):
+              pr = current_pr()
+              checks = api(f"commits/{sha}/check-runs?filter=latest&per_page=100")
+              runs = checks["check_runs"]
+              if checks["total_count"] != len(runs):
+                  skip("incomplete check list")
+              if any(c["status"] == "completed" and c["conclusion"] not in
+                     ("success", "skipped", "neutral") for c in runs):
+                  skip("a check did not pass")
+              status = api(f"commits/{sha}/status")
+              if status["total_count"] and status["state"] in ("failure", "error"):
+                  skip("a commit status failed")
+              if (any(c["url"] == jobs[0]["check_run_url"] and c["conclusion"] == "success"
+                      for c in runs) and all(c["status"] == "completed" for c in runs)
+                      and (not status["total_count"] or status["state"] == "success")
+                      and pr["mergeable"] and pr["mergeable_state"] == "clean"):
+                  break
+              time.sleep(15)
+          else:
+              skip("checks or repository rules still pending; rerun verification to retry")
+
+          pr = current_pr()
+          if not pr["mergeable"] or pr["mergeable_state"] != "clean":
+              skip("merge readiness changed")
+          # GitHub rejects a changed head with 409 and enforces branch rules.
+          result = api(f"{path}/merge", "-X", "PUT", "-f", f"sha={sha}", "-f", "merge_method=merge")
+          if not result["merged"]:
+              raise SystemExit("GitHub did not merge the PR")
+          print(f"Merged PR #{match[1]} at {result['sha']}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print("merged=true", file=output)
+
+  pages:
+    needs: merge
+    if: needs.merge.outputs.merged == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      pages: write
+    steps:
+      # GITHUB_TOKEN pushes do not start the branch-based Pages build.
+      - name: Request the main branch Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

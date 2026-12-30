@@ -1,0 +1,40 @@
+name: Verify jackroc PR
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    # The job name carries the PR number even when GitHub omits the fork's PR link.
+    name: "Verify PR #${{ github.event.pull_request.number }}"
+    if: >-
+      github.repository_id == '1346834544' &&
+      github.event.pull_request.user.id == 30396946 &&
+      github.event.pull_request.user.login == 'jackroc' &&
+      !github.event.pull_request.draft &&
+      (github.event.pull_request.head.repo.id == 1346834544 ||
+       (github.event.pull_request.head.repo.fork &&
+        github.event.pull_request.head.repo.owner.id == 30396946))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      # Always test the proposed merge, even when neither path-filtered CI runs.
+      - name: Run tests and validate generated files
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 scripts/collect_sources.py --check
+          python3 scripts/validate_opportunities.py --check
+          python3 scripts/build_readme.py --check
