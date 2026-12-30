@@ -2,6 +2,8 @@
 
 [English](README.md) | 简体中文
 
+**[浏览赛事](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/?lang=zh) · [查看截止日历](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/?lang=zh#calendar)**
+
 > 持续更新的国内外 AIGC 创作比赛清单：视频、图像、音频、写作与 AI 应用。
 
 ![Contests](https://img.shields.io/badge/active-{{COUNT}}-2ea44f) ![Last verified](https://img.shields.io/badge/verified-{{UPDATED_AT}}-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)

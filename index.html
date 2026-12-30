@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AIGC Creative Contests · 全球 AI 创作赛事</title>
+  <meta name="description" content="浏览全球 AIGC 创作赛事。按类别、截止日期和费用筛选，查看参赛要求、官方规则和报名链接，订阅日历或 RSS。">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/">
+  <link rel="alternate" type="application/rss+xml" title="AIGC Creative Contests" href="./feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AIGC Creative Contests">
+  <meta property="og:description" content="全球 AI 创作赛事、报名规则与截止日历 · A curated directory of global AI creative contests.">
+  <meta property="og:url" content="https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/">
+  <meta property="og:image" content="https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/assets/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AIGC Creative Contests · A lone traveler watches a fiery solar eclipse.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="./assets/site/icons/logo.svg">
+  <link rel="preload" as="font" href="./assets/site/fonts/inter-tight.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="./assets/site/fonts/instrument-serif.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="fetch" href="./data/contests.json" crossorigin>
+  <link rel="stylesheet" href="./assets/site/site.css">
+  <script type="module" src="./assets/site/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explore" data-i="skip">跳至赛事</a>
+  <header class="masthead">
+    <div class="wrap rail">
+      <a class="brand" href="#home" aria-label="AIGC Contests">
+        <img src="./assets/site/icons/logo.svg" width="33" height="33" alt="">AIGC Contests
+      </a>
+      <nav id="nav" aria-label="主导航" data-label="navigation">
+        <a class="nav-link" href="#explore" data-mode="explore" aria-current="page" data-i="explore">发现赛事</a>
+        <a class="nav-link" href="#calendar" data-mode="calendar" data-i="calendar">赛事日历</a>
+        <a class="nav-link" href="#saved" data-mode="saved"><span data-i="saved">我的收藏</span><span id="saved-count" hidden></span></a>
+      </nav>
+      <div class="utilities">
+        <button class="lang plain" id="lang" type="button" data-label="switchLang">
+          <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#globe"></use></svg>
+          <span data-i="language">EN</span>
+        </button>
+        <a class="repo plain" href="https://github.com/MartinDelophy/Awesome-AIGC-Creative-Contests" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#github-logo-fill"></use></svg>
+        </a>
+        <a class="btn submit" href="https://github.com/MartinDelophy/Awesome-AIGC-Creative-Contests/issues/new?template=add-contest.yml" target="_blank" rel="noopener noreferrer">
+          <span data-i="submit">提交赛事</span><span data-i="shortSubmit">提交</span>
+          <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#arrow-up-right-bold"></use></svg>
+        </a>
+        <button class="menu-btn plain" type="button" id="nav-toggle" aria-controls="nav" aria-expanded="false" data-label="menu">
+          <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#list"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="cinema" aria-hidden="true">
+        <picture class="scene showing">
+          <source media="(max-width: 700px)" srcset="./assets/site/films/eclipse-sm.webp">
+          <img src="./assets/site/films/eclipse.webp" fetchpriority="high" alt="" width="2016" height="720">
+        </picture>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap stage">
+        <div class="intro">
+          <h1 id="hero-title" lang="en">AIGC <em>Creative</em><br>Contests<span>.</span></h1>
+          <p><span data-i="intro">发现全球 AI 创作赛事，</span><span data-i="areas">涵盖视频、图像、音乐、写作与应用。</span></p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#explore"><span data-i="discover">探索赛事</span>
+              <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#arrow-down-bold"></use></svg>
+            </a>
+            <button class="btn glass" type="button" data-subscribe>
+              <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#calendar-plus"></use></svg>
+              <span data-i="subscribe">订阅日历</span>
+            </button>
+          </div>
+        </div>
+        <div id="transport" class="transport" role="group" data-label="films" hidden>
+          <button type="button" id="motion" class="circle" data-label="pause"></button>
+          <span id="position">01</span>
+          <div id="tracks"></div>
+          <span class="muted">03</span>
+          <button type="button" id="previous" class="plain" data-label="previous"></button>
+          <button type="button" id="next" class="plain" data-label="next"></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap catalog" id="explore" tabindex="-1" aria-labelledby="section-title">
+      <div id="page-intro" hidden>
+        <div><h2 id="section-title" data-i="explore">发现赛事</h2><p id="section-note"></p></div>
+        <button type="button" class="btn primary" id="page-sub" data-subscribe><span data-i="subscribe">订阅日历</span></button>
+      </div>
+      <div class="toolbar" id="toolbar">
+        <div class="categories" role="group" data-label="categories" id="categories"></div>
+        <div class="tools">
+          <div class="search">
+            <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#magnifying-glass"></use></svg>
+            <input type="search" autocomplete="off" id="query" placeholder="搜索赛事" data-label="search">
+            <kbd>/</kbd>
+            <button type="button" class="plain clear" id="clear-query" data-label="clear" hidden></button>
+          </div>
+          <div class="pop">
+            <button class="tool-btn" type="button" id="sort-toggle" aria-controls="sort-menu" aria-expanded="false">
+              <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#arrows-down-up"></use></svg>
+              <span id="sort-name" data-i="featured">精选推荐</span>
+              <svg class="i caret" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#caret-down"></use></svg>
+            </button>
+            <div class="dropdown" id="sort-menu" hidden></div>
+          </div>
+          <div class="pop">
+            <button type="button" class="tool-btn" id="filter-toggle" aria-controls="filter-menu" aria-expanded="false" data-label="filters">
+              <svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#sliders-horizontal"></use></svg>
+            </button>
+            <div class="dropdown" id="filter-menu" hidden>
+              <div class="filter-head"><b data-i="filters">筛选赛事</b><button class="text-btn" data-i="reset" type="button" id="reset">重置</button></div>
+              <label><input type="checkbox" id="open-now"><span data-i="onlyOpen">仅看报名中</span></label>
+              <label><input type="checkbox" id="free"><span data-i="onlyFree">仅看免费赛事</span></label>
+              <label class="opt"><input type="checkbox" id="extras"><span><span data-i="extras">包含扩展机会</span><small data-i="extrasInfo">包含其他允许使用 AI 的创作赛事</small></span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="active-filters" hidden></div>
+      <div id="results" role="status" class="sr"></div>
+      <div id="grid" class="grid"></div>
+      <div id="date-view" hidden></div>
+      <div id="empty" hidden></div>
+      <div id="load" role="status"><span data-i="loading">正在读取赛事清单…</span></div>
+      <noscript><p>请启用 JavaScript，或<a href="https://github.com/MartinDelophy/Awesome-AIGC-Creative-Contests/blob/main/README.zh-CN.md">直接查看赛事清单</a>。 <a href="./deadlines.ics">下载日历</a></p></noscript>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div><span class="brand"><img src="./assets/site/icons/logo.svg" width="26" height="26" alt="">AIGC Contests</span><p id="verify-note"></p></div>
+    <div class="footer-links">
+      <button class="text-btn" type="button" data-subscribe data-i="subscribeAll">订阅提醒</button>
+      <a href="./feed.xml">RSS</a>
+      <a href="https://github.com/MartinDelophy/Awesome-AIGC-Creative-Contests/issues/new?template=add-contest.yml" target="_blank" rel="noopener noreferrer" data-i="submit">提交赛事</a>
+      <a href="https://github.com/MartinDelophy/Awesome-AIGC-Creative-Contests" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="circle" href="#home" data-label="backTop"><svg class="i" aria-hidden="true"><use href="./assets/site/icons/symbols.svg#arrow-up"></use></svg></a>
+    </div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

@@ -13,6 +13,14 @@ This document describes how the active contest directory is kept accurate. 本�
 - Pull requests and pushes to `main` run validation, tests, and generated-file consistency checks.
 - Expired records remain recoverable through Git history.
 
+## GitHub Pages / 赛事网站
+
+GitHub Pages serves [the directory](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/) from the root of `main`. The static site reads `data/contests.json` directly. Visitors can opt in to the additional datasets in Filters. The site links to the existing calendar and RSS feed. Bookmarks stay in the visitor’s browser.
+
+Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open [the local site](http://127.0.0.1:8000/). With Node.js 22 or later, run `node --experimental-default-type=module --test tests/site.test.mjs` to check the directory, deadline logic, media paths and individual calendar exports.
+
+网站直接读取已发布的赛事数据，无需单独构建。新赛事会按类别选用默认配图。若需专属封面，在 `assets/site/covers/` 放入同名的 WebP 和静音 MP4 文件，然后在 `assets/site/catalog.js` 的 `artwork` 中关联赛事 ID。站内封面和短片是为本项目制作的 AI 辅助创意配图，赛事信息以主办方发布的规则为准。字体与图标许可随文件保存在 `assets/site/fonts/` 和 `assets/site/icons/`。
+
 ## Discovery and review / 发现与审核
 
 The repository separates discovery from publication:

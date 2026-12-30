@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+**[Browse contests](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/?lang=en) · [Deadline calendar](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/?lang=en#calendar)**
+
 > A continuously maintained directory of active and officially announced AIGC creative contests worldwide, covering video, images, audio, writing, and AI applications.
 
 ![Contests](https://img.shields.io/badge/active-{{COUNT}}-2ea44f) ![Last verified](https://img.shields.io/badge/verified-{{UPDATED_AT}}-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
