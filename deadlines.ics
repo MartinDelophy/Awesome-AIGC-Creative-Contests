@@ -50,6 +50,39 @@ URL:https://www.omnitokyo.com/2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:higgsfield-arena-zero-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Higgsfield Arena Zero Contest
+DESCRIPTION:18+ and local age of majority\; solo or up to four\; new 5–15
+  min episode with at least one central Arena Zero Asset Pack character\; g
+ enerate within its Higgsfield Contest Project and post full film on YouTub
+ e and Instagram\; no footage from original series\; submissions open Dec 3
+ 0 22:00 UTC\nTime zone: UTC 22:00 (Jan 7 06:00 Beijing)\nFee: Free entry\;
+  generation credits and other production costs separate\; grants not guara
+ nteed\nPrize: One US$50\,000 cash grand prize\; three 300\,000-credit fina
+ list awards and twelve 50\,000-credit honorable mentions\; merchandise and
+  invitations
+URL:https://higgsfield.ai/contests/arena-zero
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:handan-heshibi-aigc-2026@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: 2026 AIGC Heshibi Short Video Competition
+DESCRIPTION:China-wide creators\, teams represented by one individual\; new
+  original 1–10 min Handan-themed AIGC video\, Chinese subtitles\, 720p+\
+ ; post on WeChat Channels and submit entry form\; no other contest entry\;
+  deadline extended on official site\nTime zone: China Standard Time 23:59\
+ nFee: Free public track\nPrize: CNY 450\,000 cash work awards total\; CNY 
+ 100\,000 first prize
+URL:https://www.hdopc.com/competition/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:indian-pixels-ai-film-2026-27@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -61,6 +94,23 @@ DESCRIPTION:India residents\, 18+ or minors with guardian consent\; new 1
  award has separate tool requirement\nPrize: INR 230\,000 total cash\; INR 
  100\,000 best film\; INR 50\,000 platform award
 URL:https://www.indianpixels.com/ai-film-festival
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen-power-of-taste-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Qwen Work Power of Taste AI Short Film Contest
+DESCRIPTION:Individuals or teams with personal Qwen Work accounts\; 30 sec
+ –3 min film made using Creative feature\, 720p+\, three sponsor watermar
+ ks\, screen recording and tagged public video\; HappyWan for special award
+  only\; point redemption ends Jan 17 23:59\nTime zone: China Standard Time
+  23:59\nFee: Free and paid personal accounts accepted\; generation costs s
+ eparate\nPrize: 33 awards: 2 million Qwen Work credits and hardware\; gran
+ d prize 300\,000 credits\, MacBook Neo\, DJI Pocket 4 and Qwen Note A1\; n
+ oncash
+URL:https://poweroftaste.qwenwork.host/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -76,6 +126,41 @@ DESCRIPTION:Individuals of local age of majority\, teams or organizations\;
  ited trial and optional credits\, build costs separate\nPrize: US$30\,000 
  cash total\; US$7\,500 first prize in each track
 URL:https://twilio.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:higgsfield-animation-contest-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Deadline: Higgsfield Animation Contest
+DESCRIPTION:18+ and local age of majority\; solo or up to four\; new standa
+ lone 3–20 min animated film\, 16:9 or 21:9\; AI visuals and references g
+ enerally must be generated in its Contest Project\; AI-generated music\, d
+ ialogue and voices\; public full film on YouTube and Instagram\, trailer/e
+ xcerpt on X\, official watermark and end card\; submissions open Jan 15 22
+ :00 UTC\nTime zone: UTC 22:00 (Jan 27 06:00 Beijing)\nFee: Free entry\; pr
+ oduction uses Higgsfield credits\; grants not guaranteed\nPrize: US$500\,0
+ 00 across 25 cash awards\; US$150\,000 first place\; separate possible nex
+ t-project funding
+URL:https://higgsfield.ai/contests/animation-contest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bikinkepoaja-ai-video-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: BikinKepoAja National AI Educational Video Competition 20
+ 27
+DESCRIPTION:Individual creators across Indonesia\, all ages\; guardian cons
+ ent for under 18\; original 1–6 min AI educational video in Indonesian\,
+  16:9 1080p\; people and animals must be non-realistic\; registration Jan 
+ 29\, final work Jan 31\nTime zone: WIB (UTC+7)\, 23:59\; work submission u
+ ntil Jan 31 23:59 WIB\nFee: Free entry\; optional Rp99\,000 VIP does not a
+ ffect scoring\nPrize: IDR 3\,000\,000 cash total\; IDR 1\,000\,000 first p
+ rize\; second\, third and five audience prizes
+URL:https://bikinkepoaja.id/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -122,6 +207,55 @@ URL:https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fairovision-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: FairoVision 2027 Global AI Music Contest
+DESCRIPTION:Artists of any country\; one original AI-made song\, no covers\
+ ; use Suno\, Mureka or ElevenLabs Music with public track link\; audience 
+ and jury voting\nTime zone: Time zone and exact cutoff not stated\nFee: Fr
+ ee entry\; tool production costs separate\nPrize: Top three: 24\,000/7\,20
+ 0/2\,400 Neural Frames credits (stated values US$299/99/39)\, noncash\; wi
+ nner title and platform promotion
+URL:https://fairovision.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:quince-ai-short-film-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: QUINCE International 15-Second AI Film Festival
+DESCRIPTION:Worldwide adults 18+\; completed Jan 1\, 2026 or later\, up to 
+ 15 sec plus 3 sec credits\, 1080p+\; majority of images generated or trans
+ formed with generative AI\, disclose tools\; Spanish or English subtitles 
+ for other-language dialogue/text\; previously published work accepted\nTim
+ e zone: Time zone and exact cutoff not stated\nFee: Free\nPrize: AI jury G
+ rand Prize\, category mentions\, audience award\, certificates and screeni
+ ngs\; no confirmed cash awards
+URL:https://filmmakers.festhome.com/es/festival/10801
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-china-ai-cinema-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: 9th EU–China Film Festival: AI Cinema & Future Storytel
+ ling
+DESCRIPTION:Worldwide individuals\, teams or organizations\; films\, standa
+ lone shorts\, microdramas\, animation or digital art completed Jan 1\, 202
+ 4 or later\; substantial AI contribution\, no minimum generation percentag
+ e\; previously released\, screened or awarded work accepted\; China-based 
+ entrants need Chinese and English synopsis\nTime zone: Brussels CET 23:59 
+ (March 16 06:59 Beijing)\nFee: Free\nPrize: 18 film competition winning pl
+ aces of EUR 1\,000 each\, EUR 18\,000 total\; separate noncash industry aw
+ ards
+URL:https://www.eucnff.com/ai-cinema/call-for-entries/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ai-film-festival-nz-2027@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270321
@@ -149,6 +283,23 @@ DESCRIPTION:University students or graduates within three years worldwide\;
  ard Time\, 23:59:59\nFee: Free\nPrize: HK$20\,000 gold prize in each poste
  r and film track\; silver\, bronze and merit awards
 URL:https://www.aigcasia.org/events/world-university-aigc-2027?lang=zh-CN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runway-ai-festival-other-tracks-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Runway AI Festival 2027 — Gaming\, Advertising\, Fashio
+ n & Design
+DESCRIPTION:Adults 18+ or higher local age of majority\; individuals or tea
+ ms\; gaming requires AI-generated content\, game link and case study video
+ \; advertising must be real client campaign\, no spec ads\; fashion/design
+  demonstrate AI with case study or project site\; separate non-film rules\
+ nTime zone: Eastern time\, 11:59:59 (EDT\, UTC−4)\nFee: Free\nPrize: Eac
+ h of four grand prizes: US$10\,000 cash and 500\,000 Runway credits\; US$4
+ 0\,000 cash total plus credits
+URL:https://aif.runway.com/submit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
