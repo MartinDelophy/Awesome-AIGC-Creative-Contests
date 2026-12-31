@@ -117,5 +117,160 @@
         "https://archive.file.org.br/regulamento/"
       ]
     }
+  },
+  {
+    "id": "nextsound-ai-music-2026",
+    "title": "NEXT SOUND 2026 AI 音乐奖",
+    "region": "全球线上",
+    "categories": [
+      "audio"
+    ],
+    "organizer": "NEXT SOUND Awards",
+    "start_date": "2026-10-01",
+    "deadline": "2026-12-31",
+    "timezone": "UTC 23:59（北京时间1月1日07:59）",
+    "eligibility": "全球18岁以上个人或授权团队代表；音乐创作或制作须使用并披露AI工具，允许非生成AI，如AI混音/母带；单曲或8–16曲专辑；可投既有合规作品",
+    "fee": "首支单曲免费；专辑US$10、无限通行US$20，额外单曲有免费获资格途径",
+    "prize": "10项现金奖各US$1,000，总计US$10,000；见最低有效作品条件",
+    "official_url": "https://nextsoundawards.com/",
+    "rules_url": "https://nextsoundawards.com/competition-rules",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "NEXT SOUND Awards 2026",
+      "region": "Global online",
+      "organizer": "NEXT SOUND Awards",
+      "timezone": "UTC 23:59 (Jan 1 07:59 Beijing)",
+      "eligibility": "Worldwide 18+ individual or authorized group representative; AI tool must contribute to music creation/production and be disclosed; generative AI not required (mixing/mastering can qualify); singles or 8–16 track LPs, prior releases accepted where rights allow",
+      "fee": "First single free; LP US$10; unlimited US$20; extra free single pathways",
+      "prize": "Ten US$1,000 cash awards, US$10,000 total subject to eligible-entry conditions"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "online",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "nextsound-awards",
+      "source_tier": "official-page",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "evidence_urls": [
+        "https://nextsoundawards.com/",
+        "https://nextsoundawards.com/competition-rules"
+      ]
+    }
+  },
+  {
+    "id": "vibegame-ai-jam-1-2027",
+    "title": "VibeGame AI Game Jam #1",
+    "region": "全球线上",
+    "categories": [
+      "app"
+    ],
+    "organizer": "VibeGame",
+    "start_date": "2027-01-14",
+    "deadline": "2027-01-17",
+    "timezone": "UTC 17:00（北京时间1月18日01:00）",
+    "eligibility": "个人或最多3人，72小时内制作全新游戏，可用AI或完全手工创作；浏览器或可下载版本均可，投票结束前须免费游戏；英语",
+    "fee": "免费",
+    "prize": "总排名前三；赞助及奖励尚未确定，无保证奖金",
+    "official_url": "https://itch.io/jam/vibegame-ai-game-jam-1",
+    "rules_url": "https://itch.io/jam/vibegame-ai-game-jam-1",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "VibeGame AI Game Jam #1",
+      "region": "Global online",
+      "organizer": "VibeGame",
+      "timezone": "UTC 17:00 (Jan 18 01:00 Beijing)",
+      "eligibility": "Solo or teams of up to 3; build a new game during the 72-hour jam; AI optional, fully handmade accepted; browser or downloadable, free to play through voting, English",
+      "fee": "Free",
+      "prize": "Top three overall; sponsorship and prizes not yet confirmed, no guaranteed cash"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "ai-ml",
+      "games"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "online",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "itch-game-jams",
+      "source_tier": "trusted-platform",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "evidence_urls": [
+        "https://itch.io/jam/vibegame-ai-game-jam-1"
+      ]
+    }
+  },
+  {
+    "id": "fundex-beyond-prompt-2027",
+    "title": "Beyond the Prompt 2027 AI黑客松",
+    "region": "澳大利亚 / 全球线上（奖金团队须含澳大利亚居民）",
+    "categories": [
+      "app"
+    ],
+    "organizer": "Fundex Global",
+    "start_date": "2026-11-30",
+    "deadline": "2027-01-20",
+    "timezone": "UTC 12:00（北京时间20:00）；作品提交1月25日00:00 UTC",
+    "eligibility": "18岁以上全球个人或团队；1月20日12:00 UTC前报名锁队（组队申请1月17日23:59 UTC前）；1月23–25日48小时内构建可用AI工具，任意合法工具/模型；须至少一名实际贡献的澳大利亚居住成员才有奖金资格，否则仅展示",
+    "fee": "免费",
+    "prize": "现金奖金额待公布；A$500,000为按1500人申领估算的总奖品及合作权益价值，非现金奖池；证书",
+    "official_url": "https://www.fundexglobal.vc/hackathon",
+    "rules_url": "https://www.fundexglobal.vc/hackathon",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Beyond the Prompt 2027 AI Hackathon",
+      "region": "Australia / Global online (prize teams require Australian resident)",
+      "organizer": "Fundex Global",
+      "timezone": "UTC 12:00 (20:00 Beijing); submission Jan 25 00:00 UTC",
+      "eligibility": "Worldwide 18+; register/lock teams by Jan 20 12:00 UTC (matching requests by Jan 17 23:59 UTC); create a usable AI tool during Jan 23–25; prize teams require contributing Australia resident; otherwise showcase only",
+      "fee": "Free",
+      "prize": "Cash award amounts TBA; AUD 500,000 estimated total value of prizes/perks assuming 1,500 participants claim benefits, not a cash pool; certificates"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "ai-ml",
+      "software"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "online",
+      "eligibility_scope": "global",
+      "country_code": "AU"
+    },
+    "source_meta": {
+      "source_id": "fundex-global-hackathon",
+      "source_tier": "official-page",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "evidence_urls": [
+        "https://www.fundexglobal.vc/hackathon"
+      ]
+    }
   }
 ]

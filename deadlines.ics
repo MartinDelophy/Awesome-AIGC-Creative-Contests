@@ -19,6 +19,21 @@ URL:https://itch.io/jam/slapjam-ai-4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:prompty-awards-2026@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: The Prompty Awards 2026 — AI Fiction
+DESCRIPTION:18+ worldwide\; original English-language book-length fiction (
+ translated works accepted)\, >=10\,000 words\, >=50% final prose AI-genera
+ ted\; disclose AI\; published work eligible if completed within 12 months 
+ before submission\nTime zone: Time zone and exact cutoff not stated\nFee: 
+ US$40 regular (US$25 earlybird ended)\nPrize: US$1\,000 cash Grand Prize a
+ nd publication opportunity\; genre gold/silver awards
+URL:https://promptyawards.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jiangsu-fire-safety-aigc-2026@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -47,6 +62,80 @@ DESCRIPTION:Individuals or teams of any nationality and age\; guardian cons
   Free\nPrize: Over JPY 500\,000 total\; JPY 100\,000 each for short/animat
  ion and JPY 50\,000 commercial
 URL:https://www.omnitokyo.com/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:okaypic-new-year-video-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: OkayPic New Year 2027 AI Video Contest
+DESCRIPTION:OkayPic Flow users\; new or existing New Year themed Flow video
+ \, share to Explore and select contest entry\; one prize per person\; open
+  at Dec 26 announcement\nTime zone: EST 23:59 (Jan 4 12:59 Beijing)\nFee: 
+ Free entry\; normal production charges apply\nPrize: 15 winners share US$1
+ 10 in OkayPic credits\, top US$20 credits\; noncash
+URL:https://okaypic.com/blog/new-year-2027-ai-video-contest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:omni-errata-first-cut-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: OMNI ERRATA: First Cut 2027
+DESCRIPTION:Worldwide creators and studios\; 30 sec–3 min work created wi
+ th 90% generative AI tools\, meaningful human direction and disclosure\; F
+ irst Cut live competition only\, Artist Films is separate noncompetitive s
+ creening\nTime zone: Time zone not stated\nFee: Free\nPrize: 20 finalists 
+ receive official laurels and screening\; live jury chooses winner\; no cas
+ h amount announced
+URL:https://filmfreeway.com/ERRATA2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:picsart-seedance-26-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Picsart × Seedance 2.6: My Best Creation
+DESCRIPTION:18+\; original 15 sec–4 min 1080p video made with Seedance 2.
+ 6\; submit through Picsart Challenges\, up to 3 distinct entries\; social 
+ posting optional\nTime zone: UTC 15:00 (23:00 Beijing)\nFee: Free entry\; 
+ production costs separate\nPrize: Five US$5\,000 cash awards\, US$25\,000 
+ total
+URL:https://picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6
+ b292c3ffc49c0cd042b5f66/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aicd-app-agent-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: AICD Global Hackathon 2027: App + Agent
+DESCRIPTION:Worldwide students and professionals\, teams 2–5\; apply with
+  idea\, build from Jan 16\, submit app and AI agent plus video by Feb 7 23
+ :59 Paris\; any model\, human control\, public/synthetic data\; national\,
+  continental and global stages\nTime zone: Paris CET 23:59 (Jan 6 06:59 Be
+ ijing)\nFee: Free\nPrize: Global winner trophy\, certificates and case-stu
+ dy exposure\; optional Adaption award: US$1\,000 credits and access per wi
+ nning team member (noncash)
+URL:https://aicommunitydays.ai/hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:duomika-holiday-ai-game-jam-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Duomika Holiday & New Year AI Game Jam #1
+DESCRIPTION:Create an AI-assisted new HTML5 browser game on Winter Spark & 
+ Instant Joy\, or improve an open-source Duomika game with AI\; minors need
+  guardian consent\; publish on platform\, no engagement manipulation\nTime
+  zone: UTC 23:59 (Jan 6 07:59 Beijing)\nFee: Free\nPrize: US$100 cash pool
+ \, US$50/30/20 top three plus features
+URL:https://duomika.com/jam
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -80,6 +169,36 @@ DESCRIPTION:China-wide creators\, teams represented by one individual\; new
  nFee: Free public track\nPrize: CNY 450\,000 cash work awards total\; CNY 
  100\,000 first prize
 URL:https://www.hdopc.com/competition/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:picsart-firegoat-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Picsart Made with Firegoat 1.0 Challenge
+DESCRIPTION:18+ with eligible Picsart account\; original video at least 10 
+ seconds with substantial visuals from Firegoat 1.0\; up to 3 distinct entr
+ ies\; social posting optional\nTime zone: UTC 15:00 (23:00 Beijing)\nFee: 
+ Free entry\; production costs separate\nPrize: Five US$5\,000 cash awards\
+ , US$25\,000 total
+URL:https://picsart.com/challenges/made-with-firegoat-10-6b2a8a15fc49c0cd04
+ 5e480f/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:piclumen-happywan-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: PicLumen × HappyWan Creator Challenge
+DESCRIPTION:18+ eligible PicLumen account\; >=70% runtime generated with Ha
+ ppyWan on PicLumen\; MP4 480p+\, 16:9 or 9:16\, 5 sec clip accepted\; subm
+ it on challenge page or official Discord\nTime zone: UTC+8 23:59\nFee: Fre
+ e entry\; limited free generations subject to account benefit and availabi
+ lity\nPrize: US$2\,250 cash and 190\,000 Lumens\; Grand Prize US$1\,500 pl
+ us 50\,000 Lumens
+URL:https://www.piclumen.com/piclumen-happywan-creator-challenge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -193,6 +312,22 @@ URL:https://insilicoawards.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:golden-state-ai-film-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Golden State AI Film Festival 2027
+DESCRIPTION:Filmmakers from California and beyond\; completed Jan 1\, 2024 
+ or later\, substantive AI in a major creative dimension (images\, animatio
+ n\, voice\, music or script)\, any runtime\, English/subtitles\, 1080p MP4
+ /MOV\nTime zone: Time zone not stated\nFee: US$17.50 regular or US$20 fina
+ l per category\; earlybird ended\nPrize: Best film/director/short/document
+ ary/animation/screenplay/cinematography/AI use awards\; no cash amount ann
+ ounced
+URL:https://filmfreeway.com/GoldenStateAIFilmFestival
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rain-film-festival-2027@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270215
@@ -204,6 +339,38 @@ DESCRIPTION:Adults worldwide\, solo or groups\; produced after Jan 1\, 2025
  TC+1)\, 23:59\nFee: Free\nPrize: €1\,500 Best International Film\; €1\
  ,000 Catalonia award\; €150 selected-film screening fee (gross)
 URL:https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dana-ai-film-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Deadline: DANA Film Festival Dubai 2027 — AI Film Competition
+DESCRIPTION:Worldwide 18+ or parent/guardian submission\; completed Jan 1\,
+  2023 or later\, no rough cuts\; up to 180 min\; AI in writing\, visuals\,
+  animation\, sound\, editing or VFX with disclosure\; English subtitles if
+  not English/Arabic\; no prior DANA screening\nTime zone: Time zone not st
+ ated on FilmFreeway entry listing\nFee: AI Film category AED299 through Ja
+ n 31\, AED409 extended\; member discounts per listing\nPrize: Best AI Film
+  and Grand Prix eligibility\, trophy\, laurels and certificate\; cash awar
+ d not announced
+URL:https://danafilmfestival.com/ai-film
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genflick-ai-film-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Genflick AI Film Festival New York 2027
+DESCRIPTION:Original AI or hybrid films\; 1–7 min short/animation/music v
+ ideo\, feature up to 100 min\, commercial up to 2 min\; disclose AI tools 
+ and human contribution\; consent for real-person likeness/voice\nTime zone
+ : Time zone not stated\nFee: US$20 earlybird\, US$25 regular\, US$35 late 
+ per category\nPrize: Tokens across 9 categories\, Grand Prix token and cas
+ h breakdown TBA\; screenings
+URL:https://filmfreeway.com/GenflickAIFilmFestival
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -219,6 +386,23 @@ DESCRIPTION:Artists of any country\; one original AI-made song\, no covers\
  0/2\,400 Neural Frames credits (stated values US$299/99/39)\, noncash\; wi
  nner title and platform promotion
 URL:https://fairovision.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkaiiff-unicorn-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Hong Kong AI International Film Festival 2027 — Unicorn
+  Awards
+DESCRIPTION:Worldwide creators\, teams or authorized applicants\; completed
+  Aug 1\, 2026 or later\; AI substantively shapes audiovisual material\, pe
+ rformance\, narrative\, generation or audience experience\, verifiable pro
+ cess\; interactive works need cinematic expression\; no fixed AI percentag
+ e\nTime zone: Hong Kong time 23:59 (UTC+8)\nFee: US$99 per work\; applicab
+ le Innovation and three Silver awards no extra entry fee\nPrize: Seven Uni
+ corn Awards and jury recognition\; cash amounts not announced
+URL:https://www.hkaiiff.org/en/watch/2027-call-for-entries
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -253,6 +437,22 @@ DESCRIPTION:Worldwide individuals\, teams or organizations\; films\, standa
  aces of EUR 1\,000 each\, EUR 18\,000 total\; separate noncash industry aw
  ards
 URL:https://www.eucnff.com/ai-cinema/call-for-entries/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-ai-festival-2027@awesome-aigc-creative-contests
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Deadline: 4th Rome AI Festival
+DESCRIPTION:Filmmakers and photographers worldwide 18+\; completed after Ja
+ n 1\, 2024\; significant generative AI\, 100–300 word AI statement\, Eng
+ lish subtitles for non-English dialogue\; shorts\, vertical drama\, series
+ /pilot\, hybrid work\, photography\nTime zone: Time zone not stated\nFee: 
+ Varies by category and stage\; narrative shorts US$6/12/17\; many other ca
+ tegories US$5–10\nPrize: Category recognition\, screenings and potential
+  selected distribution\; cash awards not announced
+URL:https://filmfreeway.com/RomeAIFestival
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

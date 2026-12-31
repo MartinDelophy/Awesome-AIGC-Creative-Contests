@@ -1,7 +1,7 @@
 {
   "$schema": "./manifest.schema.json",
   "version": 1,
-  "updated_on": "2026-12-30",
+  "updated_on": "2026-12-31",
   "default_core_path": "../contests.json",
   "datasets": [
     {
@@ -19,7 +19,7 @@
         "GLOBAL",
         "US"
       ],
-      "record_count": 2,
+      "record_count": 5,
       "default_included": false
     },
     {
