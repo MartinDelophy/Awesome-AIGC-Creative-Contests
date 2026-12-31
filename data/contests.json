@@ -541,5 +541,358 @@
       "fee": "Free",
       "prize": "Each of four grand prizes: US$10,000 cash and 500,000 Runway credits; US$40,000 cash total plus credits"
     }
+  },
+  {
+    "id": "picsart-seedance-26-2027",
+    "title": "Picsart × Seedance 2.6 创作挑战",
+    "region": "全球线上（意大利、巴西、日本、魁北克及受制裁地区除外）",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Picsart, Inc.",
+    "start_date": "2026-12-21",
+    "deadline": "2027-01-04",
+    "timezone": "UTC 15:00（北京时间23:00）",
+    "eligibility": "18岁以上；用Seedance 2.6制作15秒–4分钟、1080p原创视频，在Picsart Challenges投稿；最多3件；社媒非必需",
+    "fee": "免费参赛；生成成本另计",
+    "prize": "5名各US$5,000，共US$25,000现金",
+    "official_url": "https://picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6b292c3ffc49c0cd042b5f66/",
+    "rules_url": "https://picsart.com/picsart-seedance-2-6-challenge-official-rules/",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Picsart × Seedance 2.6: My Best Creation",
+      "region": "Global online (Italy, Brazil, Japan, Quebec and sanctioned jurisdictions excluded)",
+      "organizer": "Picsart, Inc.",
+      "timezone": "UTC 15:00 (23:00 Beijing)",
+      "eligibility": "18+; original 15 sec–4 min 1080p video made with Seedance 2.6; submit through Picsart Challenges, up to 3 distinct entries; social posting optional",
+      "fee": "Free entry; production costs separate",
+      "prize": "Five US$5,000 cash awards, US$25,000 total"
+    }
+  },
+  {
+    "id": "picsart-firegoat-2027",
+    "title": "Picsart Firegoat 1.0 创作挑战",
+    "region": "全球线上（意大利、巴西、日本、魁北克及受制裁地区除外）",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Picsart, Inc.",
+    "start_date": "2026-12-23",
+    "deadline": "2027-01-07",
+    "timezone": "UTC 15:00（北京时间23:00）",
+    "eligibility": "18岁以上有效Picsart账号；用Firegoat 1.0产生主要画面、至少10秒原创视频；最多3件，社媒非必需且不影响评审",
+    "fee": "免费参赛；生成成本另计",
+    "prize": "5名各US$5,000，共US$25,000现金",
+    "official_url": "https://picsart.com/challenges/made-with-firegoat-10-6b2a8a15fc49c0cd045e480f/",
+    "rules_url": "https://picsart.com/firegoat-1-0-challenge/",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Picsart Made with Firegoat 1.0 Challenge",
+      "region": "Global online (Italy, Brazil, Japan, Quebec and sanctioned jurisdictions excluded)",
+      "organizer": "Picsart, Inc.",
+      "timezone": "UTC 15:00 (23:00 Beijing)",
+      "eligibility": "18+ with eligible Picsart account; original video at least 10 seconds with substantial visuals from Firegoat 1.0; up to 3 distinct entries; social posting optional",
+      "fee": "Free entry; production costs separate",
+      "prize": "Five US$5,000 cash awards, US$25,000 total"
+    }
+  },
+  {
+    "id": "piclumen-happywan-2027",
+    "title": "PicLumen × HappyWan 创作者挑战",
+    "region": "全球线上（服务及领奖地区限制）",
+    "categories": [
+      "video"
+    ],
+    "organizer": "PicLumen、Alibaba",
+    "start_date": "2026-12-15",
+    "deadline": "2027-01-14",
+    "timezone": "北京时间 23:59",
+    "eligibility": "18岁以上PicLumen用户；HappyWan在PicLumen中生成的画面须占成片时长70%以上；MP4、480p以上，16:9或9:16；可投5秒作品；活动页或官方Discord提交",
+    "fee": "免费参赛；有有限免费生成，按账号权益及总量分配",
+    "prize": "US$2,250现金及190,000 Lumens；大奖US$1,500及50,000 Lumens",
+    "official_url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+    "rules_url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "PicLumen × HappyWan Creator Challenge",
+      "region": "Global online, subject to service and payout availability",
+      "organizer": "PicLumen and Alibaba",
+      "timezone": "UTC+8 23:59",
+      "eligibility": "18+ eligible PicLumen account; >=70% runtime generated with HappyWan on PicLumen; MP4 480p+, 16:9 or 9:16, 5 sec clip accepted; submit on challenge page or official Discord",
+      "fee": "Free entry; limited free generations subject to account benefit and availability",
+      "prize": "US$2,250 cash and 190,000 Lumens; Grand Prize US$1,500 plus 50,000 Lumens"
+    }
+  },
+  {
+    "id": "okaypic-new-year-video-2027",
+    "title": "OkayPic 2027 新年AI视频挑战",
+    "region": "全球线上（地区限制未注明）",
+    "categories": [
+      "video"
+    ],
+    "organizer": "OkayPic",
+    "start_date": "2026-12-26",
+    "deadline": "2027-01-03",
+    "timezone": "美国东部时间 EST 23:59（北京时间1月4日12:59）",
+    "eligibility": "OkayPic Flow 用户；制作或使用符合新年主题的既有Flow视频，分享至Explore并勾选比赛，每人仅可获一个奖；12月26日公告已开放",
+    "fee": "免费参赛，制作按正常平台价格",
+    "prize": "15名共US$110等值OkayPic积分，最高US$20积分，不可提现",
+    "official_url": "https://okaypic.com/blog/new-year-2027-ai-video-contest",
+    "rules_url": "https://okaypic.com/blog/new-year-2027-ai-video-contest",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "OkayPic New Year 2027 AI Video Contest",
+      "region": "Global online (geographical restrictions not stated)",
+      "organizer": "OkayPic",
+      "timezone": "EST 23:59 (Jan 4 12:59 Beijing)",
+      "eligibility": "OkayPic Flow users; new or existing New Year themed Flow video, share to Explore and select contest entry; one prize per person; open at Dec 26 announcement",
+      "fee": "Free entry; normal production charges apply",
+      "prize": "15 winners share US$110 in OkayPic credits, top US$20 credits; noncash"
+    }
+  },
+  {
+    "id": "prompty-awards-2026",
+    "title": "The Prompty Awards AI小说奖",
+    "region": "全球线上（法律限制除外）",
+    "categories": [
+      "text"
+    ],
+    "organizer": "The Prompty Awards",
+    "start_date": "2026-09-01",
+    "deadline": "2026-12-31",
+    "timezone": "官网未注明时区或具体时刻",
+    "eligibility": "全球18岁以上个人；英语原创小说（可译自其他语言），至少10,000词，最终正文至少50%由AI生成；披露AI流程；已发表作品完成时间须在投稿前12个月内",
+    "fee": "常规 US$40（早鸟US$25已结束）",
+    "prize": "大奖US$1,000现金及出版机会；各类别金银奖",
+    "official_url": "https://promptyawards.com/",
+    "rules_url": "https://promptyawards.com/rules/",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "The Prompty Awards 2026 — AI Fiction",
+      "region": "Global online, subject to applicable law",
+      "organizer": "The Prompty Awards",
+      "timezone": "Time zone and exact cutoff not stated",
+      "eligibility": "18+ worldwide; original English-language book-length fiction (translated works accepted), >=10,000 words, >=50% final prose AI-generated; disclose AI; published work eligible if completed within 12 months before submission",
+      "fee": "US$40 regular (US$25 earlybird ended)",
+      "prize": "US$1,000 cash Grand Prize and publication opportunity; genre gold/silver awards"
+    }
+  },
+  {
+    "id": "rome-ai-festival-2027",
+    "title": "第四届罗马 AI 电影节",
+    "region": "意大利 / 全球开放",
+    "categories": [
+      "video",
+      "image"
+    ],
+    "organizer": "Rome AI Festival by VIA",
+    "start_date": "2026-11-06",
+    "deadline": "2027-03-16",
+    "timezone": "官网未注明时区",
+    "eligibility": "全球18岁以上电影及摄影创作者；2024年1月1日后完成，生成AI实质参与，100–300词创作声明，非英语需英文字幕；短片、竖屏短剧、剧集/试播、混合制作、摄影",
+    "fee": "按类别和阶段收费；叙事短片早鸟US$6、常规US$12、最终US$17；其他类别多为US$5–10",
+    "prize": "分类奖、展映、精选作品分发机会；现金奖未公布",
+    "official_url": "https://filmfreeway.com/RomeAIFestival",
+    "rules_url": "https://filmfreeway.com/RomeAIFestival",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "4th Rome AI Festival",
+      "region": "Italy / Open worldwide",
+      "organizer": "Rome AI Festival by VIA",
+      "timezone": "Time zone not stated",
+      "eligibility": "Filmmakers and photographers worldwide 18+; completed after Jan 1, 2024; significant generative AI, 100–300 word AI statement, English subtitles for non-English dialogue; shorts, vertical drama, series/pilot, hybrid work, photography",
+      "fee": "Varies by category and stage; narrative shorts US$6/12/17; many other categories US$5–10",
+      "prize": "Category recognition, screenings and potential selected distribution; cash awards not announced"
+    }
+  },
+  {
+    "id": "genflick-ai-film-2027",
+    "title": "Genflick 纽约AI电影节",
+    "region": "美国纽约 / 线上征集（国籍限制未注明）",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Genflick",
+    "start_date": "2026-12-08",
+    "deadline": "2027-02-26",
+    "timezone": "官网未注明时区",
+    "eligibility": "原创AI或混合电影；短片/动画/MV 1–7分钟、长片最多100分钟、广告最多2分钟；披露AI工具与人类创意贡献；不得未经同意使用真实人物肖像或声音",
+    "fee": "每类别早鸟US$20、常规US$25、最终US$35",
+    "prize": "九类别Genflick代币，大奖代币及现金数额待公布；展映",
+    "official_url": "https://filmfreeway.com/GenflickAIFilmFestival",
+    "rules_url": "https://filmfreeway.com/GenflickAIFilmFestival",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Genflick AI Film Festival New York 2027",
+      "region": "New York, US / Online submissions (nationality restrictions not stated)",
+      "organizer": "Genflick",
+      "timezone": "Time zone not stated",
+      "eligibility": "Original AI or hybrid films; 1–7 min short/animation/music video, feature up to 100 min, commercial up to 2 min; disclose AI tools and human contribution; consent for real-person likeness/voice",
+      "fee": "US$20 earlybird, US$25 regular, US$35 late per category",
+      "prize": "Tokens across 9 categories, Grand Prix token and cash breakdown TBA; screenings"
+    }
+  },
+  {
+    "id": "golden-state-ai-film-2027",
+    "title": "Golden State AI 电影节",
+    "region": "美国加利福尼亚 / 全球创作者",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Golden State AI Film Festival",
+    "start_date": "2026-11-27",
+    "deadline": "2027-02-12",
+    "timezone": "官网未注明时区",
+    "eligibility": "各地创作者，2024年1月1日后完成；AI实质参与图像、动画、声音、音乐或剧本之一，非轻微修补；不限时长，英文或英文字幕，1080p MP4/MOV",
+    "fee": "每奖项常规US$17.50，最终US$20；早鸟已结束",
+    "prize": "最佳影片、导演、短片、纪录片、动画、剧本、摄影及AI使用奖；现金未公布",
+    "official_url": "https://filmfreeway.com/GoldenStateAIFilmFestival",
+    "rules_url": "https://filmfreeway.com/GoldenStateAIFilmFestival",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Golden State AI Film Festival 2027",
+      "region": "California, US / Filmmakers worldwide",
+      "organizer": "Golden State AI Film Festival",
+      "timezone": "Time zone not stated",
+      "eligibility": "Filmmakers from California and beyond; completed Jan 1, 2024 or later, substantive AI in a major creative dimension (images, animation, voice, music or script), any runtime, English/subtitles, 1080p MP4/MOV",
+      "fee": "US$17.50 regular or US$20 final per category; earlybird ended",
+      "prize": "Best film/director/short/documentary/animation/screenplay/cinematography/AI use awards; no cash amount announced"
+    }
+  },
+  {
+    "id": "omni-errata-first-cut-2027",
+    "title": "OMNI ERRATA：First Cut AI短片赛",
+    "region": "澳大利亚悉尼 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "OMNI International AI Film Festival、UNSW Founders、UNSW",
+    "start_date": "2026-12-01",
+    "deadline": "2027-01-04",
+    "timezone": "官网未注明时区",
+    "eligibility": "不限国籍居住地；30秒–3分钟创作，使用90%生成式AI工具，须有实质人类创意判断、真实披露；仅First Cut竞赛，Artist Films为另行非竞赛展映",
+    "fee": "免费",
+    "prize": "20名入围获电子桂冠和现场展映，现场评出获奖者；未公布现金奖",
+    "official_url": "https://filmfreeway.com/ERRATA2027",
+    "rules_url": "https://filmfreeway.com/ERRATA2027",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "OMNI ERRATA: First Cut 2027",
+      "region": "Sydney, Australia / Open worldwide",
+      "organizer": "OMNI International AI Film Festival, UNSW Founders and UNSW",
+      "timezone": "Time zone not stated",
+      "eligibility": "Worldwide creators and studios; 30 sec–3 min work created with 90% generative AI tools, meaningful human direction and disclosure; First Cut live competition only, Artist Films is separate noncompetitive screening",
+      "fee": "Free",
+      "prize": "20 finalists receive official laurels and screening; live jury chooses winner; no cash amount announced"
+    }
+  },
+  {
+    "id": "hkaiiff-unicorn-2027",
+    "title": "香港AI国际电影节 HKAIIFF 2027（独角兽奖）",
+    "region": "中国香港 / 全球开放",
+    "categories": [
+      "video",
+      "app"
+    ],
+    "organizer": "HKAIIFF 香港AI国际电影节",
+    "start_date": "2026-10-01",
+    "deadline": "2027-03-01",
+    "timezone": "香港时间 23:59（UTC+8）",
+    "eligibility": "全球创作者、团队或获授权报名主体；2026年8月1日后完成，AI实质参与主要视听材料、表演、叙事、生成机制或观众体验；提交成品和可核验流程，互动作品须有电影表达；不设固定AI比例",
+    "fee": "US$99/件；同作品适用创新奖或三项银奖不另收费",
+    "prize": "七项独角兽奖及评审荣誉；未公布现金奖金",
+    "official_url": "https://www.hkaiiff.org/en/watch/2027-call-for-entries",
+    "rules_url": "https://www.hkaiiff.org/org/documents/2027/HKAIIFF-FEST-2027-001_v1.4_en.pdf",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Hong Kong AI International Film Festival 2027 — Unicorn Awards",
+      "region": "Hong Kong, China / Open worldwide",
+      "organizer": "HKAIIFF",
+      "timezone": "Hong Kong time 23:59 (UTC+8)",
+      "eligibility": "Worldwide creators, teams or authorized applicants; completed Aug 1, 2026 or later; AI substantively shapes audiovisual material, performance, narrative, generation or audience experience, verifiable process; interactive works need cinematic expression; no fixed AI percentage",
+      "fee": "US$99 per work; applicable Innovation and three Silver awards no extra entry fee",
+      "prize": "Seven Unicorn Awards and jury recognition; cash amounts not announced"
+    }
+  },
+  {
+    "id": "dana-ai-film-2027",
+    "title": "DANA 迪拜电影节 — AI Film 竞赛",
+    "region": "阿联酋迪拜 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "DanaX LLC",
+    "start_date": "2026-07-17",
+    "deadline": "2027-02-24",
+    "timezone": "FilmFreeway官方报名页未注明时区",
+    "eligibility": "全球18岁以上或由监护人提交；2023年1月1日后完成，不收粗剪；最长180分钟，AI用于编剧、视觉、动画、声音、剪辑或特效并披露；非英阿语需英文字幕",
+    "fee": "AI Film类别至1月31日 AED299；最终 AED409；会员折扣另见规则",
+    "prize": "最佳AI影片、可角逐总大奖，奖杯、桂冠、证书；无公布现金奖",
+    "official_url": "https://danafilmfestival.com/ai-film",
+    "rules_url": "https://filmfreeway.com/danafilmfestival",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "DANA Film Festival Dubai 2027 — AI Film Competition",
+      "region": "Dubai, UAE / Open worldwide",
+      "organizer": "DanaX LLC",
+      "timezone": "Time zone not stated on FilmFreeway entry listing",
+      "eligibility": "Worldwide 18+ or parent/guardian submission; completed Jan 1, 2023 or later, no rough cuts; up to 180 min; AI in writing, visuals, animation, sound, editing or VFX with disclosure; English subtitles if not English/Arabic; no prior DANA screening",
+      "fee": "AI Film category AED299 through Jan 31, AED409 extended; member discounts per listing",
+      "prize": "Best AI Film and Grand Prix eligibility, trophy, laurels and certificate; cash award not announced"
+    }
+  },
+  {
+    "id": "aicd-app-agent-2027",
+    "title": "AICD 全球 App + Agent 黑客松 2027",
+    "region": "全球线上（含中国赛区）",
+    "categories": [
+      "app"
+    ],
+    "organizer": "AI Community Days (AICD)",
+    "start_date": "2026-12-01",
+    "deadline": "2027-01-05",
+    "timezone": "巴黎 CET 23:59（北京时间1月6日06:59）",
+    "eligibility": "全球学生/专业人士2–5人组队；报名先交创意，1月16日开赛，2月7日巴黎23:59提交App及AI Agent、演示视频；任意模型，有人类控制，公开或合成数据；国家、洲际和全球轮",
+    "fee": "免费",
+    "prize": "全球冠军奖杯、证书、案例推广；Adaption专项每队员US$1,000额度及权益（非现金）",
+    "official_url": "https://aicommunitydays.ai/hackathon",
+    "rules_url": "https://aicommunitydays.ai/hackathon",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "AICD Global Hackathon 2027: App + Agent",
+      "region": "Global online (including China round)",
+      "organizer": "AI Community Days (AICD)",
+      "timezone": "Paris CET 23:59 (Jan 6 06:59 Beijing)",
+      "eligibility": "Worldwide students and professionals, teams 2–5; apply with idea, build from Jan 16, submit app and AI agent plus video by Feb 7 23:59 Paris; any model, human control, public/synthetic data; national, continental and global stages",
+      "fee": "Free",
+      "prize": "Global winner trophy, certificates and case-study exposure; optional Adaption award: US$1,000 credits and access per winning team member (noncash)"
+    }
+  },
+  {
+    "id": "duomika-holiday-ai-game-jam-2027",
+    "title": "Duomika Holiday & New Year AI Game Jam #1",
+    "region": "全球线上",
+    "categories": [
+      "app"
+    ],
+    "organizer": "Duomika",
+    "start_date": "2026-12-22",
+    "deadline": "2027-01-05",
+    "timezone": "UTC 23:59（北京时间1月6日07:59）",
+    "eligibility": "AI辅助制作主题Winter Spark & Instant Joy的原创HTML5可玩游戏，或用AI升级Duomika开源作品；未成年人须监护人同意；在平台公开发布，禁止操纵互动",
+    "fee": "免费",
+    "prize": "US$100现金池，前三名US$50/30/20及平台推荐",
+    "official_url": "https://duomika.com/jam",
+    "rules_url": "https://duomika.com/jam",
+    "verified_on": "2026-12-31",
+    "en": {
+      "title": "Duomika Holiday & New Year AI Game Jam #1",
+      "region": "Global online",
+      "organizer": "Duomika",
+      "timezone": "UTC 23:59 (Jan 6 07:59 Beijing)",
+      "eligibility": "Create an AI-assisted new HTML5 browser game on Winter Spark & Instant Joy, or improve an open-source Duomika game with AI; minors need guardian consent; publish on platform, no engagement manipulation",
+      "fee": "Free",
+      "prize": "US$100 cash pool, US$50/30/20 top three plus features"
+    }
   }
 ]

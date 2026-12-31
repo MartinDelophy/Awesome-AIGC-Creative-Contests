@@ -1007,5 +1007,405 @@
       "type": "manual"
     },
     "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "nextsound-awards",
+    "name": "NEXT SOUND Awards",
+    "url": "https://nextsoundawards.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "itch-game-jams",
+    "name": "itch.io Game Jams",
+    "url": "https://itch.io/jams/upcoming",
+    "source_kind": "official-platform",
+    "trust_tier": "trusted-platform",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "games"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "fundex-global-hackathon",
+    "name": "Fundex Global Hackathon",
+    "url": "https://www.fundexglobal.vc/hackathon",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "software"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "picsart-challenges",
+    "name": "Picsart Challenges",
+    "url": "https://picsart.com/challenges/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "piclumen-challenges",
+    "name": "PicLumen Creator Challenges",
+    "url": "https://www.piclumen.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "okaypic-contests",
+    "name": "OkayPic contests",
+    "url": "https://okaypic.com/blog/new-year-2027-ai-video-contest",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "prompty-awards",
+    "name": "Prompty Awards",
+    "url": "https://promptyawards.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "writing"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "hkaiiff-unicorn",
+    "name": "HKAIIFF",
+    "url": "https://www.hkaiiff.org/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "aicd-hackathon",
+    "name": "AI Community Days Global Hackathon",
+    "url": "https://aicommunitydays.ai/hackathon",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "software"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "duomika-jam",
+    "name": "Duomika Game Jams",
+    "url": "https://duomika.com/jam",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "games"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "pixai-contests",
+    "name": "PixAI contests",
+    "url": "https://pixai.art/contest",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "flick-festival",
+    "name": "Flick AI Film Festival",
+    "url": "https://flick.art/festival",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "pixverse-challenges",
+    "name": "PixVerse challenges",
+    "url": "https://app.pixverse.ai/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "reelflix-competition",
+    "name": "ReelFlix competition",
+    "url": "https://reelflix.app/competition",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "flova-activities",
+    "name": "FlovaAI 活动",
+    "url": "https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "cut-prize",
+    "name": "CUT Prize",
+    "url": "https://cutprize.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "ES"
+    ],
+    "industries": [
+      "ai-ml",
+      "architecture"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "vox9-awards",
+    "name": "Vox9 Short Story Awards",
+    "url": "https://vox9.io/awards.html",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "writing"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "inai-awards",
+    "name": "International AI Awards",
+    "url": "https://www.inaiawards.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "innovation"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "goldgen-hk",
+    "name": "香港国际AI电影节 GoldGen",
+    "url": "https://aiff-hk.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "souna-music",
+    "name": "Souna Selects",
+    "url": "https://www.souna.app/selects",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
   }
 ]
