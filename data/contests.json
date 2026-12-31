@@ -1,32 +1,5 @@
 [
   {
-    "id": "jiangsu-fire-safety-aigc-2026",
-    "title": "首届江苏省消防宣传 AIGC 短视频创作大赛",
-    "region": "中国江苏",
-    "categories": [
-      "video"
-    ],
-    "organizer": "江苏省委宣传部、省委网信办、省人社厅、省数据局、省广电局、省消防救援总队",
-    "start_date": "2026-12-10",
-    "deadline": "2026-12-31",
-    "timezone": "官网未明确时区；12月31日24时（邮箱记录为准）",
-    "eligibility": "个人、团队或单位；原创未公开的消防科普短视频15秒–2分钟或3–10集短剧；AI标注，非中文需中文字幕；12月10日公告已开放",
-    "fee": "免费",
-    "prize": "奖金（金额未公布）、证书、奖杯、奖牌",
-    "official_url": "https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.html",
-    "rules_url": "https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.html",
-    "verified_on": "2026-12-30",
-    "en": {
-      "title": "First Jiangsu Fire Safety AIGC Short Video Competition",
-      "region": "Jiangsu, China",
-      "organizer": "Jiangsu provincial publicity, cyberspace, human resources, data, broadcasting and fire rescue authorities",
-      "timezone": "Time zone not stated; December 31 at 24:00, email receipt controls",
-      "eligibility": "Individuals, teams or organizations; unpublished original 15 sec–2 min fire-safety videos or 3–10 episode series; AI labeling; Chinese subtitles for other languages; open as of Dec 10 notice",
-      "fee": "Free",
-      "prize": "Cash awards (amounts not stated), certificates, trophies and medals"
-    }
-  },
-  {
     "id": "aigc-asia-university-2027",
     "title": "2027 全球高校 AIGC 创作大赛：历史建筑",
     "region": "中国香港 / 全球开放",
@@ -133,33 +106,6 @@
       "eligibility": "Adults 18+ or higher local age of majority; individuals or teams; 3–10 min narrative featuring AI-generated video; disclose AI techniques; Runway, YouTube or Vimeo links; film track only",
       "fee": "Free",
       "prize": "Film Grand Prix US$50,000 + 1,000,000 Runway credits; other placement awards"
-    }
-  },
-  {
-    "id": "slapjam-ai-4-2026",
-    "title": "Slapjam #4 AI 游戏创作赛",
-    "region": "全球线上",
-    "categories": [
-      "app"
-    ],
-    "organizer": "Slapjam",
-    "start_date": "2026-12-29",
-    "deadline": "2026-12-31",
-    "timezone": "UTC 15:00（北京时间23:00）",
-    "eligibility": "个人、团队或自主AI；48小时内用AI制作新游戏，主题10 Seconds；竖屏触控 HTML5 游戏，itch.io 在线可玩",
-    "fee": "免费",
-    "prize": "现金奖池 US$500；第一名 US$150，主题奖 US$125",
-    "official_url": "https://itch.io/jam/slapjam-ai-4",
-    "rules_url": "https://slapjam.ai/",
-    "verified_on": "2026-12-30",
-    "en": {
-      "title": "Slapjam #4 AI Game Jam",
-      "region": "Global online",
-      "organizer": "Slapjam",
-      "timezone": "UTC, 15:00",
-      "eligibility": "Solo creators, teams or AI agents; build a new AI-assisted game within the 48-hour jam on the theme 10 Seconds; mobile portrait touch-friendly HTML5, playable on itch.io",
-      "fee": "Free",
-      "prize": "US$500 cash pool; US$150 first place, US$125 theme award"
     }
   },
   {
@@ -648,33 +594,6 @@
       "eligibility": "OkayPic Flow users; new or existing New Year themed Flow video, share to Explore and select contest entry; one prize per person; open at Dec 26 announcement",
       "fee": "Free entry; normal production charges apply",
       "prize": "15 winners share US$110 in OkayPic credits, top US$20 credits; noncash"
-    }
-  },
-  {
-    "id": "prompty-awards-2026",
-    "title": "The Prompty Awards AI小说奖",
-    "region": "全球线上（法律限制除外）",
-    "categories": [
-      "text"
-    ],
-    "organizer": "The Prompty Awards",
-    "start_date": "2026-09-01",
-    "deadline": "2026-12-31",
-    "timezone": "官网未注明时区或具体时刻",
-    "eligibility": "全球18岁以上个人；英语原创小说（可译自其他语言），至少10,000词，最终正文至少50%由AI生成；披露AI流程；已发表作品完成时间须在投稿前12个月内",
-    "fee": "常规 US$40（早鸟US$25已结束）",
-    "prize": "大奖US$1,000现金及出版机会；各类别金银奖",
-    "official_url": "https://promptyawards.com/",
-    "rules_url": "https://promptyawards.com/rules/",
-    "verified_on": "2026-12-31",
-    "en": {
-      "title": "The Prompty Awards 2026 — AI Fiction",
-      "region": "Global online, subject to applicable law",
-      "organizer": "The Prompty Awards",
-      "timezone": "Time zone and exact cutoff not stated",
-      "eligibility": "18+ worldwide; original English-language book-length fiction (translated works accepted), >=10,000 words, >=50% final prose AI-generated; disclose AI; published work eligible if completed within 12 months before submission",
-      "fee": "US$40 regular (US$25 earlybird ended)",
-      "prize": "US$1,000 cash Grand Prize and publication opportunity; genre gold/silver awards"
     }
   },
   {

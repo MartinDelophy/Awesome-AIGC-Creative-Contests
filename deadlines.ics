@@ -6,50 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:AIGC Creative Contest Deadlines
 X-WR-CALDESC:Current deadlines from Awesome AIGC Creative Contests
 BEGIN:VEVENT
-UID:slapjam-ai-4-2026@awesome-aigc-creative-contests
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Slapjam #4 AI Game Jam
-DESCRIPTION:Solo creators\, teams or AI agents\; build a new AI-assisted ga
- me within the 48-hour jam on the theme 10 Seconds\; mobile portrait touch-
- friendly HTML5\, playable on itch.io\nTime zone: UTC\, 15:00\nFee: Free\nP
- rize: US$500 cash pool\; US$150 first place\, US$125 theme award
-URL:https://itch.io/jam/slapjam-ai-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:prompty-awards-2026@awesome-aigc-creative-contests
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: The Prompty Awards 2026 — AI Fiction
-DESCRIPTION:18+ worldwide\; original English-language book-length fiction (
- translated works accepted)\, >=10\,000 words\, >=50% final prose AI-genera
- ted\; disclose AI\; published work eligible if completed within 12 months 
- before submission\nTime zone: Time zone and exact cutoff not stated\nFee: 
- US$40 regular (US$25 earlybird ended)\nPrize: US$1\,000 cash Grand Prize a
- nd publication opportunity\; genre gold/silver awards
-URL:https://promptyawards.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:jiangsu-fire-safety-aigc-2026@awesome-aigc-creative-contests
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: First Jiangsu Fire Safety AIGC Short Video Competition
-DESCRIPTION:Individuals\, teams or organizations\; unpublished original 15 
- sec–2 min fire-safety videos or 3–10 episode series\; AI labeling\; Ch
- inese subtitles for other languages\; open as of Dec 10 notice\nTime zone:
-  Time zone not stated\; December 31 at 24:00\, email receipt controls\nFee
- : Free\nPrize: Cash awards (amounts not stated)\, certificates\, trophies 
- and medals
-URL:https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.ht
- ml
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:omni-tokyo-2027@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270101
