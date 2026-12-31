@@ -1,7 +1,8 @@
-// Run with Node.js 22 or newer: node --experimental-default-type=module --test tests/site.test.mjs
+// Run with Node.js 24: node --test tests/site.test.mjs (Node 22: --experimental-default-type=module).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { art, dayKey, daysBetween, filterRows, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
 
 const root = new URL('../', import.meta.url);
@@ -19,11 +20,22 @@ const sample = {
 test('each directory record can be displayed with a local poster and silent preview', () => {
   const manifest = json('data/opportunities/manifest.json');
   const rows = json('data/contests.json').concat(...manifest.datasets.map(d=>json('data/opportunities/'+d.path)));
+  const posterPaths = new Set();
+  const posterHashes = new Set();
+  const previewHashes = new Set();
   for (const row of rows) {
     assert.ok(isRecord(row),row.id);
     const poster = art(row);
     assert.ok(existsSync(new URL(poster,root)),poster);
-    assert.ok(existsSync(new URL(poster.replace(/\.webp$/,'.mp4'),root)),poster);
+    const preview = new URL(poster.replace(/\.webp$/,'.mp4'),root);
+    assert.ok(existsSync(preview),poster);
+    assert.ok(!posterPaths.has(poster), 'Duplicate contest cover: ' + row.id + ' (' + poster + ')');
+    posterPaths.add(poster);
+    for (const [file, hashes] of [[new URL(poster,root),posterHashes],[preview,previewHashes]]) {
+      const hash = createHash('sha256').update(readFileSync(file)).digest('hex');
+      assert.ok(!hashes.has(hash),'Duplicate media content: ' + row.id);
+      hashes.add(hash);
+    }
   }
   assert.match(art({...sample,id:'new-contest'}),/\.webp$/);
 });
