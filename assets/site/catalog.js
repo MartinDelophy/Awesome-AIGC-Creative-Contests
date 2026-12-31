@@ -6,17 +6,26 @@ export const daysBetween = (from, to) => (Date.parse(to) - Date.parse(from)) / D
 export const localize = (item, lang) => lang === 'en' ? { ...item, ...item.en } : item;
 
 const offsets = new Map([
-  ['UTC',0], ['JST',540], ['CET',60], ['PST',-480], ['China Standard Time',480],
+  ['UTC',0], ['JST',540], ['CET',60], ['PST',-480], ['EST',-300], ['China Standard Time',480],
 ]);
 function deadlineTime(row) {
   const zone = row.en.timezone.replaceAll('−','-');
-  const time = zone.match(/(?:^|,\s*)([01]\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?\b/);
+  const time = zone.match(/(?:^|[\s,])([01]\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?\b/);
   if (!time || /not stated|not specified|unknown/i.test(zone)) return null;
+  // A fixed primary zone takes precedence over explanatory alternate times.
+  const prefix = zone.slice(0,time.index).trim();
+  const named = prefix.match(/(?:^|\s)(UTC|JST|CET|PST|EST|China Standard Time)$/)?.[1];
   const offset = zone.match(/\bUTC([+-])(\d{1,2})(?::([0-5]\d))?\b/);
-  const minutes = offset ? (offset[1] === '-' ? -1 : 1) * (Number(offset[2]) * 60 + Number(offset[3] || 0))
-    : offsets.get(zone.split(',')[0]);
+  const minutes = named ? offsets.get(named)
+    : offset ? (offset[1] === '-' ? -1 : 1) * (Number(offset[2]) * 60 + Number(offset[3] || 0))
+    : offsets.get(zone.split(',')[0].trim());
   if (minutes == null) return null;
   return Date.parse(row.deadline) + ((+time[1] * 60 + +time[2] - minutes) * 60 + Number(time[3] ?? 59) + 1) * 1000;
+}
+
+export function deadlineDay(row) {
+  const end = deadlineTime(row);
+  return end == null ? row.deadline : dayKey(end - 1);
 }
 
 export function phase(row, now = Date.now()) {
@@ -24,7 +33,7 @@ export function phase(row, now = Date.now()) {
   const end = deadlineTime(row);
   if (end == null ? row.deadline < today : now >= end) return 'closed';
   if (row.start_date > today) return 'upcoming';
-  return daysBetween(today, row.deadline) <= 3 ? 'soon' : 'open';
+  return daysBetween(today, deadlineDay(row)) <= 3 ? 'soon' : 'open';
 }
 
 const artwork = new Map([

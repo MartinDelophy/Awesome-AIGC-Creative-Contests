@@ -1,4 +1,4 @@
-import { art, dayKey, daysBetween, filterRows, isRecord, localize, phase, singleCalendar } from './catalog.js';
+import { art, dayKey, daysBetween, deadlineDay, filterRows, isRecord, localize, phase, singleCalendar } from './catalog.js';
 import { initFilms, initPreviews } from './films.js';
 import { translate } from './words.js';
 
@@ -93,7 +93,7 @@ function saveButton(row) {
 }
 function badge(row) {
   const status = phase(row);
-  const days = daysBetween(dayKey(), row.deadline);
+  const days = daysBetween(dayKey(), deadlineDay(row));
   let label = t(status);
   if (status === 'soon' && days >= 0) {
     label = days === 0 ? t('dueToday') : days === 1 ? t('dueTomorrow') :

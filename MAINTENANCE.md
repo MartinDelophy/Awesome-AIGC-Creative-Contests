@@ -11,7 +11,7 @@ This document describes how the active contest directory is kept accurate. 本�
 - A Codex scheduled task researches current contests, records its crawl status, and pushes a daily data refresh commit. That commit triggers a second workflow which sends a single-page Chinese WeCom digest of recently verified active and upcoming contests.
 - GitHub Pages publishes the generated RSS and ICS files with subscription-friendly content types.
 - Pull requests and pushes to `main` run validation, tests, and generated-file consistency checks.
-- Expired records remain recoverable through Git history.
+- Expired records remain recoverable through Git history. For explicit organizer times that cross Beijing midnight, the date-based prune retains records through the Beijing closing day; Pages hides records at their computed cutoff. The published organizer calendar date is not changed. Missing or unknown time zones retain the existing date-only convention.
 
 ## GitHub Pages / 赛事网站
 

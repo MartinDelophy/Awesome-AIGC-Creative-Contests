@@ -244,7 +244,7 @@ def prune_expired(
         active = [
             record
             for record in records
-            if core.parse_date(record["deadline"], "deadline", record["id"]) >= today
+            if core.last_visible_date(record) >= today
         ]
         if active != records:
             removed += len(records) - len(active)
