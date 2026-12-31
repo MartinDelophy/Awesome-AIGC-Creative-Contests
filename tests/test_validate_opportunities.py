@@ -88,6 +88,28 @@ class OpportunityDatasetTests(unittest.TestCase):
                     today=date.today(),
                 )
 
+    def test_prune_waits_until_after_beijing_cutoff_day(self):
+        with self.copied_bundle() as bundle:
+            manifest_path = bundle / "manifest.json"
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            for dataset in manifest["datasets"]:
+                records = []
+                if dataset["id"] == "global":
+                    row = sample_opportunity()
+                    row["deadline"] = "2026-12-31"
+                    row["en"]["timezone"] = "UTC 23:59 (Jan 1 07:59 Beijing)"
+                    records.append(row)
+                (bundle / dataset["path"]).write_text(json.dumps(records), encoding="utf-8")
+                dataset["record_count"] = len(records)
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            core_path = bundle.parent / f"{bundle.name}-core.json"
+            self.addCleanup(core_path.unlink)
+            core_path.write_text("[]", encoding="utf-8")
+            args = dict(manifest_path=manifest_path, core_path=core_path,
+                        sources_path=ROOT / "data" / "sources.json")
+            self.assertEqual(validate_opportunities.prune_expired(today=date(2027, 1, 1), **args), 0)
+            self.assertEqual(validate_opportunities.prune_expired(today=date(2027, 1, 2), **args), 1)
+
     def copied_bundle(self):
         temporary = tempfile.TemporaryDirectory()
         bundle = Path(temporary.name)

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { art, dayKey, daysBetween, filterRows, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
+import { art, dayKey, daysBetween, deadlineDay, filterRows, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
 
 const root = new URL('../', import.meta.url);
 const json = path => JSON.parse(readFileSync(new URL(path,root),'utf8'));
@@ -63,12 +63,28 @@ test('explicit times and organizer offsets are preserved even across local midni
     ['JST, 16:59:59 (Dec 30 23:59:59 PST)','2026-12-31T08:00:00Z'],
     ['IST, 23:59 (UTC+5:30)','2026-12-31T18:30:00Z'],
     ['PST, 23:59 (UTC−8)','2027-01-01T08:00:00Z'],
-    ['China Standard Time, 23:59:59','2026-12-31T16:00:00Z']
+    ['China Standard Time, 23:59:59','2026-12-31T16:00:00Z'],
+    ['UTC 23:59 (Jan 1 07:59 Beijing)','2027-01-01T00:00:00Z'],
+    ['Brussels CET 23:59 (Jan 1 06:59 Beijing)','2026-12-31T23:00:00Z'],
+    ['UTC 22:00 (Jan 1 06:00 Beijing)','2026-12-31T22:01:00Z'],
+    ['EST 23:59 (Jan 1 12:59 Beijing)','2027-01-01T05:00:00Z'],
+    ['UTC+8 23:59','2026-12-31T16:00:00Z'],
+    ['Hong Kong time 23:59 (UTC+8)','2026-12-31T16:00:00Z'],
+    ['IST 23:59 (UTC+5:30)','2026-12-31T18:30:00Z'],
+    ['Eastern time, 11:59:59 (EDT, UTC−4)','2026-12-31T16:00:00Z']
   ]) {
     const row={...sample,en:{...sample.en,timezone}};
     assert.equal(phase(row,Date.parse(end)-1),'soon',timezone);
     assert.equal(phase(row,Date.parse(end)),'closed',timezone);
   }
+});
+
+test('late organizer deadline remains on the site after Beijing midnight', () => {
+  const row={...sample,en:{...sample.en,timezone:'UTC 23:59 (Jan 1 07:59 Beijing)'}};
+  const midnight=Date.parse('2026-12-31T16:00:00Z');
+  assert.equal(deadlineDay(row),'2027-01-01');
+  assert.deepEqual(filterRows([row],{},midnight),[row]);
+  assert.deepEqual(filterRows([row],{},Date.parse('2027-01-01T00:00:00Z')),[]);
 });
 
 test('search in either language composes with category, fees, status and ordering', () => {

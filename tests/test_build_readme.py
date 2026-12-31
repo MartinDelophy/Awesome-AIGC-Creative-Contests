@@ -28,6 +28,27 @@ class BuildReadmeTests(unittest.TestCase):
         self.assertEqual(build_readme.status_label(deadline, deadline), "🔥 Due today")
         self.assertEqual(build_readme.status_label(deadline, deadline, "zh"), "🔥 今天截止")
 
+    def test_cross_midnight_expiration_preserves_organizer_date(self):
+        row = sample_contest()
+        row["deadline"] = "2026-12-31"
+        for zone, day in [
+            ("UTC 23:59 (Jan 1 07:59 Beijing)", date(2027, 1, 1)),
+            ("Brussels CET 23:59", date(2027, 1, 1)),
+            ("IST 23:59 (UTC+5:30)", date(2027, 1, 1)),
+            ("EST 23:59", date(2027, 1, 1)),
+            ("UTC+8 23:59", date(2026, 12, 31)),
+            ("Eastern time, 11:59:59 (EDT, UTC−4)", date(2026, 12, 31)),
+            ("Time zone not stated; December 31 at 24:00", date(2026, 12, 31)),
+        ]:
+            with self.subTest(zone=zone):
+                row["en"]["timezone"] = zone
+                self.assertEqual(build_readme.last_visible_date(row), day)
+        row["en"]["timezone"] = "UTC 23:59 (Jan 1 07:59 Beijing)"
+        self.assertEqual(build_readme.visible_contests([row], date(2027, 1, 1)), [row])
+        self.assertEqual(build_readme.visible_contests([row], date(2027, 1, 2)), [])
+        self.assertIn("Due today", build_readme.render_readme([row], date(2027, 1, 1)))
+        self.assertIn("2026-12-31", build_readme.render_readme([row], date(2027, 1, 1)))
+
     def test_future_contest_uses_upcoming_label(self):
         upcoming = [sample_contest()]
         table = build_readme.render_table(upcoming, date(2026, 8, 26), upcoming=True)

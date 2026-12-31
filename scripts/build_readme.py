@@ -314,6 +314,39 @@ def escape_cell(value: str) -> str:
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
+# Use the same supported explicit wall-time formats as assets/site/catalog.js.
+# Daily generation is date-based, so conservatively retain an entry through
+# the Beijing calendar day that contains its real closing time. The website
+# still hides it at the actual cutoff; preserve the published organizer date.
+_DEADLINE_CLOCK = re.compile(r"(?:^|[\s,])([01]\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?\b")
+_DEADLINE_OFFSET = re.compile(r"\bUTC([+-])(\d{1,2})(?::([0-5]\d))?\b")
+_DEADLINE_ZONE = re.compile(r"(?:^|\s)(UTC|JST|CET|PST|EST|China Standard Time)$")
+_DEADLINE_ZONES = {"UTC": 0, "JST": 540, "CET": 60, "PST": -480, "EST": -300, "China Standard Time": 480}
+
+
+def last_visible_date(item: dict) -> date:
+    deadline = parse_date(item["deadline"], "deadline", item["id"])
+    zone = item["en"]["timezone"].replace("−", "-")
+    clock = _DEADLINE_CLOCK.search(zone)
+    if not clock or re.search(r"not stated|not specified|unknown", zone, re.IGNORECASE):
+        return deadline
+    named = _DEADLINE_ZONE.search(zone[:clock.start()].strip())
+    offset = _DEADLINE_OFFSET.search(zone)
+    if named:
+        minutes = _DEADLINE_ZONES[named.group(1)]
+    elif offset:
+        minutes = (int(offset.group(2)) * 60 + int(offset.group(3) or 0)) * (-1 if offset.group(1) == "-" else 1)
+    else:
+        minutes = _DEADLINE_ZONES.get(zone.split(",")[0].strip())
+    if minutes is None:
+        return deadline
+    beijing = datetime.combine(deadline, time.min) + timedelta(
+        hours=int(clock.group(1)), minutes=int(clock.group(2)) - minutes + 480,
+        seconds=int(clock.group(3) or 59),
+    )
+    return max(deadline, beijing.date())
+
+
 def status_label(deadline: date, today: date, language: str = "en") -> str:
     days = (deadline - today).days
     if days <= 3:
@@ -340,7 +373,7 @@ def render_table(contests: list[dict], today: date, upcoming: bool = False, lang
     )
     rows = []
     for item in sorted(contests, key=lambda entry: (entry["deadline"], entry["title"])):
-        deadline = parse_date(item["deadline"], "deadline", item["id"])
+        deadline = last_visible_date(item)
         categories = "<br>".join(CATEGORY_LABELS[language][name] for name in item["categories"])
         if upcoming:
             status = f"🔵 {item['start_date']} 开放" if language == "zh" else f"🔵 Opens {item['start_date']}"
@@ -364,7 +397,7 @@ def render_table(contests: list[dict], today: date, upcoming: bool = False, lang
 
 
 def render_readme(contests: list[dict], today: date, language: str = "en") -> str:
-    visible = [item for item in contests if parse_date(item["deadline"], "deadline", item["id"]) >= today]
+    visible = [item for item in contests if last_visible_date(item) >= today]
     open_now = [item for item in visible if parse_date(item["start_date"], "start_date", item["id"]) <= today]
     upcoming = [item for item in visible if parse_date(item["start_date"], "start_date", item["id"]) > today]
     verified_on = max((item["verified_on"] for item in visible), default=today.isoformat())
@@ -390,7 +423,7 @@ def visible_contests(contests: list[dict], today: date) -> list[dict]:
     return sorted(
         (
             item for item in contests
-            if parse_date(item["deadline"], "deadline", item["id"]) >= today
+            if last_visible_date(item) >= today
         ),
         key=lambda item: (item["deadline"], item["title"]),
     )
@@ -505,7 +538,7 @@ def main() -> int:
             active = [
                 item
                 for item in contests
-                if parse_date(item["deadline"], "deadline", item["id"]) >= args.today
+                if last_visible_date(item) >= args.today
             ]
             if active != contests:
                 DATA_PATH.write_text(json.dumps(active, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
