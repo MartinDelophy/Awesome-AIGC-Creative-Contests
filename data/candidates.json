@@ -866,6 +866,34 @@
     ]
   },
   {
+    "id": "nasa-prizes-challenges-3bc6db398811c499",
+    "source_id": "nasa-prizes-challenges",
+    "title": "Article 2 Min Read NASA Data to Discovery Challenge",
+    "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-27",
+    "status": "new",
+    "match_reason": [
+      "title:challenge",
+      "url:/prize"
+    ]
+  },
+  {
+    "id": "modelscope-events-71a9a3d18e61ac2b",
+    "source_id": "modelscope-events",
+    "title": "VentureD黑客松2027上海站正式开启招募！",
+    "discovered_url": "https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-31",
+    "status": "new",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ]
+  },
+  {
     "id": "modelscope-events-66f50e180c1aa170",
     "source_id": "modelscope-events",
     "title": "Build on SGLang 线上黑客松",
@@ -879,20 +907,6 @@
       "url:/events/"
     ],
     "review_notes": "活动索引显示1月4日截止，现金、显卡、云积分和魔粒；偏推理基础设施技术挑战，核验费用、资格、奖项及可选层分类。"
-  },
-  {
-    "id": "nasa-prizes-challenges-3bc6db398811c499",
-    "source_id": "nasa-prizes-challenges",
-    "title": "Article 2 Min Read NASA Data to Discovery Challenge",
-    "discovered_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-27",
-    "status": "new",
-    "match_reason": [
-      "title:challenge",
-      "url:/prize"
-    ]
   },
   {
     "id": "modelscope-events-88142a1ea589bedc",
@@ -910,203 +924,46 @@
     "review_notes": "活动索引显示1月12日截止，奖池为价值2万元Token而非现金；完整主办规则、费用、时区与生成式AI核心应用要求待审。"
   },
   {
-    "id": "modelscope-events-71a9a3d18e61ac2b",
-    "source_id": "modelscope-events",
-    "title": "VentureD黑客松2027上海站正式开启招募！",
-    "discovered_url": "https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-30",
-    "status": "new",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ]
-  },
-  {
-    "id": "usa-government-challenges-773cbc9b57361647",
-    "source_id": "usa-government-challenges",
-    "title": "ACL Caregiver AI Prize Challenge",
-    "discovered_url": "https://www.usa.gov/challenges/acl-caregiver-ai-prize",
-    "source_tier": "official-page",
-    "first_seen": "2026-09-02",
-    "last_seen": "2026-12-02",
-    "status": "rejected",
-    "match_reason": [
-      "title:challenge",
-      "title:prize",
-      "url:challenge",
-      "url:prize"
-    ],
-    "review_notes": "Phase 1 已于 2026-07-31 截止；后续阶段仅限前一阶段获奖者，不属于当前可新报名机会。"
-  },
-  {
-    "id": "tripo-events-5c388c4f165d76d9",
-    "source_id": "tripo-events",
-    "title": "Tripothon S1.5: Chapter Zero",
-    "discovered_url": "https://studio.tripo3d.ai/event/gamejam-2027?tab=rules",
-    "source_tier": "official-page",
+    "id": "ai-film-contests-69c98c53116d7113",
+    "source_id": "ai-film-contests",
+    "title": "AI Film Fest 2027",
+    "discovered_url": "https://aifilmfest.art/",
+    "source_tier": "discovery-only",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "reviewing",
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "主办方活动页及手册已在浏览器核实：12月1日报名，1月1–31日投稿，UTC+8 23:59；实际使用Tripo，25,000积分需注册后申请。奖池宣传10万美元，itch列明奖金最多74,200美元，最高单奖10,000美元；报名费未明确、完整奖池构成待核。"
+    "review_notes": "官方1月30日开放、5月14日截止、早鸟50美元/常规75/最终100；100% AI影片（音乐例外），获奖类别20；地区资格、主办身份与奖项尚待核，未来开放。"
   },
   {
-    "id": "chroma-awards-a6f891b3cc3d18a0",
-    "source_id": "chroma-awards",
-    "title": "Chroma Awards Season 2",
-    "discovered_url": "https://chromaawards.com/terms",
-    "source_tier": "official-page",
+    "id": "ai-film-contests-8b7a03441fb5116b",
+    "source_id": "ai-film-contests",
+    "title": "AI Cinema Festival Québec City 2027",
+    "discovered_url": "https://quebec.aicinemafestival.com/rules.html",
+    "source_tier": "discovery-only",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "reviewing",
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "官方FAQ写1月7日23:45 PT，官方条款写1月10日23:59 PT；暂不猜测延期。18+，免费，游戏/影片/MV/广告等，奖金及差旅、学生津贴须区分；待核对最新投稿门户及延期公告。"
+    "review_notes": "1月24日线索；费用与精确截止及完整作品参数未核实。"
   },
   {
-    "id": "runninghub-mv-81069e0add972c7b",
-    "source_id": "runninghub-mv",
-    "title": "网易云音乐 × RunningHub AI 音乐影像大赛",
-    "discovered_url": "https://www.runninghub.cn/mv/site/rules.html",
-    "source_tier": "official-page",
+    "id": "ai-music-events-5cb042581fd58937",
+    "source_id": "ai-music-events",
+    "title": "Italian AI Music Awards 2027",
+    "discovered_url": "https://italianaimusicawards.com/submit",
+    "source_tier": "discovery-only",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "reviewing",
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "北京时间12月21日10:00至1月14日23:59:59，个人/团队，30秒+，须RunningHub核心视觉并公开项目及社媒链接；500万积分（非现金）；报名费未明。"
-  },
-  {
-    "id": "bloom-aicontest-fc86cf76cf3f8fa1",
-    "source_id": "bloom-aicontest",
-    "title": "BLOOM 生成AI映像コンテスト",
-    "discovered_url": "https://bloom-aicontest.com/guidelines",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "12月4日10:00至2月8日23:59（官网未注时区）；全球不限国籍、1–3分钟，实拍风/动画，生成AI为主要元素；总奖100万日元，制作成本自理；明确报名费待核。"
-  },
-  {
-    "id": "foco-future-4a036defaddd1d2a",
-    "source_id": "foco-future",
-    "title": "2027就AI護台灣 反詐騙AI公益創作大賽",
-    "discovered_url": "https://www.focofuture.com/2027aiprotectstaiwan-globalanti-scam-aicreativecompetitionforpublicwelfare",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "全球个人或团队、不限年龄，11月1日至2月21日24:00 GMT+8；AI电影、短剧、短片、音乐，分项奖金列明，电影一等奖NT$50,000；参赛费明示未找到，待查。"
-  },
-  {
-    "id": "caie-contest-c17c901fb5d4b74e",
-    "source_id": "caie-contest",
-    "title": "赛一杯 AIGC教学视频创作大赛 第1期",
-    "discovered_url": "https://race.caieglobal.com/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "报名12月31日截止，官方CAIE公告免费；https://www.caieglobal.com/ainews/965.html 与赛事页初筛、提交日期和第一期奖金总额细节存在差异，保留待审。不把年度百万元或后续复赛截止当公开报名。"
-  },
-  {
-    "id": "mdesignweek-1fb8b611fd2ed068",
-    "source_id": "mdesignweek",
-    "title": "2027第四届元宇宙设计周高校AIGC数字创意设计大赛",
-    "discovered_url": "https://www.mdesignweek.com/2395.html",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "官方命题 https://www.mdesignweek.com/2405.html 免费，自由 https://www.mdesignweek.com/2401.html 50元/件；10月15日至2月15日，学生和社会组；规则与总通知图中具体奖项、组织资格需补核。"
-  },
-  {
-    "id": "caif-my-dd8878f6c5080dc1",
-    "source_id": "caif-my",
-    "title": "THE CAIF AWARDS 2027",
-    "discovered_url": "https://award.caif.my/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "官方12月7日公告延期至2027，旧投稿已于12月5日关闭，新窗口未公布。等待重开，不作为在报名赛事。"
-  },
-  {
-    "id": "qixiang-film-1150d15e6b1685d6",
-    "source_id": "qixiang-film",
-    "title": "创意无界 AI影视创作大赛",
-    "discovered_url": "https://www.qixiangai.com.cn/film",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "奇想AI与火山引擎联合举办，全球剧情叙事与创意影像两赛道。官方页面文本读取未完整显示日期、费、奖；待核。"
-  },
-  {
-    "id": "ipboxs-ai-idol-de599535e45be3aa",
-    "source_id": "ipboxs-ai-idol",
-    "title": "全球 AI Idol Agent 创作大赛",
-    "discovered_url": "https://event.ipboxs.com/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "11月23日启动，1月15日初赛截止；主办方页面确认为全球个人/团队，3万元现金与平台积分、签约权益；报名费及时区未明确，复赛分阶段规则待核。"
-  },
-  {
-    "id": "sapporo-ai-film-festival-cfd8f50b26d32291",
-    "source_id": "sapporo-ai-film-festival",
-    "title": "札幌国际AI电影节",
-    "discovered_url": "https://www.sapporo-ai.com/submit.html",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "主办方与FilmFreeway、场馆日期有差异；10美元报名，允许AI生成代码渲染视频，现金奖未确认；等待官方截止日统一。"
-  },
-  {
-    "id": "tapnow-challenges-e4cede9c16c575e6",
-    "source_id": "tapnow-challenges",
-    "title": "一万个平行宇宙 × 开番了！可灵原创动画大赛",
-    "discovered_url": "https://app.tapnow.ai/event/88",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "官方TapNow显示12月25日至1月15日；LibTV也有同届分赛场，各平台报名方式及奖额区别，统一赛事去重，核验费用、截止时区及Kling 4.5 Preview工具条件。"
+    "review_notes": "免费，18+意大利公民或居住者，1月31日23:59意大利时间；限一首有主唱、5分30秒以内、2026年1月至2027年1月创作或发布；开放日和完整奖项待核。"
   },
   {
     "id": "aikive-events-79676e774afabe1a",
@@ -1137,10 +994,10 @@
     "review_notes": "主办规则及活动页确定9月1日开放、1月31日23:59 PT截止（12月31日为作品首次公开截止），10美元/类别，AI须对评选功能实质贡献；地区资格、奖项实物或现金尚需核验。"
   },
   {
-    "id": "world-ai-film-festival-938cf82d1ba7986f",
-    "source_id": "world-ai-film-festival",
-    "title": "WAIFF Abidjan 2027",
-    "discovered_url": "https://worldaifilmfestival.com/abidjan/",
+    "id": "bloom-aicontest-fc86cf76cf3f8fa1",
+    "source_id": "bloom-aicontest",
+    "title": "BLOOM 生成AI映像コンテスト",
+    "discovered_url": "https://bloom-aicontest.com/guidelines",
     "source_tier": "official-page",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
@@ -1148,55 +1005,13 @@
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "官方法文PDF 1月15日23:59 UTC，免费；法文规则列Niger、英文页列Nigeria，地域资格冲突待核。"
+    "review_notes": "12月4日10:00至2月8日23:59（官网未注时区）；全球不限国籍、1–3分钟，实拍风/动画，生成AI为主要元素；总奖100万日元，制作成本自理；明确报名费待核。"
   },
   {
-    "id": "ai-music-events-5cb042581fd58937",
-    "source_id": "ai-music-events",
-    "title": "Italian AI Music Awards 2027",
-    "discovered_url": "https://italianaimusicawards.com/submit",
-    "source_tier": "discovery-only",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "免费，18+意大利公民或居住者，1月31日23:59意大利时间；限一首有主唱、5分30秒以内、2026年1月至2027年1月创作或发布；开放日和完整奖项待核。"
-  },
-  {
-    "id": "ai-film-contests-8b7a03441fb5116b",
-    "source_id": "ai-film-contests",
-    "title": "AI Cinema Festival Québec City 2027",
-    "discovered_url": "https://quebec.aicinemafestival.com/rules.html",
-    "source_tier": "discovery-only",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "1月24日线索；费用与精确截止及完整作品参数未核实。"
-  },
-  {
-    "id": "ai-film-contests-69c98c53116d7113",
-    "source_id": "ai-film-contests",
-    "title": "AI Film Fest 2027",
-    "discovered_url": "https://aifilmfest.art/",
-    "source_tier": "discovery-only",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "官方1月30日开放、5月14日截止、早鸟50美元/常规75/最终100；100% AI影片（音乐例外），获奖类别20；地区资格、主办身份与奖项尚待核，未来开放。"
-  },
-  {
-    "id": "pixai-contests-1f08bb4b3ad7712b",
-    "source_id": "pixai-contests",
-    "title": "PixAI Welcoming the First Dawn of 2027 with Yixuan",
-    "discovered_url": "https://pixai.art/contest/user-welcoming-the-first-dawn-of-2027-with-yixuan",
+    "id": "caie-contest-c17c901fb5d4b74e",
+    "source_id": "caie-contest",
+    "title": "赛一杯 AIGC教学视频创作大赛 第1期",
+    "discovered_url": "https://race.caieglobal.com/",
     "source_tier": "official-page",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
@@ -1204,13 +1019,13 @@
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "12月26日至1月10日，500,000平台积分，社区用户举办；未确认报名费用、年龄资格及时间时区。"
+    "review_notes": "报名12月31日截止，官方CAIE公告免费；https://www.caieglobal.com/ainews/965.html 与赛事页初筛、提交日期和第一期奖金总额细节存在差异，保留待审。不把年度百万元或后续复赛截止当公开报名。"
   },
   {
-    "id": "flick-festival-4f7a69236c447252",
-    "source_id": "flick-festival",
-    "title": "Flick AI Film Festival 2027",
-    "discovered_url": "https://flick.art/festival",
+    "id": "caif-my-dd8878f6c5080dc1",
+    "source_id": "caif-my",
+    "title": "THE CAIF AWARDS 2027",
+    "discovered_url": "https://award.caif.my/",
     "source_tier": "official-page",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
@@ -1218,13 +1033,13 @@
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "聚合资料称延至1月15日、现金奖池US$27,500；主办页加载有限，官方旧宣传12月15日截止，须以最新完整规则确认延期。"
+    "review_notes": "官方12月7日公告延期至2027，旧投稿已于12月5日关闭，新窗口未公布。等待重开，不作为在报名赛事。"
   },
   {
-    "id": "pixverse-challenges-272f7a33d73103ac",
-    "source_id": "pixverse-challenges",
-    "title": "Prompt Challenge with PixVerse V7",
-    "discovered_url": "https://app.pixverse.ai/",
+    "id": "chroma-awards-a6f891b3cc3d18a0",
+    "source_id": "chroma-awards",
+    "title": "Chroma Awards Season 2",
+    "discovered_url": "https://chromaawards.com/terms",
     "source_tier": "official-page",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
@@ -1232,35 +1047,7 @@
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "官方账号显示1月4日15:59 PST截止、第一名US$250及30,000积分；完整官方活动链接、费用及地区资格待核。"
-  },
-  {
-    "id": "reelflix-competition-f85079cf4636f073",
-    "source_id": "reelflix-competition",
-    "title": "ReelFlix AI Microdrama Competition",
-    "discovered_url": "https://reelflix.app/competition",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "官方报名至12月31日、免费、18+全球，至少20集90秒竖屏；主奖10万美元另五名1000美元，开报名日期未明，立即核验再决定收录。"
-  },
-  {
-    "id": "flova-activities-7bb87bad88b7a41f",
-    "source_id": "flova-activities",
-    "title": "FlovaAI × HappyWan × 阿里云 AI视频创作大赛",
-    "discovered_url": "https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "12月8日至1月14日23:59北京，HappyWan至少70%，Flova全画面生成，社媒公开且主题要求；奖金池图及报名费需核，另与AI Action各平台分赛区区分。"
+    "review_notes": "官方FAQ写1月7日23:45 PT，官方条款写1月10日23:59 PT；暂不猜测延期。18+，免费，游戏/影片/MV/广告等，奖金及差旅、学生津贴须区分；待核对最新投稿门户及延期公告。"
   },
   {
     "id": "cut-prize-1a73eea0ace6410f",
@@ -1277,60 +1064,18 @@
     "review_notes": "全球18+，3月31日注册/4月16日交片，费用依身份时段，至多US$2,500现金另积分；折扣或免报名费的作品即使获奖只付20%现金；明确开报名日和完整费用阶段待核。"
   },
   {
-    "id": "vox9-awards-697302ea7eb90d50",
-    "source_id": "vox9-awards",
-    "title": "Vox9 Short Story Awards 2027",
-    "discovered_url": "https://vox9.io/awards.html",
-    "source_tier": "official-page",
+    "id": "devpost-hackathons-b1c416fa0e7b1838",
+    "source_id": "devpost-hackathons",
+    "title": "Innovation AI: Innovate. Build. Ship with AI",
+    "discovered_url": "https://innovation-ai.devpost.com/",
+    "source_tier": "trusted-platform",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "reviewing",
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "2月1日预定开放，免费、AI与人工写作均可，提供AI朗读；官方明确奖额、最终字数、关闭日仍未确定，暂不发布。"
-  },
-  {
-    "id": "inai-awards-fd8d2d9aa4c6d67b",
-    "source_id": "inai-awards",
-    "title": "International AI Awards Spring 2027",
-    "discovered_url": "https://www.inaiawards.com/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "免费，全球AI艺术/音乐/电影/应用等；1月30日截止，评分金银铜奖、电子证书；具体开放日期和主办资质待核。"
-  },
-  {
-    "id": "goldgen-hk-f6c4cf87e30a5358",
-    "source_id": "goldgen-hk",
-    "title": "第二届香港国际AI电影节 GoldGen 2027",
-    "discovered_url": "https://aiff-hk.com/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "组委会双语公告经媒体伙伴转载：https://travel.ifeng.com/c/8yi3zvQ5hmp 和 https://travel.ifeng.com/c/8yi5ALi4Izr；12月9日至2月5日23:59 HKT，免费、70%AI主赛。官网未确认访问及报名表，不与 hkaiiff.org 独角兽奖混同。"
-  },
-  {
-    "id": "souna-music-aa1d3b01e6b5440a",
-    "source_id": "souna-music",
-    "title": "Souna Selects — Road to the AIMEEs",
-    "discovered_url": "https://www.souna.app/selects/details",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "1月4–17日23:59纽约时间，筛选12件提交AIMEE官方奖项，不是获奖或提名；作为独立竞赛适用性与费用需核。"
+    "review_notes": "1月15–22日，截止1月22日21:00 PKT，六项非现金奖，正式规则页无法直接读取，费用与年龄/地区限制待核。"
   },
   {
     "id": "filmfreeway-festivals-b493cce28dac987a",
@@ -1347,10 +1092,24 @@
     "review_notes": "官方主办方FilmFreeway列3月21日最终迟报、规则正文写4月21日，冲突暂缓；290/380/490捷克克朗，AI视觉>50%。"
   },
   {
-    "id": "world-ai-film-festival-d0deb71cccf56761",
-    "source_id": "world-ai-film-festival",
-    "title": "WAIFF Cannes 2027",
-    "discovered_url": "https://worldaifilmfestival.com/cannes-2027/",
+    "id": "filmfreeway-festivals-d906bda8dd1deccb",
+    "source_id": "filmfreeway-festivals",
+    "title": "AI Shorts London Film Festival",
+    "discovered_url": "https://filmfreeway.com/AIShortsLondonFilmFestival",
+    "source_tier": "discovery-only",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "12月21日至1月21日，US$15/17，AI必须参与至少一个环节，<=40分钟；官方没明确地域及组织资格，待核。"
+  },
+  {
+    "id": "flick-festival-4f7a69236c447252",
+    "source_id": "flick-festival",
+    "title": "Flick AI Film Festival 2027",
+    "discovered_url": "https://flick.art/festival",
     "source_tier": "official-page",
     "first_seen": "2026-12-31",
     "last_seen": "2026-12-31",
@@ -1358,7 +1117,259 @@
     "match_reason": [
       "manual:official-call"
     ],
-    "review_notes": "官网9月15日至2月15日23:59，15/30/60欧元，地域排除中国、日本、韩国等需走当地赛区；规则PDF泛称全球、禁止重复参加伙伴国，核实地域与奖项图细节后发布。"
+    "review_notes": "聚合资料称延至1月15日、现金奖池US$27,500；主办页加载有限，官方旧宣传12月15日截止，须以最新完整规则确认延期。"
+  },
+  {
+    "id": "flova-activities-7bb87bad88b7a41f",
+    "source_id": "flova-activities",
+    "title": "FlovaAI × HappyWan × 阿里云 AI视频创作大赛",
+    "discovered_url": "https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "12月8日至1月14日23:59北京，HappyWan至少70%，Flova全画面生成，社媒公开且主题要求；奖金池图及报名费需核，另与AI Action各平台分赛区区分。"
+  },
+  {
+    "id": "foco-future-4a036defaddd1d2a",
+    "source_id": "foco-future",
+    "title": "2027就AI護台灣 反詐騙AI公益創作大賽",
+    "discovered_url": "https://www.focofuture.com/2027aiprotectstaiwan-globalanti-scam-aicreativecompetitionforpublicwelfare",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "全球个人或团队、不限年龄，11月1日至2月21日24:00 GMT+8；AI电影、短剧、短片、音乐，分项奖金列明，电影一等奖NT$50,000；参赛费明示未找到，待查。"
+  },
+  {
+    "id": "goldgen-hk-f6c4cf87e30a5358",
+    "source_id": "goldgen-hk",
+    "title": "第二届香港国际AI电影节 GoldGen 2027",
+    "discovered_url": "https://aiff-hk.com/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "组委会双语公告经媒体伙伴转载：https://travel.ifeng.com/c/8yi3zvQ5hmp 和 https://travel.ifeng.com/c/8yi5ALi4Izr；12月9日至2月5日23:59 HKT，免费、70%AI主赛。官网未确认访问及报名表，不与 hkaiiff.org 独角兽奖混同。"
+  },
+  {
+    "id": "inai-awards-fd8d2d9aa4c6d67b",
+    "source_id": "inai-awards",
+    "title": "International AI Awards Spring 2027",
+    "discovered_url": "https://www.inaiawards.com/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "免费，全球AI艺术/音乐/电影/应用等；1月30日截止，评分金银铜奖、电子证书；具体开放日期和主办资质待核。"
+  },
+  {
+    "id": "ipboxs-ai-idol-de599535e45be3aa",
+    "source_id": "ipboxs-ai-idol",
+    "title": "全球 AI Idol Agent 创作大赛",
+    "discovered_url": "https://event.ipboxs.com/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "11月23日启动，1月15日初赛截止；主办方页面确认为全球个人/团队，3万元现金与平台积分、签约权益；报名费及时区未明确，复赛分阶段规则待核。"
+  },
+  {
+    "id": "itch-game-jams-3f46aa7881ac16c1",
+    "source_id": "itch-game-jams",
+    "title": "Weekly AI Game Jam #8",
+    "discovered_url": "https://itch.io/jam/miwale-weekly-ai-game-jam-8",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "1月1日12:00 UTC至1月6日17:00 UTC，需AI参与、免下载网页游戏；无现金，Discord称号；报名费及社区赛事标准待核。"
+  },
+  {
+    "id": "itch-game-jams-d74e885128fdbe5a",
+    "source_id": "itch-game-jams",
+    "title": "AI Browser Game Jam 6",
+    "discovered_url": "https://itch.io/jam/ai-jam-6",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "12月19日04:00 UTC至1月4日04:00 UTC，需多数内容AI生成、免费浏览器可玩；现金/赞助奖列明，活动本身报名费未明确。"
+  },
+  {
+    "id": "mdesignweek-1fb8b611fd2ed068",
+    "source_id": "mdesignweek",
+    "title": "2027第四届元宇宙设计周高校AIGC数字创意设计大赛",
+    "discovered_url": "https://www.mdesignweek.com/2395.html",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官方命题 https://www.mdesignweek.com/2405.html 免费，自由 https://www.mdesignweek.com/2401.html 50元/件；10月15日至2月15日，学生和社会组；规则与总通知图中具体奖项、组织资格需补核。"
+  },
+  {
+    "id": "pixai-contests-1f08bb4b3ad7712b",
+    "source_id": "pixai-contests",
+    "title": "PixAI Welcoming the First Dawn of 2027 with Yixuan",
+    "discovered_url": "https://pixai.art/contest/user-welcoming-the-first-dawn-of-2027-with-yixuan",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "12月26日至1月10日，500,000平台积分，社区用户举办；未确认报名费用、年龄资格及时间时区。"
+  },
+  {
+    "id": "pixverse-challenges-272f7a33d73103ac",
+    "source_id": "pixverse-challenges",
+    "title": "Prompt Challenge with PixVerse V7",
+    "discovered_url": "https://app.pixverse.ai/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官方账号显示1月4日15:59 PST截止、第一名US$250及30,000积分；完整官方活动链接、费用及地区资格待核。"
+  },
+  {
+    "id": "qixiang-film-1150d15e6b1685d6",
+    "source_id": "qixiang-film",
+    "title": "创意无界 AI影视创作大赛",
+    "discovered_url": "https://www.qixiangai.com.cn/film",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "奇想AI与火山引擎联合举办，全球剧情叙事与创意影像两赛道。官方页面文本读取未完整显示日期、费、奖；待核。"
+  },
+  {
+    "id": "reelflix-competition-f85079cf4636f073",
+    "source_id": "reelflix-competition",
+    "title": "ReelFlix AI Microdrama Competition",
+    "discovered_url": "https://reelflix.app/competition",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官方报名至12月31日、免费、18+全球，至少20集90秒竖屏；主奖10万美元另五名1000美元，开报名日期未明，立即核验再决定收录。"
+  },
+  {
+    "id": "runninghub-mv-81069e0add972c7b",
+    "source_id": "runninghub-mv",
+    "title": "网易云音乐 × RunningHub AI 音乐影像大赛",
+    "discovered_url": "https://www.runninghub.cn/mv/site/rules.html",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "北京时间12月21日10:00至1月14日23:59:59，个人/团队，30秒+，须RunningHub核心视觉并公开项目及社媒链接；500万积分（非现金）；报名费未明。"
+  },
+  {
+    "id": "sapporo-ai-film-festival-cfd8f50b26d32291",
+    "source_id": "sapporo-ai-film-festival",
+    "title": "札幌国际AI电影节",
+    "discovered_url": "https://www.sapporo-ai.com/submit.html",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "主办方与FilmFreeway、场馆日期有差异；10美元报名，允许AI生成代码渲染视频，现金奖未确认；等待官方截止日统一。"
+  },
+  {
+    "id": "souna-music-aa1d3b01e6b5440a",
+    "source_id": "souna-music",
+    "title": "Souna Selects — Road to the AIMEEs",
+    "discovered_url": "https://www.souna.app/selects/details",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "1月4–17日23:59纽约时间，筛选12件提交AIMEE官方奖项，不是获奖或提名；作为独立竞赛适用性与费用需核。"
+  },
+  {
+    "id": "tapnow-challenges-e4cede9c16c575e6",
+    "source_id": "tapnow-challenges",
+    "title": "一万个平行宇宙 × 开番了！可灵原创动画大赛",
+    "discovered_url": "https://app.tapnow.ai/event/88",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官方TapNow显示12月25日至1月15日；LibTV也有同届分赛场，各平台报名方式及奖额区别，统一赛事去重，核验费用、截止时区及Kling 4.5 Preview工具条件。"
+  },
+  {
+    "id": "tripo-events-5c388c4f165d76d9",
+    "source_id": "tripo-events",
+    "title": "Tripothon S1.5: Chapter Zero",
+    "discovered_url": "https://studio.tripo3d.ai/event/gamejam-2027?tab=rules",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "主办方活动页及手册已在浏览器核实：12月1日报名，1月1–31日投稿，UTC+8 23:59；实际使用Tripo，25,000积分需注册后申请。奖池宣传10万美元，itch列明奖金最多74,200美元，最高单奖10,000美元；报名费未明确、完整奖池构成待核。"
+  },
+  {
+    "id": "vox9-awards-697302ea7eb90d50",
+    "source_id": "vox9-awards",
+    "title": "Vox9 Short Story Awards 2027",
+    "discovered_url": "https://vox9.io/awards.html",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "2月1日预定开放，免费、AI与人工写作均可，提供AI朗读；官方明确奖额、最终字数、关闭日仍未确定，暂不发布。"
   },
   {
     "id": "world-ai-film-festival-1761230aa788d4e6",
@@ -1373,6 +1384,34 @@
       "manual:official-call"
     ],
     "review_notes": "1月1日至3月1日23:59 KST，官方类别公布，地域、费用及规则奖项需核。"
+  },
+  {
+    "id": "world-ai-film-festival-938cf82d1ba7986f",
+    "source_id": "world-ai-film-festival",
+    "title": "WAIFF Abidjan 2027",
+    "discovered_url": "https://worldaifilmfestival.com/abidjan/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官方法文PDF 1月15日23:59 UTC，免费；法文规则列Niger、英文页列Nigeria，地域资格冲突待核。"
+  },
+  {
+    "id": "world-ai-film-festival-d0deb71cccf56761",
+    "source_id": "world-ai-film-festival",
+    "title": "WAIFF Cannes 2027",
+    "discovered_url": "https://worldaifilmfestival.com/cannes-2027/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "官网9月15日至2月15日23:59，15/30/60欧元，地域排除中国、日本、韩国等需走当地赛区；规则PDF泛称全球、禁止重复参加伙伴国，核实地域与奖项图细节后发布。"
   },
   {
     "id": "world-ai-film-festival-e0147d33816fb2f5",
@@ -1403,59 +1442,20 @@
     "review_notes": "官方新分站；提交日期、费用、地区资格和奖项待完整核验。"
   },
   {
-    "id": "devpost-hackathons-b1c416fa0e7b1838",
-    "source_id": "devpost-hackathons",
-    "title": "Innovation AI: Innovate. Build. Ship with AI",
-    "discovered_url": "https://innovation-ai.devpost.com/",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
+    "id": "usa-government-challenges-773cbc9b57361647",
+    "source_id": "usa-government-challenges",
+    "title": "ACL Caregiver AI Prize Challenge",
+    "discovered_url": "https://www.usa.gov/challenges/acl-caregiver-ai-prize",
+    "source_tier": "official-page",
+    "first_seen": "2026-09-02",
+    "last_seen": "2026-12-02",
+    "status": "rejected",
     "match_reason": [
-      "manual:official-call"
+      "title:challenge",
+      "title:prize",
+      "url:challenge",
+      "url:prize"
     ],
-    "review_notes": "1月15–22日，截止1月22日21:00 PKT，六项非现金奖，正式规则页无法直接读取，费用与年龄/地区限制待核。"
-  },
-  {
-    "id": "itch-game-jams-d74e885128fdbe5a",
-    "source_id": "itch-game-jams",
-    "title": "AI Browser Game Jam 6",
-    "discovered_url": "https://itch.io/jam/ai-jam-6",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "12月19日04:00 UTC至1月4日04:00 UTC，需多数内容AI生成、免费浏览器可玩；现金/赞助奖列明，活动本身报名费未明确。"
-  },
-  {
-    "id": "itch-game-jams-3f46aa7881ac16c1",
-    "source_id": "itch-game-jams",
-    "title": "Weekly AI Game Jam #8",
-    "discovered_url": "https://itch.io/jam/miwale-weekly-ai-game-jam-8",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "1月1日12:00 UTC至1月6日17:00 UTC，需AI参与、免下载网页游戏；无现金，Discord称号；报名费及社区赛事标准待核。"
-  },
-  {
-    "id": "filmfreeway-festivals-d906bda8dd1deccb",
-    "source_id": "filmfreeway-festivals",
-    "title": "AI Shorts London Film Festival",
-    "discovered_url": "https://filmfreeway.com/AIShortsLondonFilmFestival",
-    "source_tier": "discovery-only",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "12月21日至1月21日，US$15/17，AI必须参与至少一个环节，<=40分钟；官方没明确地域及组织资格，待核。"
+    "review_notes": "Phase 1 已于 2026-07-31 截止；后续阶段仅限前一阶段获奖者，不属于当前可新报名机会。"
   }
 ]
