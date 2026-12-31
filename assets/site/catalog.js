@@ -42,6 +42,35 @@ const artwork = new Map([
   ['hkust-pulsant-ai-music-2027','pulsant'],
   ['file-2027-art-technology','file'],
 ]);
+// New editorial cover assets are named by stable contest ID. Keep the
+// historical artwork map and featured ordering unchanged.
+const generatedArtwork = new Set([
+  'handan-heshibi-aigc-2026',
+  'qwen-power-of-taste-2027',
+  'eu-china-ai-cinema-2027',
+  'higgsfield-animation-contest-2027',
+  'higgsfield-arena-zero-2027',
+  'quince-ai-short-film-2027',
+  'fairovision-2027',
+  'bikinkepoaja-ai-video-2027',
+  'runway-ai-festival-other-tracks-2027',
+  'picsart-seedance-26-2027',
+  'picsart-firegoat-2027',
+  'piclumen-happywan-2027',
+  'okaypic-new-year-video-2027',
+  'prompty-awards-2026',
+  'rome-ai-festival-2027',
+  'genflick-ai-film-2027',
+  'golden-state-ai-film-2027',
+  'omni-errata-first-cut-2027',
+  'hkaiiff-unicorn-2027',
+  'dana-ai-film-2027',
+  'aicd-app-agent-2027',
+  'duomika-holiday-ai-game-jam-2027',
+  'nextsound-ai-music-2026',
+  'vibegame-ai-jam-1-2027',
+  'fundex-beyond-prompt-2027',
+]);
 const defaults = new Map([
   ['video',['runway','tokyo','india','rain','nz']], ['image',['asia','file']],
   ['text',['silico']], ['app',['twilio','slap4','slap5']], ['audio',['pulsant']],
@@ -49,7 +78,7 @@ const defaults = new Map([
 export function art(row) {
   const fallbacks = defaults.get(row.categories[0]) || ['runway'];
   const key = [...row.id].reduce((a,x) => 31*a + x.charCodeAt(0) >>> 0, 0);
-  return `./assets/site/covers/${artwork.get(row.id) || fallbacks[key % fallbacks.length]}.webp`;
+  return `./assets/site/covers/${artwork.get(row.id) || (generatedArtwork.has(row.id) ? row.id : fallbacks[key % fallbacks.length])}.webp`;
 }
 
 const priority = [...artwork.keys()];

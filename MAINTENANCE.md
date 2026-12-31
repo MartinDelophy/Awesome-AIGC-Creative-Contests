@@ -17,9 +17,9 @@ This document describes how the active contest directory is kept accurate. 本�
 
 GitHub Pages serves [the directory](https://martindelophy.github.io/Awesome-AIGC-Creative-Contests/) from the root of `main`. The static site reads `data/contests.json` directly. Visitors can opt in to the additional datasets in Filters. The site links to the existing calendar and RSS feed. Bookmarks stay in the visitor’s browser.
 
-Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open [the local site](http://127.0.0.1:8000/). With Node.js 22 or later, run `node --experimental-default-type=module --test tests/site.test.mjs` to check the directory, deadline logic, media paths and individual calendar exports.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open [the local site](http://127.0.0.1:8000/). Run `node --test tests/site.test.mjs` (Node.js 24; on Node.js 22 use `node --experimental-default-type=module --test tests/site.test.mjs`) to check the directory, deadline logic, media paths and individual calendar exports.
 
-网站直接读取已发布的赛事数据，无需单独构建。新赛事会按类别选用默认配图。若需专属封面，在 `assets/site/covers/` 放入同名的 WebP 和静音 MP4 文件，然后在 `assets/site/catalog.js` 的 `artwork` 中关联赛事 ID。站内封面和短片是为本项目制作的 AI 辅助创意配图，赛事信息以主办方发布的规则为准。字体与图标许可随文件保存在 `assets/site/fonts/` 和 `assets/site/icons/`。
+网站直接读取已发布的赛事数据，无需单独构建。新增赛事须提供独立创意封面：为每个新增赛事生成与赛事主题相关、无文字或主办方标志的原创横图，避免重复构图和配图；将原图处理为同名 WebP（建议 960×540）与静音 MP4（640×360、24 fps、6秒，使用该图的缓慢推拉即可）放入 `assets/site/covers/`，文件名使用稳定的赛事 ID，在 `assets/site/catalog.js` 的 `generatedArtwork` 中登记。旧版 `artwork` 对应原有封面并保留不变；类别默认图仅作尚未登记的兜底。可运行 `bash scripts/render_contest_cover.sh <赛事ID> <原图路径>` 导出媒体；提交前运行上述 Node 站点测试检查所有发布记录的文件、路径和内容哈希唯一性。待审与已过期赛事无需生成新封面。站内封面和短片是为本项目制作的 AI 辅助创意配图，并非主办方官方海报，赛事信息以主办方发布的规则为准。字体与图标许可随文件保存在 `assets/site/fonts/` 和 `assets/site/icons/`。
 
 ## Discovery and review / 发现与审核
 
