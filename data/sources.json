@@ -727,5 +727,285 @@
       "type": "manual"
     },
     "notes": "人工核查官方征集及规则；不自动采集。"
+  },
+  {
+    "id": "tripo-events",
+    "name": "Tripo 活动",
+    "url": "https://studio.tripo3d.ai/event",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "games"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "chroma-awards",
+    "name": "Chroma Awards",
+    "url": "https://chromaawards.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "runninghub-mv",
+    "name": "RunningHub AI 音乐影像",
+    "url": "https://www.runninghub.cn/mv/site/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "bloom-aicontest",
+    "name": "BLOOM 生成AI映像コンテスト",
+    "url": "https://bloom-aicontest.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "foco-future",
+    "name": "孵科未來 FOCO Future",
+    "url": "https://www.focofuture.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "TW"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "caie-contest",
+    "name": "CAIE 赛一杯",
+    "url": "https://race.caieglobal.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "education"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "mdesignweek",
+    "name": "元宇宙设计周",
+    "url": "https://www.mdesignweek.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "caif-my",
+    "name": "CAIF Awards",
+    "url": "https://award.caif.my/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "MY"
+    ],
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "qixiang-film",
+    "name": "奇想 AI",
+    "url": "https://www.qixiangai.com.cn/film",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "ipboxs-ai-idol",
+    "name": "AI Idol Agent 创作大赛",
+    "url": "https://event.ipboxs.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "sapporo-ai-film-festival",
+    "name": "Sapporo AI Film Festival",
+    "url": "https://www.sapporo-ai.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "tapnow-challenges",
+    "name": "TapNow Arena",
+    "url": "https://tapnow.ai/home/challenge",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "aikive-events",
+    "name": "AIKIVE 赛事",
+    "url": "https://aikive.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "KR"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "aimee-awards",
+    "name": "Academy of AI Music",
+    "url": "https://academyofaimusic.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "cadence_hours": 168,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "人工核查官方公告及投稿规则；不自动采集。"
   }
 ]
