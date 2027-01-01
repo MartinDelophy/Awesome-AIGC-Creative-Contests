@@ -119,58 +119,6 @@
     }
   },
   {
-    "id": "nextsound-ai-music-2026",
-    "title": "NEXT SOUND 2026 AI 音乐奖",
-    "region": "全球线上",
-    "categories": [
-      "audio"
-    ],
-    "organizer": "NEXT SOUND Awards",
-    "start_date": "2026-10-01",
-    "deadline": "2026-12-31",
-    "timezone": "UTC 23:59（北京时间1月1日07:59）",
-    "eligibility": "全球18岁以上个人或授权团队代表；音乐创作或制作须使用并披露AI工具，允许非生成AI，如AI混音/母带；单曲或8–16曲专辑；可投既有合规作品",
-    "fee": "首支单曲免费；专辑US$10、无限通行US$20，额外单曲有免费获资格途径",
-    "prize": "10项现金奖各US$1,000，总计US$10,000；见最低有效作品条件",
-    "official_url": "https://nextsoundawards.com/",
-    "rules_url": "https://nextsoundawards.com/competition-rules",
-    "verified_on": "2026-12-31",
-    "en": {
-      "title": "NEXT SOUND Awards 2026",
-      "region": "Global online",
-      "organizer": "NEXT SOUND Awards",
-      "timezone": "UTC 23:59 (Jan 1 07:59 Beijing)",
-      "eligibility": "Worldwide 18+ individual or authorized group representative; AI tool must contribute to music creation/production and be disclosed; generative AI not required (mixing/mastering can qualify); singles or 8–16 track LPs, prior releases accepted where rights allow",
-      "fee": "First single free; LP US$10; unlimited US$20; extra free single pathways",
-      "prize": "Ten US$1,000 cash awards, US$10,000 total subject to eligible-entry conditions"
-    },
-    "scope": "ai-compatible",
-    "opportunity_type": "contest",
-    "industries": [
-      "ai-ml",
-      "music-audio"
-    ],
-    "audiences": [
-      "individual",
-      "team"
-    ],
-    "ai_policy": "allowed",
-    "geography": {
-      "event_mode": "online",
-      "eligibility_scope": "global"
-    },
-    "source_meta": {
-      "source_id": "nextsound-awards",
-      "source_tier": "official-page",
-      "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
-      "evidence_urls": [
-        "https://nextsoundawards.com/",
-        "https://nextsoundawards.com/competition-rules"
-      ]
-    }
-  },
-  {
     "id": "vibegame-ai-jam-1-2027",
     "title": "VibeGame AI Game Jam #1",
     "region": "全球线上",

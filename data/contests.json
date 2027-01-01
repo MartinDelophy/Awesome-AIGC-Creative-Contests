@@ -28,33 +28,6 @@
     }
   },
   {
-    "id": "omni-tokyo-2027",
-    "title": "OMNI TOKYO 2027 国际 AI 电影节",
-    "region": "日本 / 全球开放",
-    "categories": [
-      "video"
-    ],
-    "organizer": "OMNI International AI Film Festival 东京组委会",
-    "start_date": "2026-11-18",
-    "deadline": "2027-01-01",
-    "timezone": "日本时间 16:59:59（12月31日23:59:59 PST；开报名日期按 FilmFreeway）",
-    "eligibility": "个人或团队；不限国籍年龄，未成年需监护人同意；短片/动画1–10分钟，广告30秒±1秒；生成AI须参与并披露，Kling 50%仅专项奖",
-    "fee": "免费",
-    "prize": "总奖金超 ¥500,000（日元）；短片/动画各 ¥100,000，广告 ¥50,000",
-    "official_url": "https://www.omnitokyo.com/2027/",
-    "rules_url": "https://filmfreeway.com/omni-tokyo",
-    "verified_on": "2026-12-30",
-    "en": {
-      "title": "OMNI International AI Film Festival Tokyo 2027",
-      "region": "Japan / Open worldwide",
-      "organizer": "OMNI International AI Film Festival Tokyo committee",
-      "timezone": "JST, 16:59:59 (Dec 31 23:59:59 PST; opening date per FilmFreeway)",
-      "eligibility": "Individuals or teams of any nationality and age; guardian consent for minors; 1–10 min short/animation or 30 sec ±1 sec commercial; disclose generative AI use; 50% Kling only for special award",
-      "fee": "Free",
-      "prize": "Over JPY 500,000 total; JPY 100,000 each for short/animation and JPY 50,000 commercial"
-    }
-  },
-  {
     "id": "rain-film-festival-2027",
     "title": "+RAIN Film Festival 2027",
     "region": "西班牙 / 全球开放",

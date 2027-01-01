@@ -6,21 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:AIGC Creative Contest Deadlines
 X-WR-CALDESC:Current deadlines from Awesome AIGC Creative Contests
 BEGIN:VEVENT
-UID:omni-tokyo-2027@awesome-aigc-creative-contests
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: OMNI International AI Film Festival Tokyo 2027
-DESCRIPTION:Individuals or teams of any nationality and age\; guardian cons
- ent for minors\; 1–10 min short/animation or 30 sec ±1 sec commercial\;
-  disclose generative AI use\; 50% Kling only for special award\nTime zone:
-  JST\, 16:59:59 (Dec 31 23:59:59 PST\; opening date per FilmFreeway)\nFee:
-  Free\nPrize: Over JPY 500\,000 total\; JPY 100\,000 each for short/animat
- ion and JPY 50\,000 commercial
-URL:https://www.omnitokyo.com/2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:okaypic-new-year-video-2027@awesome-aigc-creative-contests
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270103
