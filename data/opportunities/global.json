@@ -272,5 +272,225 @@
         "https://www.fundexglobal.vc/hackathon"
       ]
     }
+  },
+  {
+    "id": "prix-ars-electronica-music-sound-performance-2027",
+    "title": "2027 Prix Ars Electronica 音乐、声音与表演奖",
+    "region": "奥地利 / 全球开放",
+    "categories": [
+      "audio"
+    ],
+    "organizer": "Ars Electronica Linz",
+    "start_date": "2027-01-07",
+    "deadline": "2027-03-03",
+    "timezone": "CET 17:00（UTC+1）",
+    "eligibility": "全球个人、团队、机构或公司；近两年原创或重大更新作品；电子音乐、声音艺术、算法/AI音乐及表演均可；AI非必需；3分钟音视频摘录和项目材料",
+    "fee": "免费",
+    "prize": "该类别 Golden Nica €10,000，另有荣誉证书与展演",
+    "official_url": "https://ars.electronica.art/prix/en/opencall/",
+    "rules_url": "https://ars.electronica.art/prix/en/categories/music-sound-performance/",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "Prix Ars Electronica 2027 — Music, Sound & Performance",
+      "region": "Austria / Open worldwide",
+      "organizer": "Ars Electronica Linz",
+      "timezone": "CET, 17:00 (UTC+1)",
+      "eligibility": "Worldwide artists/groups/institutions/companies; work created or significantly updated within the last two years; electronic music, sound art, algorithmic/AI music and performance eligible, AI optional; three-minute excerpt and materials",
+      "fee": "Free",
+      "prize": "Category Golden Nica €10,000, additional distinctions/certificates and festival presentation"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "award",
+    "industries": [
+      "music-audio",
+      "ai-ml"
+    ],
+    "audiences": [
+      "individual",
+      "team",
+      "professional",
+      "company"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "hybrid",
+      "country_code": "AT",
+      "city": "Linz",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "ars-electronica-prix",
+      "source_tier": "official-page",
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "evidence_urls": [
+        "https://ars.electronica.art/prix/en/opencall/",
+        "https://ars.electronica.art/prix/en/categories/music-sound-performance/"
+      ]
+    }
+  },
+  {
+    "id": "dbew-ai-future-design-2027",
+    "title": "韩国 DBEW Award 2027：AI 与未来设计",
+    "region": "韩国 / 全球学生及近两年毕业生",
+    "categories": [
+      "image"
+    ],
+    "organizer": "DBEW Award",
+    "start_date": "2026-12-01",
+    "deadline": "2027-02-14",
+    "timezone": "韩国时间23:59（UTC+9）",
+    "eligibility": "全球设计专业本硕在读或截至2026-12-01毕业2年内；个人或≤4人且需至少一名指导教师；A3横向作品集≤10页及英文说明；AI可作为核心工具或主题",
+    "fee": "US$30/件，发票支付，不退",
+    "prize": "全五领域共超过US$25,000；非AI赛道独立奖池，金银铜及荣誉奖",
+    "official_url": "https://www.dbewaward.com/",
+    "rules_url": "https://dbew.awardsplatform.com/",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "DBEW Award 2027 — AI & Future Design",
+      "region": "South Korea / Worldwide design students and recent graduates",
+      "organizer": "DBEW Award",
+      "timezone": "KST, 23:59 (UTC+9)",
+      "eligibility": "Worldwide design undergraduates/graduates or graduates within two years as of Dec 1 2026; solo or up to four with educator; A3 landscape portfolio up to 10 pages, English description; AI as core tool or theme",
+      "fee": "US$30 per entry, invoice, non-refundable",
+      "prize": "Over US$25,000 across all five fields, not AI-field-only; gold/silver/bronze and honorable mentions"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "award",
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "audiences": [
+      "student",
+      "individual",
+      "team",
+      "educator"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "hybrid",
+      "country_code": "KR",
+      "city": "Seoul",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "dbew-award",
+      "source_tier": "official-page",
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "evidence_urls": [
+        "https://www.dbewaward.com/",
+        "https://dbew.awardsplatform.com/"
+      ]
+    }
+  },
+  {
+    "id": "webq3-browser-game-jam-2027",
+    "title": "WEBQ3 浏览器游戏创作赛 2027",
+    "region": "全球线上",
+    "categories": [
+      "app"
+    ],
+    "organizer": "WEBQ3 Gaming",
+    "start_date": "2027-01-08",
+    "deadline": "2027-01-18",
+    "timezone": "UTC 05:59（1月17日23:59 CST，美国中部）",
+    "eligibility": "个人或团队；主题公布后制作新HTML5/WASM浏览器可玩免费游戏，无安装或玩家账户；AI可选且须披露，Meshy及WEBQ3发布非必需",
+    "fee": "免费",
+    "prize": "无现金奖；优胜作品可能获主页推荐、社媒曝光与访谈",
+    "official_url": "https://itch.io/jam/webq3-browser-game-jam",
+    "rules_url": "https://itch.io/jam/webq3-browser-game-jam",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "WEBQ3 Browser Game Jam 2027",
+      "region": "Global online",
+      "organizer": "WEBQ3 Gaming",
+      "timezone": "UTC, 05:59 (Jan 17 23:59 US Central)",
+      "eligibility": "Solo or teams; new theme-based HTML5/WASM browser game built during jam, free to play with no install/player account; AI optional/disclose, no Meshy purchase or WEBQ3 publishing required",
+      "fee": "Free",
+      "prize": "No cash; potential homepage feature, social spotlight and winner interview"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "games",
+      "software",
+      "ai-ml"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "online",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "itch-game-jams",
+      "source_tier": "trusted-platform",
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "evidence_urls": [
+        "https://itch.io/jam/webq3-browser-game-jam"
+      ]
+    }
+  },
+  {
+    "id": "aimee-awards-2026-27",
+    "title": "AIMEE 2026–2027 AI音乐卓越奖",
+    "region": "美国 / 地域限制未明确",
+    "categories": [
+      "audio"
+    ],
+    "organizer": "Academy of AI Music、AI Music Excellence and Education Foundation",
+    "start_date": "2026-09-01",
+    "deadline": "2027-01-31",
+    "timezone": "美国太平洋时间23:59（PST UTC−8）",
+    "eligibility": "2026年首次公开作品，合法授权、可公开访问；按类别披露AI对特定创作功能的实质贡献；教育与伦理类别另有规则；Souna Selects 1月4–17日可选免费筛选通道",
+    "fee": "US$10/类别，不退；教育组及符合Souna筛选者另有免报名费渠道",
+    "prize": "AIMEE荣誉及适用证书/称号，未公布现金奖；Souna最多12个正式参赛机会非提名",
+    "official_url": "https://academyofaimusic.com/submissions/",
+    "rules_url": "https://academyofaimusic.com/rules/",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "AIMEE Awards 2026–2027 — AI Music Excellence & Education",
+      "region": "United States / geographic restrictions not stated",
+      "organizer": "Academy of AI Music and AI Music Excellence and Education Foundation",
+      "timezone": "PST, 23:59 (UTC-8)",
+      "eligibility": "Work first publicly released in 2026; valid rights, public link and meaningful disclosed AI contribution to the category craft; education/ethics categories differ; optional Souna Selects free screening route Jan 4–17",
+      "fee": "US$10 per category, non-refundable; education field and selected Souna route have fee exceptions",
+      "prize": "AIMEE award and associated certificates/designations, no verified cash; up to 12 official entries via Souna, not nominations"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "award",
+    "industries": [
+      "music-audio",
+      "ai-ml"
+    ],
+    "audiences": [
+      "individual",
+      "team",
+      "professional",
+      "educator"
+    ],
+    "ai_policy": "required",
+    "geography": {
+      "event_mode": "hybrid",
+      "country_code": "US",
+      "eligibility_scope": "unknown"
+    },
+    "source_meta": {
+      "source_id": "aimee-awards",
+      "source_tier": "official-page",
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "evidence_urls": [
+        "https://academyofaimusic.com/submissions/",
+        "https://academyofaimusic.com/rules/",
+        "https://www.souna.app/selects/details"
+      ]
+    }
   }
 ]

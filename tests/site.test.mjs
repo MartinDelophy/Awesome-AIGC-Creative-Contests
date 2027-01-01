@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { art, dayKey, daysBetween, deadlineDay, filterRows, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
+import { art, dayKey, daysBetween, deadlineDay, filterRows, hasDedicatedArtwork, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
 
 const root = new URL('../', import.meta.url);
 const json = path => JSON.parse(readFileSync(new URL(path,root),'utf8'));
@@ -25,6 +25,7 @@ test('each directory record can be displayed with a local poster and silent prev
   const previewHashes = new Set();
   for (const row of rows) {
     assert.ok(isRecord(row),row.id);
+    assert.ok(hasDedicatedArtwork(row), "Missing dedicated cover registration: " + row.id);
     const poster = art(row);
     assert.ok(existsSync(new URL(poster,root)),poster);
     const preview = new URL(poster.replace(/\.webp$/,'.mp4'),root);
@@ -37,7 +38,9 @@ test('each directory record can be displayed with a local poster and silent prev
       hashes.add(hash);
     }
   }
-  assert.match(art({...sample,id:'new-contest'}),/\.webp$/);
+  const unknown = {...sample,id:'new-contest'};
+  assert.match(art(unknown),/\.webp$/);
+  assert.equal(hasDedicatedArtwork(unknown),false);
 });
 
 test('invalid identifiers, invalid dates and unsafe links do not render', () => {

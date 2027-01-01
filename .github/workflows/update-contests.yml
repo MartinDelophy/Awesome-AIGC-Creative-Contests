@@ -10,6 +10,7 @@ on:
     paths:
       - ".github/workflows/**"
       - "data/**"
+      - "assets/site/**"
       - "scripts/**"
       - "tests/**"
       - "README.template.md"
@@ -22,6 +23,7 @@ on:
     paths:
       - ".github/workflows/**"
       - "data/**"
+      - "assets/site/**"
       - "scripts/**"
       - "tests/**"
       - "README.template.md"
@@ -46,6 +48,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Run website tests
+        run: node --test tests/site.test.mjs
       - name: Run tests
         run: python3 -m unittest discover -s tests -v
       - name: Validate source registry and candidates
