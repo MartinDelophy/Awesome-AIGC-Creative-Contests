@@ -80,15 +80,28 @@ const generatedArtwork = new Set([
   'vibegame-ai-jam-1-2027',
   'fundex-beyond-prompt-2027',
 ]);
-const defaults = new Map([
-  ['video',['runway','tokyo','india','rain','nz']], ['image',['asia','file']],
-  ['text',['silico']], ['app',['twilio','slap4','slap5']], ['audio',['pulsant']],
+// Temporary, explicit backlog from the already-published January 1 batch.
+// Retire each ID when its dedicated assets are registered (or it expires).
+// Unregistered records never borrow another contest's image or preview.
+const pendingArtwork = new Set([
+  'sapporo-ai-film-festival-2027',
+  'bochnia-ai-film-festival-2027',
+  'uk-film-ai-awards-2027',
+  'milan-ai-festival-2027',
+  'nyaiiff-newfield-2027',
+  'mdesignweek-aigc-2027',
+  'numeracy-ai-poetry-2027',
+  'world-ai-music-festival-jan-2027',
+  'prix-ars-electronica-music-sound-performance-2027',
+  'dbew-ai-future-design-2027',
+  'webq3-browser-game-jam-2027',
+  'aimee-awards-2026-27',
 ]);
 export const hasDedicatedArtwork = row => artwork.has(row.id) || generatedArtwork.has(row.id);
+export const isArtworkPending = row => pendingArtwork.has(row.id);
 export function art(row) {
-  const fallbacks = defaults.get(row.categories[0]) || ['runway'];
-  const key = [...row.id].reduce((a,x) => 31*a + x.charCodeAt(0) >>> 0, 0);
-  return `./assets/site/covers/${artwork.get(row.id) || (generatedArtwork.has(row.id) ? row.id : fallbacks[key % fallbacks.length])}.webp`;
+  const name = artwork.get(row.id) || (generatedArtwork.has(row.id) ? row.id : null);
+  return name ? `./assets/site/covers/${name}.webp` : null;
 }
 
 const priority = [...artwork.keys()];
