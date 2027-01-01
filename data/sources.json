@@ -1407,5 +1407,512 @@
       "type": "manual"
     },
     "notes": "人工核查官方公告及投稿规则；不自动采集。"
+  },
+  {
+    "id": "biaiff-poland",
+    "name": "Bochnia International AI Film Festival",
+    "url": "https://www.biaiff.pl/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "PL",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "uk-film-ai",
+    "name": "UK Film AI Awards",
+    "url": "https://filmfreeway.com/UKFilmAI",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GB",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "milan-ai-festival",
+    "name": "Milan AI Festival",
+    "url": "https://filmfreeway.com/MilanAIFestival",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "IT",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "design",
+      "architecture"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "nyaiiff",
+    "name": "新野青年AI影展",
+    "url": "https://www.lyaiff.com/submissions",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "numeracy-ai-award",
+    "name": "AI 數感盃",
+    "url": "https://ai-award.numeracylab.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN-TW"
+    ],
+    "industries": [
+      "ai-ml",
+      "education",
+      "writing",
+      "design"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "world-ai-music-festival",
+    "name": "World AI Music Festival",
+    "url": "https://worldaimusicfestival.com/en/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "FR",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "ars-electronica-prix",
+    "name": "Prix Ars Electronica",
+    "url": "https://ars.electronica.art/prix/en/opencall/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "AT",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio",
+      "design"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "dbew-award",
+    "name": "DBEW Award",
+    "url": "https://www.dbewaward.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "KR",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "architecture"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "libtv-activities",
+    "name": "LibTV 创作者活动",
+    "url": "https://www.libtv.com/activity",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "mvland-events",
+    "name": "MVLAND 活动",
+    "url": "https://mvland.cn/activity/3",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "youcam-muse",
+    "name": "YouCam Muse",
+    "url": "https://youcammuse.ai/en/contest",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "alibaba-kita-ai",
+    "name": "Alibaba Cloud / Kita Bersama AI",
+    "url": "https://www.alibabacloud.com/en/campaign/kita-bersama-ai-mys?_p_lc=1",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "MY"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "software"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "thanhnien-ai-film",
+    "name": "越南青年报 AI 短片活动",
+    "url": "https://thanhnien.vn/cuoc-thi-phim-ngan-sang-tao-bang-ai-nhung-cau-chuyen-ve-con-duong-to-lua-18526121409444912.htm",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "VN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "ai-visual-awards",
+    "name": "AI Visual Awards",
+    "url": "https://aivisualawards.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio",
+      "photography"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "neec-u25",
+    "name": "日本工学院 U25 AI イマジネーション",
+    "url": "https://www.neec.ac.jp/project/contest/ai/2026/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "film-video",
+      "education"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "stellajean-contests",
+    "name": "BookLive StellaJean",
+    "url": "https://stellajean.jp/novels/contests/10",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "writing",
+      "ai-ml"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "ai-fusion-present",
+    "name": "AI FUSION PRESENT",
+    "url": "https://tosu-designer.com/ai-fusion-present/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "cdec-contests",
+    "name": "中国好创意数字艺术设计大赛",
+    "url": "https://www.cdec.org.cn/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "film-video",
+      "education"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "huasheng-ai",
+    "name": "花生AI",
+    "url": "https://www.huasheng.cn/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "yu-shirota-ai",
+    "name": "城田優 AI Creator Competition",
+    "url": "https://yu-shirota.jp/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "bi-poster-biennale",
+    "name": "B.I. Poster Art Biennale",
+    "url": "https://www.gallerybi.com/157",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "KR"
+    ],
+    "industries": [
+      "ai-ml",
+      "design"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "aimc-calls",
+    "name": "AI Music Creativity 2027",
+    "url": "https://2027.aimusiccreativity.org/calls/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "music-audio"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "cctvai-contests",
+    "name": "央视AI视频创作赛事",
+    "url": "https://cctvai.videobase.cn/ops/contest/5",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "music-audio"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方规则及报名页，人工核验。"
+  },
+  {
+    "id": "aitop100-events",
+    "name": "AITOP100 活动线索",
+    "url": "https://www.aitop100.cn/activity/",
+    "source_kind": "aggregator",
+    "trust_tier": "discovery-only",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "design"
+    ],
+    "cadence_hours": 48,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "仅发现线索；须核验主办方规则，不能直接入库。"
   }
 ]

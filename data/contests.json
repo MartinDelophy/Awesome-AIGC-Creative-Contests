@@ -813,5 +813,225 @@
       "fee": "Free",
       "prize": "US$100 cash pool, US$50/30/20 top three plus features"
     }
+  },
+  {
+    "id": "sapporo-ai-film-festival-2027",
+    "title": "札幌国际AI电影节 2027",
+    "region": "日本 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "札幌国际AI电影节执行委员会、札幌すごいAI会",
+    "start_date": "2026-12-19",
+    "deadline": "2027-02-28",
+    "timezone": "日本时间 16:59（UTC+9；2月27日23:59 PT）",
+    "eligibility": "全球个人或团队，不限年龄；最多2部3–15分钟16:9影片，部分或全部画面为生成AI；中文等非日英对白须日英双语字幕；旧作可投；获奖片按规则上线展映",
+    "fee": "US$10/部",
+    "prize": "奖杯、官方月桂标及展映；无现金奖",
+    "official_url": "https://www.sapporo-ai.com/en/submit.html",
+    "rules_url": "https://filmfreeway.com/SapporoAIFilmFestival",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "Sapporo International AI Film Festival & Incubation 2027",
+      "region": "Japan / Open worldwide",
+      "organizer": "Sapporo International AI Film Festival Executive Committee and Sapporo Sugoi AI Kai",
+      "timezone": "JST, 16:59 (UTC+9; Feb 27 23:59 PT)",
+      "eligibility": "Worldwide individuals/teams, all ages; up to two films, 3–15 min, 16:9, generative AI footage in part or full; Japanese and English subtitles for other spoken languages; previously screened work accepted; winning films released online under rules",
+      "fee": "US$10 per film",
+      "prize": "Trophies, laurels and screening; no cash prizes"
+    }
+  },
+  {
+    "id": "bochnia-ai-film-festival-2027",
+    "title": "第二届波兰博赫尼亚国际AI电影节",
+    "region": "波兰 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "BIAIFF",
+    "start_date": "2027-01-01",
+    "deadline": "2027-08-22",
+    "timezone": "官网未注明具体时刻或时区",
+    "eligibility": "全球18岁或当地法定成年个人、团队；1–15分钟、至少70%内容由AI生成或实质处理，至少2种AI工具，1080p，非英语作品附英语或波兰语字幕",
+    "fee": "US$12至1月31日；之后15/25/30美元分阶段",
+    "prize": "保证评审现金奖US$3,000；大奖US$1,000、4个类别各US$500；观众奖另定",
+    "official_url": "https://www.biaiff.pl/",
+    "rules_url": "https://filmfreeway.com/BIAIFF2026",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "Bochnia International AI Film Festival 2027",
+      "region": "Poland / Open worldwide",
+      "organizer": "BIAIFF",
+      "timezone": "Time zone and exact cutoff not stated",
+      "eligibility": "Worldwide adults (18+ or legal age locally) and teams; 1–15 min; ≥70% audiovisual content AI-generated/substantially processed, ≥2 AI tools, 1080p; English or Polish subtitles where applicable",
+      "fee": "US$12 through Jan 31; then US$15/25/30 by phase",
+      "prize": "US$3,000 guaranteed jury cash; US$1,000 Grand Prix and four US$500 category awards; audience award TBD"
+    }
+  },
+  {
+    "id": "uk-film-ai-awards-2027",
+    "title": "英国 UK Film AI Awards 2027",
+    "region": "英国 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "UK Film Network",
+    "start_date": "2026-09-01",
+    "deadline": "2027-04-21",
+    "timezone": "报名平台未注明时区或具体时刻",
+    "eligibility": "全球电影创作者或团队；短片3–10分钟，较长作品另行考虑；生成AI须有实质创作贡献，接受实拍混合",
+    "fee": "常规£20/学生£12至2月28日，晚期£25/£15，延长£50/£25",
+    "prize": "Top 10官方入围及奖项、月桂标；未确认现金奖或赞助奖",
+    "official_url": "https://filmfreeway.com/UKFilmAI",
+    "rules_url": "https://filmfreeway.com/UKFilmAI",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "UK Film AI Awards 2027",
+      "region": "United Kingdom / Open worldwide",
+      "organizer": "UK Film Network",
+      "timezone": "Time zone and exact cutoff not stated",
+      "eligibility": "Worldwide filmmakers/teams; short films 3–10 min, longer works considered separately; meaningful generative AI creative role, hybrid live action accepted",
+      "fee": "Regular £20 (£12 student) through Feb 28, late £25/£15, extended £50/£25",
+      "prize": "Top 10 selection, awards and laurels; no confirmed cash or sponsored prize"
+    }
+  },
+  {
+    "id": "milan-ai-festival-2027",
+    "title": "米兰AI电影节 2027",
+    "region": "意大利 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "VIA — Visual Innovation Awards",
+    "start_date": "2026-10-16",
+    "deadline": "2027-02-15",
+    "timezone": "报名平台未注明时区或具体时刻",
+    "eligibility": "全球18+电影/设计创作者与团队；2025年1月1日后完成；生成AI须为重要创作成分并披露100–300词；时装、设计建筑、城市、视听、预告、叙事等，按组0–20分钟上限",
+    "fee": "按赛道分阶段付费；时装及设计建筑赛道晚期US$12、延长US$15（学生折扣）",
+    "prize": "奖杯、月桂标、入选放映；伙伴奖励陆续确认，未公布保证现金奖",
+    "official_url": "https://filmfreeway.com/MilanAIFestival",
+    "rules_url": "https://filmfreeway.com/MilanAIFestival",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "Milan AI Festival 2027",
+      "region": "Italy / Open worldwide",
+      "organizer": "VIA — Visual Innovation Awards",
+      "timezone": "Time zone and exact cutoff not stated",
+      "eligibility": "Worldwide filmmakers/designers/teams aged 18+; completed after Jan 1 2025; significant generative AI with 100–300 word statement; fashion, architecture, city, audiovisual, trailer and narrative; category-specific maximum runtime up to 20 min",
+      "fee": "Paid by category and phase; fashion/design architecture late US$12, extended US$15 (student discounts)",
+      "prize": "Trophies, laurels and screenings; partner prizes pending, no guaranteed cash announced"
+    }
+  },
+  {
+    "id": "nyaiiff-newfield-2027",
+    "title": "新野青年 AI 影展 NYAIFF 2027",
+    "region": "中国上海 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "新野青年AI影展",
+    "start_date": "2026-10-01",
+    "deadline": "2027-04-01",
+    "timezone": "具体时刻未注明；按各投稿渠道确认",
+    "eligibility": "全球个人或团队；AI生成、AI辅助或实拍混合影像，披露工具和流程；含剧情、动画、实验、纪录、音乐影像、商业、竖屏超短片、东方美学等单元",
+    "fee": "付费；FilmFreeway当前标准CNY99/件（学生会员优惠），官网分阶段费率不同",
+    "prize": "月桂标、证书、奖杯及可能的媒体/节展推荐；未公布保证现金奖",
+    "official_url": "https://www.lyaiff.com/submissions",
+    "rules_url": "https://filmfreeway.com/LYNYAIFF",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "Xinye Youth AI Film Festival (NYAIFF) 2027",
+      "region": "Shanghai, China / Open worldwide",
+      "organizer": "NYAIFF",
+      "timezone": "Exact cutoff time not stated; confirm submission channel",
+      "eligibility": "Worldwide individuals/teams; AI-generated, AI-assisted or hybrid moving image work; disclose tools and process; narrative, animation, experimental, documentary, audiovisual, commercial, vertical ultra-short and Eastern aesthetic sections",
+      "fee": "Paid; FilmFreeway currently lists CNY99 standard (student/member discounts); organizer channel/phase prices differ",
+      "prize": "Laurels, certificates, trophies, potential media/festival referrals; no guaranteed cash announced"
+    }
+  },
+  {
+    "id": "mdesignweek-aigc-2027",
+    "title": "第四届元宇宙设计周高校AIGC数字创意设计大赛",
+    "region": "中国大陆",
+    "categories": [
+      "image",
+      "video",
+      "app"
+    ],
+    "organizer": "元宇宙设计周组委会",
+    "start_date": "2026-10-15",
+    "deadline": "2027-02-15",
+    "timezone": "简章未注明精确截止时刻；报名系统日期以官方为准",
+    "eligibility": "高校设计专业学生及毕业3年内青年；社会组青年设计师、创作者及机构；≤5人，命题红色/非遗与自由创作，AIGC平面/IP/3D/视频/交互设计",
+    "fee": "命题赛道免费；自由创作CNY50/件（未入围可按规则申请退40元）",
+    "prize": "评奖、证书及优秀作品展览，现金金额未公布",
+    "official_url": "https://www.mdesignweek.com/",
+    "rules_url": "https://www.mdesignweek.newunivs.com/event/47",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "4th Metaverse Design Week AIGC Digital Creative Design Competition",
+      "region": "Mainland China",
+      "organizer": "Metaverse Design Week Organizing Committee",
+      "timezone": "Exact cutoff time not stated in call; consult official portal",
+      "eligibility": "Design students and graduates within 3 years; open division for young designers, independent creators and institutions; teams ≤5; AIGC heritage-themed and open creative tracks; visual/IP/3D/video/interaction work",
+      "fee": "Theme track free; open creative track CNY50/work (non-selected works may request CNY40 refund under rules)",
+      "prize": "Awards, certificates and selected works exhibition; cash amount not stated"
+    }
+  },
+  {
+    "id": "numeracy-ai-poetry-2027",
+    "title": "2027 AI 数感杯：新诗图文暨创意出题竞赛",
+    "region": "中国台湾 / 限持台湾地区有效身份证明学童",
+    "categories": [
+      "text",
+      "image"
+    ],
+    "organizer": "数感实验室",
+    "start_date": "2026-09-30",
+    "deadline": "2027-01-20",
+    "timezone": "当地时间17:00（官方未明确时区）",
+    "eligibility": "小学4–6年级及初中7年级或同等学力学生；规则要求台湾地区有效国籍证明，须18+成人指导者；指定Gemini工具共创新诗配图或数学题，繁体中文；获奖作品须转让财产权",
+    "fee": "免费参赛",
+    "prize": "儿童奖项为NUMiNAI方案、奖状、奖杯/奖牌；卓越指导教师奖新台币1,000（非作品现金奖）",
+    "official_url": "https://ai-award.numeracylab.com/",
+    "rules_url": "https://ai-award.numeracylab.com/news/027/",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "2027 AI Numeracy Cup: Poetry, Image and Creative Math Problems",
+      "region": "Taiwan / restricted to eligible students with Taiwan nationality documentation",
+      "organizer": "Numeracy Lab",
+      "timezone": "17:00 local time; zone not explicitly stated",
+      "eligibility": "Grades 4–7 or equivalent homeschoolers; Taiwan nationality documentation required by rules; adult mentor 18+; use official Gemini-based tools to create Traditional Chinese poetry/image or math problem; winning work economic rights assigned",
+      "fee": "Free entry",
+      "prize": "Student prizes include NUMiNAI subscriptions, certificates and trophies/medals; NT$1,000 excellence award for qualifying teachers, not student cash"
+    }
+  },
+  {
+    "id": "world-ai-music-festival-jan-2027",
+    "title": "戛纳 World AI Music Festival 2027 一月轮",
+    "region": "法国 / 全球开放",
+    "categories": [
+      "audio",
+      "video"
+    ],
+    "organizer": "World AI Music Festival",
+    "start_date": "2026-12-01",
+    "deadline": "2027-01-05",
+    "timezone": "报名平台未注明时区或具体时刻",
+    "eligibility": "全球音乐创作者；18+或由法定代理人提交；AI生成/辅助音乐、歌曲、MV等；一月轮后续月赛另计，4月30日前作品有年度赛资格",
+    "fee": "一月轮标准US$73/类别（早鸟已结束，学生/会员折扣）",
+    "prize": "月度/年度荣誉、证书及曝光；奖杯可购买，未公布现金奖",
+    "official_url": "https://worldaimusicfestival.com/en/",
+    "rules_url": "https://filmfreeway.com/WorldAIMusicFestival",
+    "verified_on": "2027-01-01",
+    "en": {
+      "title": "World AI Music Festival — January 2027 Round",
+      "region": "France / Open worldwide",
+      "organizer": "World AI Music Festival",
+      "timezone": "Time zone and exact cutoff not stated",
+      "eligibility": "Worldwide music creators; 18+ or legal representative for minor; AI-generated/assisted music, songs, music videos; subsequent monthly rounds separate; entries by Apr 30 eligible for annual consideration",
+      "fee": "US$73 standard per category in current late phase (student/Gold discounts)",
+      "prize": "Monthly/annual honors, certificate and exposure; trophy available to purchase, no cash prize stated"
+    }
   }
 ]

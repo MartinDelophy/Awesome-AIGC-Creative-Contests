@@ -84,6 +84,7 @@ const defaults = new Map([
   ['video',['runway','tokyo','india','rain','nz']], ['image',['asia','file']],
   ['text',['silico']], ['app',['twilio','slap4','slap5']], ['audio',['pulsant']],
 ]);
+export const hasDedicatedArtwork = row => artwork.has(row.id) || generatedArtwork.has(row.id);
 export function art(row) {
   const fallbacks = defaults.get(row.categories[0]) || ['runway'];
   const key = [...row.id].reduce((a,x) => 31*a + x.charCodeAt(0) >>> 0, 0);

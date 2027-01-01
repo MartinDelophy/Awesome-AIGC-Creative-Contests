@@ -95,6 +95,22 @@ URL:https://duomika.com/jam
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:world-ai-music-festival-jan-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: World AI Music Festival — January 2027 Round
+DESCRIPTION:Worldwide music creators\; 18+ or legal representative for mino
+ r\; AI-generated/assisted music\, songs\, music videos\; subsequent monthl
+ y rounds separate\; entries by Apr 30 eligible for annual consideration\nT
+ ime zone: Time zone and exact cutoff not stated\nFee: US$73 standard per c
+ ategory in current late phase (student/Gold discounts)\nPrize: Monthly/ann
+ ual honors\, certificate and exposure\; trophy available to purchase\, no 
+ cash prize stated
+URL:https://worldaimusicfestival.com/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:higgsfield-arena-zero-2027@awesome-aigc-creative-contests
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -169,6 +185,23 @@ DESCRIPTION:India residents\, 18+ or minors with guardian consent\; new 1
  award has separate tool requirement\nPrize: INR 230\,000 total cash\; INR 
  100\,000 best film\; INR 50\,000 platform award
 URL:https://www.indianpixels.com/ai-film-festival
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:numeracy-ai-poetry-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: 2027 AI Numeracy Cup: Poetry\, Image and Creative Math Pr
+ oblems
+DESCRIPTION:Grades 4–7 or equivalent homeschoolers\; Taiwan nationality d
+ ocumentation required by rules\; adult mentor 18+\; use official Gemini-ba
+ sed tools to create Traditional Chinese poetry/image or math problem\; win
+ ning work economic rights assigned\nTime zone: 17:00 local time\; zone not
+  explicitly stated\nFee: Free entry\nPrize: Student prizes include NUMiNAI
+  subscriptions\, certificates and trophies/medals\; NT$1\,000 excellence a
+ ward for qualifying teachers\, not student cash
+URL:https://ai-award.numeracylab.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -298,6 +331,40 @@ URL:https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mdesignweek-aigc-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: 4th Metaverse Design Week AIGC Digital Creative Design Co
+ mpetition
+DESCRIPTION:Design students and graduates within 3 years\; open division fo
+ r young designers\, independent creators and institutions\; teams ≤5\; A
+ IGC heritage-themed and open creative tracks\; visual/IP/3D/video/interact
+ ion work\nTime zone: Exact cutoff time not stated in call\; consult offici
+ al portal\nFee: Theme track free\; open creative track CNY50/work (non-sel
+ ected works may request CNY40 refund under rules)\nPrize: Awards\, certifi
+ cates and selected works exhibition\; cash amount not stated
+URL:https://www.mdesignweek.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-ai-festival-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Milan AI Festival 2027
+DESCRIPTION:Worldwide filmmakers/designers/teams aged 18+\; completed after
+  Jan 1 2025\; significant generative AI with 100–300 word statement\; fa
+ shion\, architecture\, city\, audiovisual\, trailer and narrative\; catego
+ ry-specific maximum runtime up to 20 min\nTime zone: Time zone and exact c
+ utoff not stated\nFee: Paid by category and phase\; fashion/design archite
+ cture late US$12\, extended US$15 (student discounts)\nPrize: Trophies\, l
+ aurels and screenings\; partner prizes pending\, no guaranteed cash announ
+ ced
+URL:https://filmfreeway.com/MilanAIFestival
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dana-ai-film-2027@awesome-aigc-creative-contests
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -342,6 +409,21 @@ DESCRIPTION:Artists of any country\; one original AI-made song\, no covers\
  0/2\,400 Neural Frames credits (stated values US$299/99/39)\, noncash\; wi
  nner title and platform promotion
 URL:https://fairovision.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sapporo-ai-film-festival-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Sapporo International AI Film Festival & Incubation 2027
+DESCRIPTION:Worldwide individuals/teams\, all ages\; up to two films\, 3–
+ 15 min\, 16:9\, generative AI footage in part or full\; Japanese and Engli
+ sh subtitles for other spoken languages\; previously screened work accepte
+ d\; winning films released online under rules\nTime zone: JST\, 16:59 (UTC
+ +9\; Feb 27 23:59 PT)\nFee: US$10 per film\nPrize: Trophies\, laurels and 
+ screening\; no cash prizes
+URL:https://www.sapporo-ai.com/en/submit.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -442,6 +524,23 @@ URL:https://www.aigcasia.org/events/world-university-aigc-2027?lang=zh-CN
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nyaiiff-newfield-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Xinye Youth AI Film Festival (NYAIFF) 2027
+DESCRIPTION:Worldwide individuals/teams\; AI-generated\, AI-assisted or hyb
+ rid moving image work\; disclose tools and process\; narrative\, animation
+ \, experimental\, documentary\, audiovisual\, commercial\, vertical ultra-
+ short and Eastern aesthetic sections\nTime zone: Exact cutoff time not sta
+ ted\; confirm submission channel\nFee: Paid\; FilmFreeway currently lists 
+ CNY99 standard (student/member discounts)\; organizer channel/phase prices
+  differ\nPrize: Laurels\, certificates\, trophies\, potential media/festiv
+ al referrals\; no guaranteed cash announced
+URL:https://www.lyaiff.com/submissions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:runway-ai-festival-other-tracks-2027@awesome-aigc-creative-contests
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270405
@@ -470,6 +569,36 @@ DESCRIPTION:Adults 18+ or higher local age of majority\; individuals or tea
  ern time\, 11:59:59 (EDT\, UTC−4)\nFee: Free\nPrize: Film Grand Prix US$
  50\,000 + 1\,000\,000 Runway credits\; other placement awards
 URL:https://aif.runwayml.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-film-ai-awards-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Deadline: UK Film AI Awards 2027
+DESCRIPTION:Worldwide filmmakers/teams\; short films 3–10 min\, longer wo
+ rks considered separately\; meaningful generative AI creative role\, hybri
+ d live action accepted\nTime zone: Time zone and exact cutoff not stated\n
+ Fee: Regular £20 (£12 student) through Feb 28\, late £25/£15\, extende
+ d £50/£25\nPrize: Top 10 selection\, awards and laurels\; no confirmed c
+ ash or sponsored prize
+URL:https://filmfreeway.com/UKFilmAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bochnia-ai-film-festival-2027@awesome-aigc-creative-contests
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Deadline: Bochnia International AI Film Festival 2027
+DESCRIPTION:Worldwide adults (18+ or legal age locally) and teams\; 1–15 
+ min\; ≥70% audiovisual content AI-generated/substantially processed\, 
+ ≥2 AI tools\, 1080p\; English or Polish subtitles where applicable\nTime
+  zone: Time zone and exact cutoff not stated\nFee: US$12 through Jan 31\; 
+ then US$15/25/30 by phase\nPrize: US$3\,000 guaranteed jury cash\; US$1\,0
+ 00 Grand Prix and four US$500 category awards\; audience award TBD
+URL:https://www.biaiff.pl/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
