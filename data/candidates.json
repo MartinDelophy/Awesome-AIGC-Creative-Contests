@@ -543,21 +543,6 @@
     ]
   },
   {
-    "id": "modelscope-events-1daeeffa9397b28f",
-    "source_id": "modelscope-events",
-    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
-    "discovered_url": "https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-02",
-    "last_seen": "2027-01-01",
-    "status": "rejected",
-    "match_reason": [
-      "title:大赛",
-      "url:/events/"
-    ],
-    "review_notes": "同届AI+∞第三期AI造游戏；已核实2026-12-01提交截止，含from=list为同一活动，当前无新开放证据。"
-  },
-  {
     "id": "modelscope-events-75aec6f8b59515e2",
     "source_id": "modelscope-events",
     "title": "天猫 AI 黑客松·高校挑战赛",
@@ -655,21 +640,6 @@
       "title:黑客松",
       "url:/events/"
     ]
-  },
-  {
-    "id": "modelscope-events-117c6119424c4d84",
-    "source_id": "modelscope-events",
-    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
-    "discovered_url": "https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-20",
-    "last_seen": "2027-01-01",
-    "status": "rejected",
-    "match_reason": [
-      "title:大赛",
-      "url:/events/"
-    ],
-    "review_notes": "同届AI+∞第三期AI造游戏；已核实2026-12-01提交截止，含from=list为同一活动，当前无新开放证据。"
   },
   {
     "id": "modelscope-events-623f9142b6beb050",
@@ -1234,20 +1204,6 @@
     "review_notes": "官方账号显示1月4日15:59 PST截止、第一名US$250及30,000积分；完整官方活动链接、费用及地区资格待核。"
   },
   {
-    "id": "qixiang-film-1150d15e6b1685d6",
-    "source_id": "qixiang-film",
-    "title": "创意无界 AI影视创作大赛",
-    "discovered_url": "https://www.qixiangai.com.cn/film",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
-    "status": "rejected",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "主办方1月7日为评审期结束，投稿期已于12月24日截止，不作为当前开放赛事。"
-  },
-  {
     "id": "reelflix-competition-f85079cf4636f073",
     "source_id": "reelflix-competition",
     "title": "ReelFlix AI Microdrama Competition",
@@ -1388,27 +1344,10 @@
     "review_notes": "官方新分站；提交日期、费用、地区资格和奖项待完整核验。"
   },
   {
-    "id": "usa-government-challenges-773cbc9b57361647",
-    "source_id": "usa-government-challenges",
-    "title": "ACL Caregiver AI Prize Challenge",
-    "discovered_url": "https://www.usa.gov/challenges/acl-caregiver-ai-prize",
-    "source_tier": "official-page",
-    "first_seen": "2026-09-02",
-    "last_seen": "2026-12-02",
-    "status": "rejected",
-    "match_reason": [
-      "title:challenge",
-      "title:prize",
-      "url:challenge",
-      "url:prize"
-    ],
-    "review_notes": "Phase 1 已于 2026-07-31 截止；后续阶段仅限前一阶段获奖者，不属于当前可新报名机会。"
-  },
-  {
-    "id": "libtv-activities-cab973fcfcec0e14",
-    "source_id": "libtv-activities",
-    "title": "LibTV × MAGI-2.5 创作挑战赛",
-    "discovered_url": "https://www.libtv.com/activity/89",
+    "id": "ai-fusion-present-763c50b8da228198",
+    "source_id": "ai-fusion-present",
+    "title": "AI FUSION PRESENT × PixVerse V7 新年篇",
+    "discovered_url": "https://tosu-designer.com/ai-fusion-present/",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1416,119 +1355,7 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "12月29日–1月12日，CNY50,000现金加100万积分；MAGI-2.5，抖音/小红书首次公开、规则和费用须进一步核验。"
-  },
-  {
-    "id": "libtv-activities-ebe7784a695da265",
-    "source_id": "libtv-activities",
-    "title": "LibTV × 抖音电商 2026 年度好东西 AI 创作大赛",
-    "discovered_url": "https://www.libtv.com/activity/81",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "12月15日–1月10日；Seedance2.5 Flash、品牌授权、画布、App开白及传播要求，核验具体时区及报名/生成费用。"
-  },
-  {
-    "id": "libtv-activities-779046f25057caaa",
-    "source_id": "libtv-activities",
-    "title": "LibTV 手机出大片挑战赛",
-    "discovered_url": "https://www.libtv.com/activity/77",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "11月30日–1月3日；APP画布占比80%、APP白名单与点赞条件，现金瓜分并非固定作品奖金；需核实正式截止及费用。"
-  },
-  {
-    "id": "libtv-activities-0bd211778e1375e8",
-    "source_id": "libtv-activities",
-    "title": "LibTV × 可灵原创动画大赛分赛场",
-    "discovered_url": "https://www.libtv.com/activity/85",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "12月24日–1月15日；Kling 4.5 Preview独家生成视频，2–10分钟，最多5人；与TapNow/可灵主赛事核实分赛场及重复限制，费用待查。"
-  },
-  {
-    "id": "libtv-activities-7f5b0ab3604c5f8b",
-    "source_id": "libtv-activities",
-    "title": "LibTV × AI Action 阿里云AI影像创作大赛",
-    "discovered_url": "https://www.libtv.com/activity/83",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "12月20日–1月14日平台入口；与HappyWan各平台AI Action同届主赛去重，时区/分场截止/资助及费用待核实。"
-  },
-  {
-    "id": "mvland-events-4aff367c6932ccf1",
-    "source_id": "mvland-events",
-    "title": "MVLAND × HappyShrimp 音画无界 AIMV 创作大赛",
-    "discovered_url": "https://mvland.cn/activity/3",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "12月8日至1月5日23:59，官方CNY100,000奖池；指定AI音乐/MV工具、社媒公开、按粉丝等分组，报名费/制作成本及明确时区待核。"
-  },
-  {
-    "id": "youcam-muse-f7c5e8d01f85dfc7",
-    "source_id": "youcam-muse",
-    "title": "YouCam Muse AI Music Video Challenge",
-    "discovered_url": "https://youcammuse.ai/en/contest",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "Perfect Corp 官方新闻与博客确认11月24日–1月18日12:00 (UTC+8)，US$4,400现金奖池；官方活动规则页面为壳，核验参赛费与资格、生成积分。"
-  },
-  {
-    "id": "alibaba-kita-ai-d750907fe0b73472",
-    "source_id": "alibaba-kita-ai",
-    "title": "Kita Bersama AI 马来西亚创意挑战",
-    "discovered_url": "https://www.alibabacloud.com/en/campaign/kita-bersama-ai-mys?_p_lc=1",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "11月19日–1月18日，18–30岁马来西亚青年、单人、先完成学习模块；WonderClip/MuleRun；RM18,000合计现金奖，免费账户不等于确认参赛费或使用额度。"
-  },
-  {
-    "id": "thanhnien-ai-film-2e8efa6e1b760fae",
-    "source_id": "thanhnien-ai-film",
-    "title": "越南丝绸之路 AI 短片创作赛",
-    "discovered_url": "https://thanhnien.vn/cuoc-thi-phim-ngan-sang-tao-bang-ai-nhung-cau-chuyen-ve-con-duong-to-lua-18526121409444912.htm",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official review"
-    ],
-    "review_notes": "官方越南青年报征集，20件提名Fly To To，5件CNY25,000创作支持；学生/自由组、≤6人，学生累计≥20分钟/自由累计≥60分钟，核验详细规则的报名费/日期及地域。"
+    "review_notes": "1月1–15日23:59 JST；15秒以上PixVerse V7；新年挑战页和Google表单尚未发布；积分/Pro福利限额及条件，非现金。"
   },
   {
     "id": "ai-visual-awards-a403e602de65be6a",
@@ -1545,10 +1372,10 @@
     "review_notes": "官方1月20日截稿、摄影/电影/音乐等类别分价，核实开始日期、具体时区及全部参赛资格、奖项。"
   },
   {
-    "id": "neec-u25-bb521ac8bae0c855",
-    "source_id": "neec-u25",
-    "title": "日本工学院 U25 AI イマジネーションコンテスト",
-    "discovered_url": "https://www.neec.ac.jp/project/contest/ai/2026/",
+    "id": "aimc-calls-310c38b9461f3ee0",
+    "source_id": "aimc-calls",
+    "title": "AIMC 2027 音乐及声音艺术征集",
+    "discovered_url": "https://2027.aimusiccreativity.org/calls/",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1556,27 +1383,27 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "1月31日23:59；未满25岁、新原创未公开女仆/执事角色图或5–30秒视频；免费，大奖JPY200,000 Amazon礼品卡非现金。开始日期/地区/时区待核。"
+    "review_notes": "会议型作品征集，2月摘要及完整提交，核验参会费用、规则与是否符合扩展范围；非现金创作赛。"
   },
   {
-    "id": "stellajean-contests-3f5a281c56e3fa89",
-    "source_id": "stellajean-contests",
-    "title": "StellaJean 第4届礼物主题小说/剧本赛",
-    "discovered_url": "https://stellajean.jp/novels/contests/10?post-id=9427",
-    "source_tier": "official-page",
+    "id": "aitop100-events-8e6b26b5bc4d6f07",
+    "source_id": "aitop100-events",
+    "title": "第二届佛山AI功夫短片暨功夫万象",
+    "discovered_url": "https://www.aitop100.cn/infomation/details/35149.html",
+    "source_tier": "discovery-only",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
     "status": "reviewing",
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "12月7日–1月31日；AI可选并须标注三类使用；优秀奖JPY50,000/佳作JPY10,000；独家商业化改编许可，核实费用及地区。"
+    "review_notes": "12月14日–2月14日线索，短片/互动剧，待核官方投稿页与费用及奖项；不得依据转载直接收录。"
   },
   {
-    "id": "ai-fusion-present-763c50b8da228198",
-    "source_id": "ai-fusion-present",
-    "title": "AI FUSION PRESENT × PixVerse V7 新年篇",
-    "discovered_url": "https://tosu-designer.com/ai-fusion-present/",
+    "id": "alibaba-kita-ai-d750907fe0b73472",
+    "source_id": "alibaba-kita-ai",
+    "title": "Kita Bersama AI 马来西亚创意挑战",
+    "discovered_url": "https://www.alibabacloud.com/en/campaign/kita-bersama-ai-mys?_p_lc=1",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1584,7 +1411,35 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "1月1–15日23:59 JST；15秒以上PixVerse V7；新年挑战页和Google表单尚未发布；积分/Pro福利限额及条件，非现金。"
+    "review_notes": "11月19日–1月18日，18–30岁马来西亚青年、单人、先完成学习模块；WonderClip/MuleRun；RM18,000合计现金奖，免费账户不等于确认参赛费或使用额度。"
+  },
+  {
+    "id": "bi-poster-biennale-042bb2085e812292",
+    "source_id": "bi-poster-biennale",
+    "title": "B.I. Poster Art Biennale AI Creative Poster",
+    "discovered_url": "https://www.gallerybi.com/157",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "1月31日午夜韩国时间线索、AI海报组；实际入场页面未能读取，核验费用及精确时区。"
+  },
+  {
+    "id": "cctvai-contests-244a3151f5eff557",
+    "source_id": "cctvai-contests",
+    "title": "风华韶关·智创未来 AI创作大赛",
+    "discovered_url": "https://cctvai.videobase.cn/ops/contest/5",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "1月24日线索，官方表单仍无法读取规则；核验创作者认证、制作积分、报名费和奖励。"
   },
   {
     "id": "cdec-contests-014c0c4ab2a46948",
@@ -1615,10 +1470,10 @@
     "review_notes": "1月15日23:59北京时间线索；Pro Skill强制，创作奖与付费推荐奖分开；官网活动页仍为壳，核验Pro权益和投稿通道。"
   },
   {
-    "id": "yu-shirota-ai-9991a321e52eeabc",
-    "source_id": "yu-shirota-ai",
-    "title": "城田優 AI Creator Competition 2027",
-    "discovered_url": "https://yu-shirota.jp/",
+    "id": "libtv-activities-0bd211778e1375e8",
+    "source_id": "libtv-activities",
+    "title": "LibTV × 可灵原创动画大赛分赛场",
+    "discovered_url": "https://www.libtv.com/activity/85",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1626,13 +1481,13 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "12月18日–1月11日23:59，竖屏≤60秒、指定艺人音轨，AI视觉；大奖策划会议非保证委托，费用、地域、时区待核。"
+    "review_notes": "12月24日–1月15日；Kling 4.5 Preview独家生成视频，2–10分钟，最多5人；与TapNow/可灵主赛事核实分赛场及重复限制，费用待查。"
   },
   {
-    "id": "bi-poster-biennale-042bb2085e812292",
-    "source_id": "bi-poster-biennale",
-    "title": "B.I. Poster Art Biennale AI Creative Poster",
-    "discovered_url": "https://www.gallerybi.com/157",
+    "id": "libtv-activities-779046f25057caaa",
+    "source_id": "libtv-activities",
+    "title": "LibTV 手机出大片挑战赛",
+    "discovered_url": "https://www.libtv.com/activity/77",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1640,13 +1495,13 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "1月31日午夜韩国时间线索、AI海报组；实际入场页面未能读取，核验费用及精确时区。"
+    "review_notes": "11月30日–1月3日；APP画布占比80%、APP白名单与点赞条件，现金瓜分并非固定作品奖金；需核实正式截止及费用。"
   },
   {
-    "id": "aimc-calls-310c38b9461f3ee0",
-    "source_id": "aimc-calls",
-    "title": "AIMC 2027 音乐及声音艺术征集",
-    "discovered_url": "https://2027.aimusiccreativity.org/calls/",
+    "id": "libtv-activities-7f5b0ab3604c5f8b",
+    "source_id": "libtv-activities",
+    "title": "LibTV × AI Action 阿里云AI影像创作大赛",
+    "discovered_url": "https://www.libtv.com/activity/83",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1654,13 +1509,13 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "会议型作品征集，2月摘要及完整提交，核验参会费用、规则与是否符合扩展范围；非现金创作赛。"
+    "review_notes": "12月20日–1月14日平台入口；与HappyWan各平台AI Action同届主赛去重，时区/分场截止/资助及费用待核实。"
   },
   {
-    "id": "cctvai-contests-244a3151f5eff557",
-    "source_id": "cctvai-contests",
-    "title": "风华韶关·智创未来 AI创作大赛",
-    "discovered_url": "https://cctvai.videobase.cn/ops/contest/5",
+    "id": "libtv-activities-cab973fcfcec0e14",
+    "source_id": "libtv-activities",
+    "title": "LibTV × MAGI-2.5 创作挑战赛",
+    "discovered_url": "https://www.libtv.com/activity/89",
     "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
@@ -1668,7 +1523,49 @@
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "1月24日线索，官方表单仍无法读取规则；核验创作者认证、制作积分、报名费和奖励。"
+    "review_notes": "12月29日–1月12日，CNY50,000现金加100万积分；MAGI-2.5，抖音/小红书首次公开、规则和费用须进一步核验。"
+  },
+  {
+    "id": "libtv-activities-ebe7784a695da265",
+    "source_id": "libtv-activities",
+    "title": "LibTV × 抖音电商 2026 年度好东西 AI 创作大赛",
+    "discovered_url": "https://www.libtv.com/activity/81",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "12月15日–1月10日；Seedance2.5 Flash、品牌授权、画布、App开白及传播要求，核验具体时区及报名/生成费用。"
+  },
+  {
+    "id": "mvland-events-4aff367c6932ccf1",
+    "source_id": "mvland-events",
+    "title": "MVLAND × HappyShrimp 音画无界 AIMV 创作大赛",
+    "discovered_url": "https://mvland.cn/activity/3",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "12月8日至1月5日23:59，官方CNY100,000奖池；指定AI音乐/MV工具、社媒公开、按粉丝等分组，报名费/制作成本及明确时区待核。"
+  },
+  {
+    "id": "neec-u25-bb521ac8bae0c855",
+    "source_id": "neec-u25",
+    "title": "日本工学院 U25 AI イマジネーションコンテスト",
+    "discovered_url": "https://www.neec.ac.jp/project/contest/ai/2026/",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "1月31日23:59；未满25岁、新原创未公开女仆/执事角色图或5–30秒视频；免费，大奖JPY200,000 Amazon礼品卡非现金。开始日期/地区/时区待核。"
   },
   {
     "id": "pixai-contests-1ea57dadcdff99ee",
@@ -1699,18 +1596,32 @@
     "review_notes": "1月1–12日00:00 JST，Yuzu/Momo视频，5000万积分及US$2000 Amazon礼品卡，社媒排名需登记链接；核实费用、地域及合规音轨使用。"
   },
   {
-    "id": "aitop100-events-8e6b26b5bc4d6f07",
-    "source_id": "aitop100-events",
-    "title": "第二届佛山AI功夫短片暨功夫万象",
-    "discovered_url": "https://www.aitop100.cn/infomation/details/35149.html",
-    "source_tier": "discovery-only",
+    "id": "stellajean-contests-3f5a281c56e3fa89",
+    "source_id": "stellajean-contests",
+    "title": "StellaJean 第4届礼物主题小说/剧本赛",
+    "discovered_url": "https://stellajean.jp/novels/contests/10?post-id=9427",
+    "source_tier": "official-page",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
     "status": "reviewing",
     "match_reason": [
       "manual:official review"
     ],
-    "review_notes": "12月14日–2月14日线索，短片/互动剧，待核官方投稿页与费用及奖项；不得依据转载直接收录。"
+    "review_notes": "12月7日–1月31日；AI可选并须标注三类使用；优秀奖JPY50,000/佳作JPY10,000；独家商业化改编许可，核实费用及地区。"
+  },
+  {
+    "id": "thanhnien-ai-film-2e8efa6e1b760fae",
+    "source_id": "thanhnien-ai-film",
+    "title": "越南丝绸之路 AI 短片创作赛",
+    "discovered_url": "https://thanhnien.vn/cuoc-thi-phim-ngan-sang-tao-bang-ai-nhung-cau-chuyen-ve-con-duong-to-lua-18526121409444912.htm",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "官方越南青年报征集，20件提名Fly To To，5件CNY25,000创作支持；学生/自由组、≤6人，学生累计≥20分钟/自由累计≥60分钟，核验详细规则的报名费/日期及地域。"
   },
   {
     "id": "world-ai-film-festival-ea70a8eaaecf7885",
@@ -1725,5 +1636,94 @@
       "manual:official review"
     ],
     "review_notes": "11月9日–1月30日23:59 CET，限意大利创作者，AI实质贡献；核实费用和本地奖项。"
+  },
+  {
+    "id": "youcam-muse-f7c5e8d01f85dfc7",
+    "source_id": "youcam-muse",
+    "title": "YouCam Muse AI Music Video Challenge",
+    "discovered_url": "https://youcammuse.ai/en/contest",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "Perfect Corp 官方新闻与博客确认11月24日–1月18日12:00 (UTC+8)，US$4,400现金奖池；官方活动规则页面为壳，核验参赛费与资格、生成积分。"
+  },
+  {
+    "id": "yu-shirota-ai-9991a321e52eeabc",
+    "source_id": "yu-shirota-ai",
+    "title": "城田優 AI Creator Competition 2027",
+    "discovered_url": "https://yu-shirota.jp/",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official review"
+    ],
+    "review_notes": "12月18日–1月11日23:59，竖屏≤60秒、指定艺人音轨，AI视觉；大奖策划会议非保证委托，费用、地域、时区待核。"
+  },
+  {
+    "id": "usa-government-challenges-773cbc9b57361647",
+    "source_id": "usa-government-challenges",
+    "title": "ACL Caregiver AI Prize Challenge",
+    "discovered_url": "https://www.usa.gov/challenges/acl-caregiver-ai-prize",
+    "source_tier": "official-page",
+    "first_seen": "2026-09-02",
+    "last_seen": "2026-12-02",
+    "status": "rejected",
+    "match_reason": [
+      "title:challenge",
+      "title:prize",
+      "url:challenge",
+      "url:prize"
+    ],
+    "review_notes": "Phase 1 已于 2026-07-31 截止；后续阶段仅限前一阶段获奖者，不属于当前可新报名机会。"
+  },
+  {
+    "id": "modelscope-events-1daeeffa9397b28f",
+    "source_id": "modelscope-events",
+    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
+    "discovered_url": "https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-02",
+    "last_seen": "2027-01-01",
+    "status": "rejected",
+    "match_reason": [
+      "title:大赛",
+      "url:/events/"
+    ],
+    "review_notes": "同届AI+∞第三期AI造游戏；已核实2026-12-01提交截止，含from=list为同一活动，当前无新开放证据。"
+  },
+  {
+    "id": "modelscope-events-117c6119424c4d84",
+    "source_id": "modelscope-events",
+    "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
+    "discovered_url": "https://modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-20",
+    "last_seen": "2027-01-01",
+    "status": "rejected",
+    "match_reason": [
+      "title:大赛",
+      "url:/events/"
+    ],
+    "review_notes": "同届AI+∞第三期AI造游戏；已核实2026-12-01提交截止，含from=list为同一活动，当前无新开放证据。"
+  },
+  {
+    "id": "qixiang-film-1150d15e6b1685d6",
+    "source_id": "qixiang-film",
+    "title": "创意无界 AI影视创作大赛",
+    "discovered_url": "https://www.qixiangai.com.cn/film",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
+    "status": "rejected",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "主办方1月7日为评审期结束，投稿期已于12月24日截止，不作为当前开放赛事。"
   }
 ]
