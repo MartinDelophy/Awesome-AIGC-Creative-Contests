@@ -28,6 +28,7 @@ const words = {
   emptyCategory:['这个类别暂时没有开放的核心赛事。你也可以看看扩展机会。','No current contests in this category. You can also browse additional calls.'],
   emptyAll:['新赛事正在整理中','More contests coming soon'],comeBack:['订阅日历，及时了解新增的赛事。','Subscribe to the calendar to follow new deadlines.'],
   clearFilters:['清除筛选','Clear filters'],loading:['正在读取赛事清单…','Loading contests…'],problem:['赛事数据加载失败，请重试。','Could not load the directory. Please try again.'],
+  coverPending:['封面待补','Cover pending'],
   retry:['重新加载','Try again'],failedExtra:['扩展数据暂时无法读取，核心赛事仍可浏览。','Extra listings unavailable. The core directory is still here.'],
   unavailable:['这项赛事已下线或链接失效。','This contest is no longer listed.'],verified:['最近核验','Last verified'],data:['数据核验','Data checked'],
   organizer:['主办方','Organizer'],region:['地区','Region'],eligibility:['参赛要求','Eligibility & requirements'],fee:['报名费用','Entry fee'],

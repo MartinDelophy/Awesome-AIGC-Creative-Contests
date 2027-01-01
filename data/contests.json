@@ -1017,7 +1017,7 @@
     "organizer": "World AI Music Festival",
     "start_date": "2026-12-01",
     "deadline": "2027-01-05",
-    "timezone": "报名平台未注明时区或具体时刻",
+    "timezone": "太平洋标准时间（PST），23:59（UTC-8；FilmFreeway 平台规则，北京时间 1 月 6 日 15:59）",
     "eligibility": "全球音乐创作者；18+或由法定代理人提交；AI生成/辅助音乐、歌曲、MV等；一月轮后续月赛另计，4月30日前作品有年度赛资格",
     "fee": "一月轮标准US$73/类别（早鸟已结束，学生/会员折扣）",
     "prize": "月度/年度荣誉、证书及曝光；奖杯可购买，未公布现金奖",
@@ -1028,7 +1028,7 @@
       "title": "World AI Music Festival — January 2027 Round",
       "region": "France / Open worldwide",
       "organizer": "World AI Music Festival",
-      "timezone": "Time zone and exact cutoff not stated",
+      "timezone": "PST, 23:59 (UTC-8; FilmFreeway)",
       "eligibility": "Worldwide music creators; 18+ or legal representative for minor; AI-generated/assisted music, songs, music videos; subsequent monthly rounds separate; entries by Apr 30 eligible for annual consideration",
       "fee": "US$73 standard per category in current late phase (student/Gold discounts)",
       "prize": "Monthly/annual honors, certificate and exposure; trophy available to purchase, no cash prize stated"

@@ -146,6 +146,8 @@ kbd{font-family:inherit;color:#aaaab1;font-size:12px;line-height:18px;text-align
 @media(min-width:1380px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .card{position:relative;min-width:0}
 .cover{display:block;aspect-ratio:1.78;background:#18181b;border-radius:var(--round);overflow:hidden;position:relative}
+.cover-pending{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;background:#18181b;color:#c6c6ce;text-align:center;padding:48px 12px 20px;font-size:15px;font-weight:550}
+.cover-pending small{font-size:12px;font-weight:400;color:#a7a7ae}
 .art{position:absolute;inset:0;transition:transform .75s var(--ease)}
 .art img,.art video{object-fit:cover;width:100%;height:100%}
 .art video{position:absolute;inset:0;opacity:0;transition:opacity .23s;pointer-events:none}

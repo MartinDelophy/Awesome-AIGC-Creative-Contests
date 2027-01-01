@@ -116,15 +116,18 @@ export function initPreviews(grid) {
   function start(link) {
     if (!link || link === active || reduce.matches || navigator.connection?.saveData) return;
     stop();
+    if (!link.querySelector('.art img')) return;
     active = link;
     timer = setTimeout(() => {
       if (!link.isConnected || document.hidden || document.querySelector('dialog[open]')) return stop();
       const wrap = link.querySelector('.art');
+      const poster = wrap?.querySelector('img');
+      if (!poster) return stop();
       const clip = document.createElement('video');
       video = clip;
       clip.setAttribute('aria-hidden','true');
       clip.muted = clip.defaultMuted = clip.playsInline = clip.disablePictureInPicture = true;
-      clip.src = wrap.querySelector('img').src.replace(/\.webp$/,'.mp4');
+      clip.src = poster.src.replace(/\.webp$/,'.mp4');
       clip.addEventListener('playing', () => {
         if (clip === video) clip.classList.add('playing');
       },{ once:true });

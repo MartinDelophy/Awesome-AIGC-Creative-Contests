@@ -114,12 +114,15 @@ function rowURL(row) {
 function dateLabel(day) {
   return lang==='zh' ? day.replaceAll('-','.')+' 截止' : 'Due '+format(day);
 }
+function pendingCover(row) {
+  return `<div class="cover-pending"><span>${t('coverPending')}</span><small>${tags(row)}</small></div>`;
+}
 function card(row,i) {
   const text = localize(row,lang);
   return `<article class="card">
     <a class="card-link" href="${html(rowURL(row))}" data-open="${row.id}" aria-haspopup="dialog">
       <div class="cover">
-        <div class="art"><img src="${art(row)}" width="960" height="548" loading="${i<4?'eager':'lazy'}" decoding="async" alt=""></div>
+        ${art(row) ? `<div class="art"><img src="${art(row)}" width="960" height="548" loading="${i<4?'eager':'lazy'}" decoding="async" alt=""></div>` : pendingCover(row)}
         ${badge(row)}
       </div>
       <h3>${html(text.title)}</h3>
@@ -260,7 +263,7 @@ function drawCalendar(rows) {
       ${selected.map(row=>`<article class="event">
           <a href="${html(rowURL(row))}" data-open="${row.id}" aria-haspopup="dialog">
             <time datetime="${row.deadline}">${row.deadline.slice(8)}<small>${format(row.deadline,{weekday:'short'})}</small></time>
-            <img src="${art(row)}" alt="" width="110" height="68">
+            ${art(row) ? `<img src="${art(row)}" alt="" width="110" height="68">` : ''}
             <div><h4>${html(localize(row,lang).title)}</h4><p>${tags(row)} · ${html(localize(row,lang).region)}</p></div>
           </a>${saveButton(row)}
         </article>`).join('')}
@@ -296,7 +299,7 @@ function detail(row) {
   ];
   if (row.extra) fields.push(['policy',t(['required','allowed','restricted','prohibited'].includes(row.ai_policy)?row.ai_policy:'unknown')]);
   return `<div class="detail">
-    <div class="poster"><img alt="" src="${art(row)}">${badge(row)}</div>
+    <div class="poster">${art(row) ? `<img alt="" src="${art(row)}">` : pendingCover(row)}${badge(row)}</div>
     <div class="dialog-body">
       <div class="detail-label">${tags(row)} ${row.extra?' · '+t('extra'):''}</div>
       <h2 id="modal-title">${html(text.title)}</h2>

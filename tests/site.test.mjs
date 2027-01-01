@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { art, dayKey, daysBetween, deadlineDay, filterRows, hasDedicatedArtwork, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
+import { art, dayKey, daysBetween, deadlineDay, filterRows, hasDedicatedArtwork, isArtworkPending, isRecord, phase, singleCalendar } from '../assets/site/catalog.js';
 
 const root = new URL('../', import.meta.url);
 const json = path => JSON.parse(readFileSync(new URL(path,root),'utf8'));
@@ -17,7 +17,7 @@ const sample = {
     fee:'Free', eligibility:'Individuals', prize:'Souvenir' },
 };
 
-test('each directory record can be displayed with a local poster and silent preview', () => {
+test('each record has unique dedicated media or an explicitly tracked temporary missing cover', () => {
   const manifest = json('data/opportunities/manifest.json');
   const rows = json('data/contests.json').concat(...manifest.datasets.map(d=>json('data/opportunities/'+d.path)));
   const posterPaths = new Set();
@@ -25,6 +25,11 @@ test('each directory record can be displayed with a local poster and silent prev
   const previewHashes = new Set();
   for (const row of rows) {
     assert.ok(isRecord(row),row.id);
+    if (isArtworkPending(row)) {
+      assert.equal(hasDedicatedArtwork(row), false, 'Remove completed cover from backlog: ' + row.id);
+      assert.equal(art(row), null, 'Pending contest must never reuse another cover: ' + row.id);
+      continue;
+    }
     assert.ok(hasDedicatedArtwork(row), "Missing dedicated cover registration: " + row.id);
     const poster = art(row);
     assert.ok(existsSync(new URL(poster,root)),poster);
@@ -39,8 +44,21 @@ test('each directory record can be displayed with a local poster and silent prev
     }
   }
   const unknown = {...sample,id:'new-contest'};
-  assert.match(art(unknown),/\.webp$/);
+  assert.equal(art(unknown),null);
+  assert.equal(isArtworkPending(unknown),false);
   assert.equal(hasDedicatedArtwork(unknown),false);
+});
+
+test('January music round stays visible until the submission platform cutoff', () => {
+  const row = json('data/contests.json').find(row => row.id==='world-ai-music-festival-jan-2027');
+  // The actual data will be pruned when this round closes. Retain the regression fixture.
+  const expected = {...sample, deadline:'2027-01-05', en:{...sample.en,timezone:'PST, 23:59 (UTC-8; FilmFreeway)'}};
+  const contest = row || expected;
+  assert.equal(deadlineDay(contest),'2027-01-06');
+  assert.equal(phase(contest,Date.parse('2027-01-05T16:00:00Z')),'soon');
+  assert.equal(phase(contest,Date.parse('2027-01-06T07:59:59Z')),'soon');
+  assert.equal(phase(contest,Date.parse('2027-01-06T08:00:00Z')),'closed');
+  assert.match(singleCalendar(contest,'en').replace(/\r\n /g,''),/FilmFreeway/);
 });
 
 test('invalid identifiers, invalid dates and unsafe links do not render', () => {
