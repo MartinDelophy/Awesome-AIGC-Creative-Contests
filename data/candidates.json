@@ -543,22 +543,6 @@
     ]
   },
   {
-    "id": "modelscope-events-75aec6f8b59515e2",
-    "source_id": "modelscope-events",
-    "title": "天猫 AI 黑客松·高校挑战赛",
-    "discovered_url": "https://modelscope.cn/events/383/%E5%86%B3%E8%B5%9B%E8%B7%AF%E6%BC%94%E6%8A%A5%E5%90%8D",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "status": "reviewing",
-    "match_reason": [
-      "title:挑战赛",
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 383，与 modelscope-events-5dcf872245effb7f 合并核验，保留原链接，不单计赛事。"
-  },
-  {
     "id": "modelscope-events-4e8f5354fd02a581",
     "source_id": "modelscope-events",
     "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
@@ -627,96 +611,6 @@
       "title:黑客松",
       "url:/events/"
     ]
-  },
-  {
-    "id": "modelscope-events-0b8999529a030c22",
-    "source_id": "modelscope-events",
-    "title": "魔搭社区 X 虹桥国际科技周黑客松｜选手火热招募🚀",
-    "discovered_url": "https://modelscope.cn/events/432/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-22",
-    "status": "reviewing",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 432，与 modelscope-events-42d339cc32a0c2ae 合并核验，保留原链接，不单计赛事。"
-  },
-  {
-    "id": "modelscope-events-623f9142b6beb050",
-    "source_id": "modelscope-events",
-    "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
-    "discovered_url": "https://modelscope.cn/events/416/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-26",
-    "status": "reviewing",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 416，与 modelscope-events-4e8f5354fd02a581 合并核验，保留原链接，不单计赛事。"
-  },
-  {
-    "id": "modelscope-events-a430af46b6cd96a2",
-    "source_id": "modelscope-events",
-    "title": "群核科技Ahoolo 全球3D AI黑客松",
-    "discovered_url": "https://modelscope.cn/events/386/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-22",
-    "status": "reviewing",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 386，与 modelscope-events-e57473a04324c14c 合并核验，保留原链接，不单计赛事。"
-  },
-  {
-    "id": "modelscope-events-c1455ceabc58c66c",
-    "source_id": "modelscope-events",
-    "title": "知乎黑客松S3 |湾区共创季",
-    "discovered_url": "https://modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-26",
-    "status": "reviewing",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 421，与 modelscope-events-cbe129cee4572330 合并核验，保留原链接，不单计赛事。"
-  },
-  {
-    "id": "modelscope-events-11cef0dfdf53fcad",
-    "source_id": "modelscope-events",
-    "title": "支付宝AI付年度黑客松",
-    "discovered_url": "https://modelscope.cn/events/380/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-22",
-    "last_seen": "2026-11-24",
-    "status": "reviewing",
-    "match_reason": [
-      "title:黑客松",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 380，与 modelscope-events-0a88cf23fdd1a914 合并核验，保留原链接，不单计赛事。"
-  },
-  {
-    "id": "modelscope-events-b4f2437bb7a4ea23",
-    "source_id": "modelscope-events",
-    "title": "FlagOS开放计算全球挑战赛S2",
-    "discovered_url": "https://modelscope.cn/events/342/FlagOS%E5%BC%80%E6%94%BE%E8%AE%A1%E7%AE%97%E5%85%A8%E7%90%83%E6%8C%91%E6%88%98%E8%B5%9BS2?from=list",
-    "source_tier": "trusted-platform",
-    "first_seen": "2026-11-22",
-    "last_seen": "2026-11-22",
-    "status": "reviewing",
-    "match_reason": [
-      "title:挑战赛",
-      "url:/events/"
-    ],
-    "review_notes": "同届 ModelScope 活动ID 342，与 modelscope-events-71e523187a32a8a6 合并核验，保留原链接，不单计赛事。"
   },
   {
     "id": "modelscope-events-598d5de4bd854147",
@@ -859,19 +753,110 @@
     ]
   },
   {
-    "id": "modelscope-events-71a9a3d18e61ac2b",
+    "id": "modelscope-events-75aec6f8b59515e2",
     "source_id": "modelscope-events",
-    "title": "VentureD黑客松2027上海站正式开启招募！",
-    "discovered_url": "https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "title": "天猫 AI 黑客松·高校挑战赛",
+    "discovered_url": "https://modelscope.cn/events/383/%E5%86%B3%E8%B5%9B%E8%B7%AF%E6%BC%94%E6%8A%A5%E5%90%8D",
     "source_tier": "trusted-platform",
-    "first_seen": "2026-12-21",
-    "last_seen": "2027-01-02",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-11-12",
+    "status": "reviewing",
+    "match_reason": [
+      "title:挑战赛",
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 383，与 modelscope-events-5dcf872245effb7f 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-0b8999529a030c22",
+    "source_id": "modelscope-events",
+    "title": "魔搭社区 X 虹桥国际科技周黑客松｜选手火热招募🚀",
+    "discovered_url": "https://modelscope.cn/events/432/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-22",
     "status": "reviewing",
     "match_reason": [
       "title:黑客松",
       "url:/events/"
     ],
-    "review_notes": "ModelScope索引仍显示进行中、1月15日15:59 UTC（北京23:59）报名截止；直通香港科技大学创业赛上海赛区复赛，并非100万现金保证。完整页面仅壳，核实正式规则与费用。"
+    "review_notes": "同届 ModelScope 活动ID 432，与 modelscope-events-42d339cc32a0c2ae 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-623f9142b6beb050",
+    "source_id": "modelscope-events",
+    "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
+    "discovered_url": "https://modelscope.cn/events/416/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-26",
+    "status": "reviewing",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 416，与 modelscope-events-4e8f5354fd02a581 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-a430af46b6cd96a2",
+    "source_id": "modelscope-events",
+    "title": "群核科技Ahoolo 全球3D AI黑客松",
+    "discovered_url": "https://modelscope.cn/events/386/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-22",
+    "status": "reviewing",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 386，与 modelscope-events-e57473a04324c14c 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-c1455ceabc58c66c",
+    "source_id": "modelscope-events",
+    "title": "知乎黑客松S3 |湾区共创季",
+    "discovered_url": "https://modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-26",
+    "status": "reviewing",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 421，与 modelscope-events-cbe129cee4572330 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-11cef0dfdf53fcad",
+    "source_id": "modelscope-events",
+    "title": "支付宝AI付年度黑客松",
+    "discovered_url": "https://modelscope.cn/events/380/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-24",
+    "status": "reviewing",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 380，与 modelscope-events-0a88cf23fdd1a914 合并核验，保留原链接，不单计赛事。"
+  },
+  {
+    "id": "modelscope-events-b4f2437bb7a4ea23",
+    "source_id": "modelscope-events",
+    "title": "FlagOS开放计算全球挑战赛S2",
+    "discovered_url": "https://modelscope.cn/events/342/FlagOS%E5%BC%80%E6%94%BE%E8%AE%A1%E7%AE%97%E5%85%A8%E7%90%83%E6%8C%91%E6%88%98%E8%B5%9BS2?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "status": "reviewing",
+    "match_reason": [
+      "title:挑战赛",
+      "url:/events/"
+    ],
+    "review_notes": "同届 ModelScope 活动ID 342，与 modelscope-events-71e523187a32a8a6 合并核验，保留原链接，不单计赛事。"
   },
   {
     "id": "modelscope-events-66f50e180c1aa170",
@@ -880,7 +865,7 @@
     "discovered_url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B?from=list",
     "source_tier": "trusted-platform",
     "first_seen": "2026-12-14",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "reviewing",
     "match_reason": [
       "title:黑客松",
@@ -902,6 +887,21 @@
       "url:/events/"
     ],
     "review_notes": "主办方完整赛事正文：12月12日至1月12日23:59北京时间；个人账号单人，2赛道最多6件，Agent Card或可安装插件，平台发布、社区帖和3个可复现案例；CNY20,000等值Token非现金，16主奖及10传播奖。官方报名 https://platform.agentscope.io/qwenpaw-contest 费用/资格地域待核。"
+  },
+  {
+    "id": "modelscope-events-71a9a3d18e61ac2b",
+    "source_id": "modelscope-events",
+    "title": "VentureD黑客松2027上海站正式开启招募！",
+    "discovered_url": "https://modelscope.cn/events/466/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D?from=list",
+    "source_tier": "trusted-platform",
+    "first_seen": "2026-12-21",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "title:黑客松",
+      "url:/events/"
+    ],
+    "review_notes": "ModelScope索引仍显示进行中、1月15日15:59 UTC（北京23:59）报名截止；直通香港科技大学创业赛上海赛区复赛，并非100万现金保证。完整页面仅壳，核实正式规则与费用。"
   },
   {
     "id": "ai-film-contests-69c98c53116d7113",
@@ -972,20 +972,6 @@
       "manual:official-call"
     ],
     "review_notes": "最新正式条款 https://bloom-aicontest.com/terms 明确12月4日10:00至2月8日23:59 JST（北京22:59）；全球1–3分钟生成AI实拍/动画，JPY1,000,000总奖，东京出席要求；仍未见报名费说明，不称免费。"
-  },
-  {
-    "id": "caie-contest-c17c901fb5d4b74e",
-    "source_id": "caie-contest",
-    "title": "赛一杯 AIGC教学视频创作大赛 第1期",
-    "discovered_url": "https://race.caieglobal.com/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2027-01-02",
-    "status": "rejected",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "已过12月31日新报名截止，未见主办方延长；原有已报名者后续提交/评审阶段不能当公开报名。"
   },
   {
     "id": "caif-my-dd8878f6c5080dc1",
@@ -1210,20 +1196,6 @@
       "manual:official-call"
     ],
     "review_notes": "官方账号显示1月4日15:59 PST截止、第一名US$250及30,000积分；完整官方活动链接、费用及地区资格待核。"
-  },
-  {
-    "id": "reelflix-competition-f85079cf4636f073",
-    "source_id": "reelflix-competition",
-    "title": "ReelFlix AI Microdrama Competition",
-    "discovered_url": "https://reelflix.app/competition",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2027-01-02",
-    "status": "rejected",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "此前官方截止12月31日，未核到延期，保留审核记录不列当前开放。"
   },
   {
     "id": "runninghub-mv-81069e0add972c7b",
@@ -1660,6 +1632,160 @@
     "review_notes": "12月18日–1月11日23:59，竖屏≤60秒、指定艺人音轨，AI视觉；大奖策划会议非保证委托，费用、地域、时区待核。"
   },
   {
+    "id": "alexandria-ai-competition-69fcb9e3a08d0a24",
+    "source_id": "alexandria-ai-competition",
+    "title": "Alexandria Short Film Festival International AI Competition",
+    "discovered_url": "https://www.ifaifpa.org/festivals/alexandria-ai",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "1月15日延长截稿、US$7/8/9/11按阶段、纯AI且1分30秒以上至30分钟，2024年后完片；待核主办方当届入口、开始日期/资格/奖项和时区。"
+  },
+  {
+    "id": "botflix-ai-film-94b312876f3afb68",
+    "source_id": "botflix-ai-film",
+    "title": "Botflix AI Film Festival 2027",
+    "discovered_url": "https://botflix.tv/festival/",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "全球18+机器人主题AI，≤60分钟，US$30，电视播出/荣誉；主办页仍标即将开放且日程Loading，第三方1月/2月期限不作为官方确认；免费日常播出征集不是竞赛。"
+  },
+  {
+    "id": "eastern-design-award-c971211b41bc4cfb",
+    "source_id": "eastern-design-award",
+    "title": "东方设计奖零素觉醒杯首届AI影像叙事创新设计大赛",
+    "discovered_url": "https://www.cnyisai.com/event/c186.html",
+    "source_tier": "discovery-only",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "11月30日至6月30日高校赛线索，60–300秒、16:9、零素觉醒核心工序且60%视觉AI，证书；来源为赛事信息平台，需主办官方入口及费用。"
+  },
+  {
+    "id": "filmfreeway-festivals-58f94a3dd940a4a6",
+    "source_id": "filmfreeway-festivals",
+    "title": "Wonder of Africa Film Festival 2027 Co-Creator Award",
+    "discovered_url": "https://filmfreeway.com/WonderOfAfricaFilmFestival",
+    "source_tier": "discovery-only",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "南非11月11日开、1月22日常规/2月12日最终；全球但至少60%入选非洲，AI奖项证书/奖杯并有披露要求；无独立AI投稿类别价格，不推断普通费率。"
+  },
+  {
+    "id": "filmfreeway-festivals-c0ebf7c19ffffaf5",
+    "source_id": "filmfreeway-festivals",
+    "title": "GLOW International Film Festival 2027 AI组",
+    "discovered_url": "https://filmfreeway.com/GlowFilmFestival",
+    "source_tier": "discovery-only",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "正文12月31日截止而平台1月4日不同、完片日期冲突；未见正式延期，国际AI≤15分钟US$50，南非专属Dragon奖条件与国际不同。"
+  },
+  {
+    "id": "gafx-creative-challenges-d0a14d05b1ed7682",
+    "source_id": "gafx-creative-challenges",
+    "title": "Bengaluru GAFX 2027 AI Film Making Challenge",
+    "discovered_url": "https://gafx.in/creative-challenges/ai-film-making",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "官方2月27日至3月1日大会期间AI创作挑战；需核对实际报名窗口/入场票与资格、奖金，现场与线上区别。"
+  },
+  {
+    "id": "jacio-contests-b93cf8b714981c41",
+    "source_id": "jacio-contests",
+    "title": "Japan AI Creative Contest 2027 一月场",
+    "discovered_url": "https://jacio.or.jp/terms",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "通用规约12月29日修订，1月4–18日募集、具体时刻与地区/奖项以专项募集要项为准；待本场主题、报名页发布。"
+  },
+  {
+    "id": "jindo-festival-6321f0c83308e275",
+    "source_id": "jindo-festival",
+    "title": "第47届珍岛神秘海路节 AI原创歌曲视频大赛",
+    "discovered_url": "https://www.jindo.go.kr/home/gosi/general.cs?act=view&m=878&notAncmtMgtNo=26631",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "12月9日至2月28日，韩国珍岛郡政府公开新闻及官方章程镜像 https://www.mokpo.ac.kr/bbs/www/148/136021/download.do#page=5；全球个人或团队一件、自写歌词、AI作曲编曲演唱及视频约3分钟，YouTube及邮件投稿，计划KRW5,000,000现金（13项、可调）；章程未注明报名费及具体截止时刻，政府页面工具直接打开受限。"
+  },
+  {
+    "id": "macau-science-center-614b1892b949c2b0",
+    "source_id": "macau-science-center",
+    "title": "国际青少年创科教育大赛澳门区2027 AI生成数码艺术",
+    "discovered_url": "https://www.msc.org.mo/zh/activity-detail/41/296d8af114026a144200ab22672211cf",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "澳門在校高小/中学生经学校/教育中心报名，1月31日23:59，主站初赛3月14日而专项PDF3月7日、名单3月29日/26日不一致；生成艺术、1:1、提示词过程及3分钟展示，奖座证书；费用/准确开报名日期待核。"
+  },
+  {
+    "id": "pearl-iffti-8ce6f28b2647224e",
+    "source_id": "pearl-iffti",
+    "title": "IFFTI 2027 Student Film & Audio-Visual Competition",
+    "discovered_url": "https://www.pearlacademy.com/events/iffti-2027/student-film-competition",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "全球在校学生，2月2日投稿，时尚未来主题；AI是可选主题/创意方法，非必用，待核AI政策、参赛费、开放日及奖项。"
+  },
+  {
+    "id": "videoin-scalecon-b815b6ab61e2e759",
+    "source_id": "videoin-scalecon",
+    "title": "SCALECON Jakarta 2027 Viral AI Video Challenge",
+    "discovered_url": "https://aic.videoin.id/scaleconjakarta",
+    "source_tier": "official-page",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "reviewing",
+    "match_reason": [
+      "manual:official-event-review"
+    ],
+    "review_notes": "搜索可发现主办官方赛事页，但文本读取报错，需核完整报名期、费用、AI使用、地区与奖项。"
+  },
+  {
     "id": "usa-government-challenges-773cbc9b57361647",
     "source_id": "usa-government-challenges",
     "title": "ACL Caregiver AI Prize Challenge",
@@ -1707,6 +1833,20 @@
     "review_notes": "同届AI+∞第三期AI造游戏；已核实2026-12-01提交截止，含from=list为同一活动，当前无新开放证据。"
   },
   {
+    "id": "caie-contest-c17c901fb5d4b74e",
+    "source_id": "caie-contest",
+    "title": "赛一杯 AIGC教学视频创作大赛 第1期",
+    "discovered_url": "https://race.caieglobal.com/",
+    "source_tier": "official-page",
+    "first_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
+    "status": "rejected",
+    "match_reason": [
+      "manual:official-call"
+    ],
+    "review_notes": "已过12月31日新报名截止，未见主办方延长；原有已报名者后续提交/评审阶段不能当公开报名。"
+  },
+  {
     "id": "qixiang-film-1150d15e6b1685d6",
     "source_id": "qixiang-film",
     "title": "创意无界 AI影视创作大赛",
@@ -1721,46 +1861,18 @@
     "review_notes": "主办方1月7日为评审期结束，投稿期已于12月24日截止，不作为当前开放赛事。"
   },
   {
-    "id": "jindo-festival-6321f0c83308e275",
-    "source_id": "jindo-festival",
-    "title": "第47届珍岛神秘海路节 AI原创歌曲视频大赛",
-    "discovered_url": "https://www.jindo.go.kr/home/gosi/general.cs?act=view&m=878&notAncmtMgtNo=26631",
+    "id": "reelflix-competition-f85079cf4636f073",
+    "source_id": "reelflix-competition",
+    "title": "ReelFlix AI Microdrama Competition",
+    "discovered_url": "https://reelflix.app/competition",
     "source_tier": "official-page",
-    "first_seen": "2027-01-02",
+    "first_seen": "2026-12-31",
     "last_seen": "2027-01-02",
-    "status": "reviewing",
+    "status": "rejected",
     "match_reason": [
-      "manual:official-event-review"
+      "manual:official-call"
     ],
-    "review_notes": "12月9日至2月28日，韩国珍岛郡政府公开新闻及官方章程镜像 https://www.mokpo.ac.kr/bbs/www/148/136021/download.do#page=5；全球个人或团队一件、自写歌词、AI作曲编曲演唱及视频约3分钟，YouTube及邮件投稿，计划KRW5,000,000现金（13项、可调）；章程未注明报名费及具体截止时刻，政府页面工具直接打开受限。"
-  },
-  {
-    "id": "macau-science-center-614b1892b949c2b0",
-    "source_id": "macau-science-center",
-    "title": "国际青少年创科教育大赛澳门区2027 AI生成数码艺术",
-    "discovered_url": "https://www.msc.org.mo/zh/activity-detail/41/296d8af114026a144200ab22672211cf",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "澳門在校高小/中学生经学校/教育中心报名，1月31日23:59，主站初赛3月14日而专项PDF3月7日、名单3月29日/26日不一致；生成艺术、1:1、提示词过程及3分钟展示，奖座证书；费用/准确开报名日期待核。"
-  },
-  {
-    "id": "jacio-contests-b93cf8b714981c41",
-    "source_id": "jacio-contests",
-    "title": "Japan AI Creative Contest 2027 一月场",
-    "discovered_url": "https://jacio.or.jp/terms",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "通用规约12月29日修订，1月4–18日募集、具体时刻与地区/奖项以专项募集要项为准；待本场主题、报名页发布。"
+    "review_notes": "此前官方截止12月31日，未核到延期，保留审核记录不列当前开放。"
   },
   {
     "id": "asian-aigc-iyrc-d81a95448d51e5b0",
@@ -1775,117 +1887,5 @@
       "manual:official-event-review"
     ],
     "review_notes": "亚洲青少年漫画/海报/短片，1月1日注册截止已过（未见延期），2月16日初赛交件仅注册者；USD30，学习模块和证书，不视为当前新增开放。"
-  },
-  {
-    "id": "gafx-creative-challenges-d0a14d05b1ed7682",
-    "source_id": "gafx-creative-challenges",
-    "title": "Bengaluru GAFX 2027 AI Film Making Challenge",
-    "discovered_url": "https://gafx.in/creative-challenges/ai-film-making",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "官方2月27日至3月1日大会期间AI创作挑战；需核对实际报名窗口/入场票与资格、奖金，现场与线上区别。"
-  },
-  {
-    "id": "pearl-iffti-8ce6f28b2647224e",
-    "source_id": "pearl-iffti",
-    "title": "IFFTI 2027 Student Film & Audio-Visual Competition",
-    "discovered_url": "https://www.pearlacademy.com/events/iffti-2027/student-film-competition",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "全球在校学生，2月2日投稿，时尚未来主题；AI是可选主题/创意方法，非必用，待核AI政策、参赛费、开放日及奖项。"
-  },
-  {
-    "id": "videoin-scalecon-b815b6ab61e2e759",
-    "source_id": "videoin-scalecon",
-    "title": "SCALECON Jakarta 2027 Viral AI Video Challenge",
-    "discovered_url": "https://aic.videoin.id/scaleconjakarta",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "搜索可发现主办官方赛事页，但文本读取报错，需核完整报名期、费用、AI使用、地区与奖项。"
-  },
-  {
-    "id": "botflix-ai-film-94b312876f3afb68",
-    "source_id": "botflix-ai-film",
-    "title": "Botflix AI Film Festival 2027",
-    "discovered_url": "https://botflix.tv/festival/",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "全球18+机器人主题AI，≤60分钟，US$30，电视播出/荣誉；主办页仍标即将开放且日程Loading，第三方1月/2月期限不作为官方确认；免费日常播出征集不是竞赛。"
-  },
-  {
-    "id": "eastern-design-award-c971211b41bc4cfb",
-    "source_id": "eastern-design-award",
-    "title": "东方设计奖零素觉醒杯首届AI影像叙事创新设计大赛",
-    "discovered_url": "https://www.cnyisai.com/event/c186.html",
-    "source_tier": "discovery-only",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "11月30日至6月30日高校赛线索，60–300秒、16:9、零素觉醒核心工序且60%视觉AI，证书；来源为赛事信息平台，需主办官方入口及费用。"
-  },
-  {
-    "id": "alexandria-ai-competition-69fcb9e3a08d0a24",
-    "source_id": "alexandria-ai-competition",
-    "title": "Alexandria Short Film Festival International AI Competition",
-    "discovered_url": "https://www.ifaifpa.org/festivals/alexandria-ai",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "1月15日延长截稿、US$7/8/9/11按阶段、纯AI且1分30秒以上至30分钟，2024年后完片；待核主办方当届入口、开始日期/资格/奖项和时区。"
-  },
-  {
-    "id": "filmfreeway-festivals-58f94a3dd940a4a6",
-    "source_id": "filmfreeway-festivals",
-    "title": "Wonder of Africa Film Festival 2027 Co-Creator Award",
-    "discovered_url": "https://filmfreeway.com/WonderOfAfricaFilmFestival",
-    "source_tier": "discovery-only",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "南非11月11日开、1月22日常规/2月12日最终；全球但至少60%入选非洲，AI奖项证书/奖杯并有披露要求；无独立AI投稿类别价格，不推断普通费率。"
-  },
-  {
-    "id": "filmfreeway-festivals-c0ebf7c19ffffaf5",
-    "source_id": "filmfreeway-festivals",
-    "title": "GLOW International Film Festival 2027 AI组",
-    "discovered_url": "https://filmfreeway.com/GlowFilmFestival",
-    "source_tier": "discovery-only",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "reviewing",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "正文12月31日截止而平台1月4日不同、完片日期冲突；未见正式延期，国际AI≤15分钟US$50，南非专属Dragon奖条件与国际不同。"
   }
 ]
