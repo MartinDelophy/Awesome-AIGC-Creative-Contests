@@ -1914,5 +1914,301 @@
       "type": "manual"
     },
     "notes": "仅发现线索；须核验主办方规则，不能直接入库。"
+  },
+  {
+    "id": "ai-film-awards-global",
+    "name": "AI Film Awards",
+    "url": "https://www.filmawards.ai/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL",
+      "FR"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "toronto-ai-new-wave",
+    "name": "Toronto AI New Wave Film Festival",
+    "url": "https://torontoainewwave.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CA",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "vibeask-jams",
+    "name": "VibeAsk Agentic Game Jam",
+    "url": "https://vibeask.io/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "games",
+      "software"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "one-odd-rule-jam",
+    "name": "One Odd Rule Game Jam",
+    "url": "https://oneoddrule.com/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "games",
+      "software"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "jindo-festival",
+    "name": "韩国珍岛郡节庆官方公告",
+    "url": "https://www.jindo.go.kr/home/sub.cs?m=485",
+    "source_kind": "government",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "KR",
+      "GLOBAL"
+    ],
+    "industries": [
+      "music-audio",
+      "film-video",
+      "culture-tourism"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "macau-science-center",
+    "name": "澳门科学馆青少年科创赛事",
+    "url": "https://www.msc.org.mo/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "CN-MO"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "education"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "jacio-contests",
+    "name": "Japan AI Creation & Innovation Organization",
+    "url": "https://jacio.or.jp/ja/creators",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "JP"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "asian-aigc-iyrc",
+    "name": "AI Tech for Good ASIAN AIGC",
+    "url": "https://aitech4good.asia/aigc",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "MY",
+      "ASIA"
+    ],
+    "industries": [
+      "ai-ml",
+      "education",
+      "design",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "gafx-creative-challenges",
+    "name": "Bengaluru GAFX Creative Challenges",
+    "url": "https://gafx.in/creative-challenges/ai-film-making",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "IN"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video",
+      "design"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "pearl-iffti",
+    "name": "Pearl Academy IFFTI",
+    "url": "https://www.pearlacademy.com/events/iffti-2027/student-film-competition",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "IN",
+      "GLOBAL"
+    ],
+    "industries": [
+      "film-video",
+      "design",
+      "education"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "videoin-scalecon",
+    "name": "Scalecon Jakarta Viral AI Video Challenge",
+    "url": "https://aic.videoin.id/scaleconjakarta",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "ID"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "botflix-ai-film",
+    "name": "Botflix AI Film Festival",
+    "url": "https://botflix.tv/festival/",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
+  },
+  {
+    "id": "eastern-design-award",
+    "name": "东方设计奖发布与报名信息",
+    "url": "https://www.cnyisai.com/",
+    "source_kind": "aggregator",
+    "trust_tier": "discovery-only",
+    "region_codes": [
+      "CN"
+    ],
+    "industries": [
+      "ai-ml",
+      "design",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "艺赛中国为赛事资料发现源，正式发布需独立主办章程。"
+  },
+  {
+    "id": "alexandria-ai-competition",
+    "name": "IFAIFPA Alexandria AI competition",
+    "url": "https://www.ifaifpa.org/festivals/alexandria-ai",
+    "source_kind": "organizer",
+    "trust_tier": "official-page",
+    "region_codes": [
+      "EG",
+      "GLOBAL"
+    ],
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "cadence_hours": 24,
+    "enabled": false,
+    "collector": {
+      "type": "manual"
+    },
+    "notes": "主办方公开网页；人工复核当前赛事、开放窗口及完整规则。"
   }
 ]

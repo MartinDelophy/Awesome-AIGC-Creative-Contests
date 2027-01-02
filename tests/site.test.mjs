@@ -61,6 +61,19 @@ test('January music round stays visible until the submission platform cutoff', (
   assert.match(singleCalendar(contest,'en').replace(/\r\n /g,''),/FilmFreeway/);
 });
 
+test('Pacific platform deadlines retain the full closing minute in Beijing in winter and summer', () => {
+  for (const [deadline,timezone,day,end] of [
+    ['2027-02-15','PST, 23:59 (UTC-8; FilmFreeway)','2027-02-16','2027-02-16T08:00:00Z'],
+    ['2027-04-21','PDT, 23:59 (UTC-7; FilmFreeway)','2027-04-22','2027-04-22T07:00:00Z'],
+    ['2027-08-22','PDT, 23:59 (UTC-7; FilmFreeway)','2027-08-23','2027-08-23T07:00:00Z'],
+  ]) {
+    const row = {...sample,deadline,en:{...sample.en,timezone}};
+    assert.equal(deadlineDay(row),day);
+    assert.equal(phase(row,Date.parse(end)-1),'soon');
+    assert.equal(phase(row,Date.parse(end)),'closed');
+  }
+});
+
 test('invalid identifiers, invalid dates and unsafe links do not render', () => {
   assert.ok(isRecord(sample));
   for (const patch of [{id:undefined},{id:'a"b'},{categories:[]},{deadline:'2027-02-30'},

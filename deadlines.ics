@@ -317,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mdesignweek-aigc-2027@awesome-aigc-creative-contests
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: 4th Metaverse Design Week AIGC Digital Creative Design Co
@@ -325,27 +325,29 @@ SUMMARY:Deadline: 4th Metaverse Design Week AIGC Digital Creative Design Co
 DESCRIPTION:Design students and graduates within 3 years\; open division fo
  r young designers\, independent creators and institutions\; teams ≤5\; A
  IGC heritage-themed and open creative tracks\; visual/IP/3D/video/interact
- ion work\nTime zone: Exact cutoff time not stated in call\; consult offici
- al portal\nFee: Theme track free\; open creative track CNY50/work (non-sel
- ected works may request CNY40 refund under rules)\nPrize: Awards\, certifi
- cates and selected works exhibition\; cash amount not stated
+ ion work\nTime zone: Portal registration closes Feb 15 at 23:59\; time zon
+ e and exact work upload cutoff not stated\nFee: Theme track free\; open cr
+ eative track CNY50/work\; non-shortlisted entries may request CNY40 refund
+ \; separate fees by direction\; no duplicate entry across the two main tra
+ cks\nPrize: Best Design award CNY5\,000 each (up to 10)\; New Talent award
+  CNY1\,000 each (up to 20)\, counts subject to selection\; grade awards\, 
+ certificates and exhibition
 URL:https://www.mdesignweek.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-ai-festival-2027@awesome-aigc-creative-contests
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Milan AI Festival 2027
 DESCRIPTION:Worldwide filmmakers/designers/teams aged 18+\; completed after
   Jan 1 2025\; significant generative AI with 100–300 word statement\; fa
  shion\, architecture\, city\, audiovisual\, trailer and narrative\; catego
- ry-specific maximum runtime up to 20 min\nTime zone: Time zone and exact c
- utoff not stated\nFee: Paid by category and phase\; fashion/design archite
- cture late US$12\, extended US$15 (student discounts)\nPrize: Trophies\, l
- aurels and screenings\; partner prizes pending\, no guaranteed cash announ
- ced
+ ry-specific maximum runtime up to 20 min\nTime zone: PST\, 23:59 (UTC-8\; 
+ FilmFreeway)\nFee: Paid by category and phase\; fashion/design architectur
+ e late US$12\, extended US$15 (student discounts)\nPrize: Trophies\, laure
+ ls and screenings\; partner prizes pending\, no guaranteed cash announced
 URL:https://filmfreeway.com/MilanAIFestival
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -558,31 +560,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:uk-film-ai-awards-2027@awesome-aigc-creative-contests
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Deadline: UK Film AI Awards 2027
 DESCRIPTION:Worldwide filmmakers/teams\; short films 3–10 min\, longer wo
  rks considered separately\; meaningful generative AI creative role\, hybri
- d live action accepted\nTime zone: Time zone and exact cutoff not stated\n
- Fee: Regular £20 (£12 student) through Feb 28\, late £25/£15\, extende
- d £50/£25\nPrize: Top 10 selection\, awards and laurels\; no confirmed c
- ash or sponsored prize
+ d live action accepted\nTime zone: PDT\, 23:59 (UTC-7\; FilmFreeway)\nFee:
+  Regular £20 (£12 student) through Feb 28\, late £25/£15\, extended £
+ 50/£25\nPrize: Top 10 selection\, awards and laurels\; no confirmed cash 
+ or sponsored prize
 URL:https://filmfreeway.com/UKFilmAI
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bochnia-ai-film-festival-2027@awesome-aigc-creative-contests
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Deadline: Bochnia International AI Film Festival 2027
 DESCRIPTION:Worldwide adults (18+ or legal age locally) and teams\; 1–15 
  min\; ≥70% audiovisual content AI-generated/substantially processed\, 
  ≥2 AI tools\, 1080p\; English or Polish subtitles where applicable\nTime
-  zone: Time zone and exact cutoff not stated\nFee: US$12 through Jan 31\; 
- then US$15/25/30 by phase\nPrize: US$3\,000 guaranteed jury cash\; US$1\,0
- 00 Grand Prix and four US$500 category awards\; audience award TBD
+  zone: PDT\, 23:59 (UTC-7\; FilmFreeway)\nFee: US$12 through Jan 31\; then
+  US$15/25/30 by phase\nPrize: US$3\,000 guaranteed jury cash\; US$1\,000 G
+ rand Prix and four US$500 category awards\; audience award TBD
 URL:https://www.biaiff.pl/
 TRANSP:TRANSPARENT
 END:VEVENT

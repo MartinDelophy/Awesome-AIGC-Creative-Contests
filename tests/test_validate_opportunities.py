@@ -92,6 +92,8 @@ class OpportunityDatasetTests(unittest.TestCase):
         with self.copied_bundle() as bundle:
             manifest_path = bundle / "manifest.json"
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            # The fixture simulates Jan 1, independent of the rotating live manifest.
+            manifest["updated_on"] = "2026-12-31"
             for dataset in manifest["datasets"]:
                 records = []
                 if dataset["id"] == "global":

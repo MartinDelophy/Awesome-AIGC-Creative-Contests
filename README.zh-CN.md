@@ -6,11 +6,11 @@
 
 > 持续更新的国内外 AIGC 创作比赛清单：视频、图像、音频、写作与 AI 应用。
 
-![Contests](https://img.shields.io/badge/active-37-2ea44f) ![Last verified](https://img.shields.io/badge/verified-2027-01-01-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+![Contests](https://img.shields.io/badge/active-37-2ea44f) ![Last verified](https://img.shields.io/badge/verified-2027-01-02-0969da) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
 错过比赛往往不是能力问题，而是信息没有在正确的时间出现。本项目由“已核验 AIGC 核心清单”和“来源发现管线”组成。核心清单只保留仍可报名或已经官宣、即将开放的 AIGC 机会；更广泛的机会放在独立的可选数据集中。截止条目由自动任务移除，仍可通过 Git 历史查阅。
 
-**数据核验日期：2027-01-01。** 截止时间、参赛资格和授权条款可能临时调整，提交前请再次阅读官方规则。
+**数据核验日期：2027-01-02。** 截止时间、参赛资格和授权条款可能临时调整，提交前请再次阅读官方规则。
 
 ## 订阅截止提醒
 
@@ -21,9 +21,9 @@ RSS 和 ICS 只由 AIGC 核心数据生成；核心清单更新后，订阅内�
 
 ## 来源覆盖
 
-- 已登记 **112 个来源**，包括国内及海外政府部门、主办方、协会、赛事平台和仅用于发现线索的聚合入口。
+- 已登记 **126 个来源**，包括国内及海外政府部门、主办方、协会、赛事平台和仅用于发现线索的聚合入口。
 - 首批有 **5 个来源进入低频自动采集试运行**；遇到 robots 限制、验证码、纯客户端渲染或无法识别开放状态的来源，会保持人工核验，直到有合规的专用适配器。
-- [`data/candidates.json`](data/candidates.json) 中有 **119 条待核验候选**。候选在官方页面、规则和截止时间通过核验前，不会进入网站公开清单、RSS 或日历。
+- [`data/candidates.json`](data/candidates.json) 中有 **127 条待核验候选**。候选在官方页面、规则和截止时间通过核验前，不会进入网站公开清单、RSS 或日历。
 
 来源注册表位于 [`data/sources.json`](data/sources.json)。定时发现任务只检查已启用的公开来源，并与正式赛事及历史候选去重，同时保留人工审核状态。
 
@@ -61,8 +61,8 @@ RSS 和 ICS 只由 AIGC 核心数据生成；核心清单更新后，订阅内�
 | 🟢 报名中 | 2027-02-01<br><sub>PST 23:59（UTC−8）</sub> | ✍️ 文字 | **[The In Silico Awards 2027 AI 协作小说奖](https://insilicoawards.org/)**<br><sub>全球作者；须有至少一名人类作者负责，AI须参与并披露；短篇至10,000词、长篇10,001–180,000词；附作者声明及创作过程档案；青年奖须监护人同意 · [规则](https://insilicoawards.org/)</sub> | 全球线上 | 大奖、分类奖和特别表彰；奖金金额将在征稿后公布<br><sub>费用：短篇 US$45；长篇 US$125；可申请减免</sub> |
 | 🟢 报名中 | 2027-02-12<br><sub>官网未注明时区</sub> | 🎬 视频 | **[Golden State AI 电影节](https://filmfreeway.com/GoldenStateAIFilmFestival)**<br><sub>各地创作者，2024年1月1日后完成；AI实质参与图像、动画、声音、音乐或剧本之一，非轻微修补；不限时长，英文或英文字幕，1080p MP4/MOV · [规则](https://filmfreeway.com/GoldenStateAIFilmFestival)</sub> | 美国加利福尼亚 / 全球创作者 | 最佳影片、导演、短片、纪录片、动画、剧本、摄影及AI使用奖；现金未公布<br><sub>费用：每奖项常规US$17.50，最终US$20；早鸟已结束</sub> |
 | 🟢 报名中 | 2027-02-15<br><sub>CET（UTC+1）23:59</sub> | 🎬 视频 | **[+RAIN Film Festival 2027](https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027)**<br><sub>全球成年人个人或团队；2025年1月1日后制作，生成AI有实质贡献并说明创作流程；英语字幕；不收MV、预告或广告 · [规则](https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027)</sub> | 西班牙 / 全球开放 | 最佳国际影片 €1,500；加泰罗尼亚影片奖 €1,000；入选影片放映费 €150（均税前）<br><sub>费用：免费</sub> |
-| 🟢 报名中 | 2027-02-15<br><sub>简章未注明精确截止时刻；报名系统日期以官方为准</sub> | 🖼️ 图像<br>🎬 视频<br>🧩 应用 | **[第四届元宇宙设计周高校AIGC数字创意设计大赛](https://www.mdesignweek.com/)**<br><sub>高校设计专业学生及毕业3年内青年；社会组青年设计师、创作者及机构；≤5人，命题红色/非遗与自由创作，AIGC平面/IP/3D/视频/交互设计 · [规则](https://www.mdesignweek.newunivs.com/event/47)</sub> | 中国大陆 | 评奖、证书及优秀作品展览，现金金额未公布<br><sub>费用：命题赛道免费；自由创作CNY50/件（未入围可按规则申请退40元）</sub> |
-| 🟢 报名中 | 2027-02-15<br><sub>报名平台未注明时区或具体时刻</sub> | 🎬 视频 | **[米兰AI电影节 2027](https://filmfreeway.com/MilanAIFestival)**<br><sub>全球18+电影/设计创作者与团队；2025年1月1日后完成；生成AI须为重要创作成分并披露100–300词；时装、设计建筑、城市、视听、预告、叙事等，按组0–20分钟上限 · [规则](https://filmfreeway.com/MilanAIFestival)</sub> | 意大利 / 全球开放 | 奖杯、月桂标、入选放映；伙伴奖励陆续确认，未公布保证现金奖<br><sub>费用：按赛道分阶段付费；时装及设计建筑赛道晚期US$12、延长US$15（学生折扣）</sub> |
+| 🟢 报名中 | 2027-02-15<br><sub>报名系统显示2月15日23:59，未注明时区；作品提交具体时刻以官方为准</sub> | 🖼️ 图像<br>🎬 视频<br>🧩 应用 | **[第四届元宇宙设计周高校AIGC数字创意设计大赛](https://www.mdesignweek.com/)**<br><sub>高校设计专业学生及毕业3年内青年；社会组青年设计师、创作者及机构；≤5人，命题红色/非遗与自由创作，AIGC平面/IP/3D/视频/交互设计 · [规则](https://www.mdesignweek.com/2384.html)</sub> | 中国大陆 | 全场最佳设计奖 CNY5,000/项（最多10名）、新秀奖 CNY1,000/项（最多20名），名额按获奖比例浮动；另有等级奖、证书与展览<br><sub>费用：命题赛道免费；自由创作CNY50/件，未入围可申请退40元；不同方向分别计费，同一作品不可跨两类赛道重复投稿</sub> |
+| 🟢 报名中 | 2027-02-15<br><sub>太平洋标准时间（PST），23:59（UTC-8；FilmFreeway 平台规则，北京时间次日 15:59）</sub> | 🎬 视频 | **[米兰AI电影节 2027](https://filmfreeway.com/MilanAIFestival)**<br><sub>全球18+电影/设计创作者与团队；2025年1月1日后完成；生成AI须为重要创作成分并披露100–300词；时装、设计建筑、城市、视听、预告、叙事等，按组0–20分钟上限 · [规则](https://filmfreeway.com/MilanAIFestival)</sub> | 意大利 / 全球开放 | 奖杯、月桂标、入选放映；伙伴奖励陆续确认，未公布保证现金奖<br><sub>费用：按赛道分阶段付费；时装及设计建筑赛道晚期US$12、延长US$15（学生折扣）</sub> |
 | 🟢 报名中 | 2027-02-24<br><sub>FilmFreeway官方报名页未注明时区</sub> | 🎬 视频 | **[DANA 迪拜电影节 — AI Film 竞赛](https://danafilmfestival.com/ai-film)**<br><sub>全球18岁以上或由监护人提交；2023年1月1日后完成，不收粗剪；最长180分钟，AI用于编剧、视觉、动画、声音、剪辑或特效并披露；非英阿语需英文字幕 · [规则](https://filmfreeway.com/danafilmfestival)</sub> | 阿联酋迪拜 / 全球开放 | 最佳AI影片、可角逐总大奖，奖杯、桂冠、证书；无公布现金奖<br><sub>费用：AI Film类别至1月31日 AED299；最终 AED409；会员折扣另见规则</sub> |
 | 🟢 报名中 | 2027-02-26<br><sub>官网未注明时区</sub> | 🎬 视频 | **[Genflick 纽约AI电影节](https://filmfreeway.com/GenflickAIFilmFestival)**<br><sub>原创AI或混合电影；短片/动画/MV 1–7分钟、长片最多100分钟、广告最多2分钟；披露AI工具与人类创意贡献；不得未经同意使用真实人物肖像或声音 · [规则](https://filmfreeway.com/GenflickAIFilmFestival)</sub> | 美国纽约 / 线上征集（国籍限制未注明） | 九类别Genflick代币，大奖代币及现金数额待公布；展映<br><sub>费用：每类别早鸟US$20、常规US$25、最终US$35</sub> |
 | 🟢 报名中 | 2027-02-28<br><sub>官网未注明时区或具体时刻</sub> | 🎵 音频 | **[FairoVision 2027 全球 AI 音乐大赛](https://fairovision.com/)**<br><sub>全球创作者每人一首原创AI歌曲，不收翻唱；必须使用 Suno、Mureka 或 ElevenLabs Music，提交公开歌曲链接；评审结合听众与评委投票 · [规则](https://fairovision.com/rules)</sub> | 全球线上 | 前三名分别获 Neural Frames 24,000/7,200/2,400积分（标称价值US$299/99/39），非现金；冠军头衔及平台推广<br><sub>费用：免费参赛；工具制作成本另计</sub> |
@@ -75,8 +75,8 @@ RSS 和 ICS 只由 AIGC 核心数据生成；核心清单更新后，订阅内�
 | 🟢 报名中 | 2027-04-01<br><sub>具体时刻未注明；按各投稿渠道确认</sub> | 🎬 视频 | **[新野青年 AI 影展 NYAIFF 2027](https://www.lyaiff.com/submissions)**<br><sub>全球个人或团队；AI生成、AI辅助或实拍混合影像，披露工具和流程；含剧情、动画、实验、纪录、音乐影像、商业、竖屏超短片、东方美学等单元 · [规则](https://filmfreeway.com/LYNYAIFF)</sub> | 中国上海 / 全球开放 | 月桂标、证书、奖杯及可能的媒体/节展推荐；未公布保证现金奖<br><sub>费用：付费；FilmFreeway当前标准CNY99/件（学生会员优惠），官网分阶段费率不同</sub> |
 | 🟢 报名中 | 2027-04-05<br><sub>美国东部时间 11:59:59（EDT, UTC−4）</sub> | 🧩 应用<br>🖼️ 图像<br>🎬 视频 | **[Runway AI Festival 2027 — 游戏、广告、时装与设计赛道](https://aif.runway.com/submit)**<br><sub>18岁以上且达到当地成年年龄；个人或团队；游戏须含AI生成内容并提交可访问链接和案例视频；广告须实际发布并注明客户，不收概念广告；时装和设计须体现AI创作，提供案例或项目网站；各轨独立规则，非电影赛道 · [规则](https://aif.runway.com/terms)</sub> | 美国 / 全球开放（法律限制地区除外） | 四赛道各冠军US$10,000现金及500,000 Runway积分；共US$40,000现金（另有积分）<br><sub>费用：免费</sub> |
 | 🟢 报名中 | 2027-04-05<br><sub>美国东部时间 11:59:59（EDT, UTC−4）</sub> | 🎬 视频 | **[Runway AI Festival 2027 — 电影赛道](https://aif.runwayml.com/)**<br><sub>达到当地成年年龄且至少18岁；个人或团队；3–10分钟完整故事，必须含AI生成视频并描述AI使用；可提交 Runway、YouTube、Vimeo 链接；仅电影赛道 · [规则](https://aif.runway.com/terms-film)</sub> | 美国 / 全球开放（法律限制地区除外） | 电影大奖 US$50,000 + 1,000,000 Runway 积分；另有其他名次奖<br><sub>费用：免费</sub> |
-| 🟢 报名中 | 2027-04-21<br><sub>报名平台未注明时区或具体时刻</sub> | 🎬 视频 | **[英国 UK Film AI Awards 2027](https://filmfreeway.com/UKFilmAI)**<br><sub>全球电影创作者或团队；短片3–10分钟，较长作品另行考虑；生成AI须有实质创作贡献，接受实拍混合 · [规则](https://filmfreeway.com/UKFilmAI)</sub> | 英国 / 全球开放 | Top 10官方入围及奖项、月桂标；未确认现金奖或赞助奖<br><sub>费用：常规£20/学生£12至2月28日，晚期£25/£15，延长£50/£25</sub> |
-| 🟢 报名中 | 2027-08-22<br><sub>官网未注明具体时刻或时区</sub> | 🎬 视频 | **[第二届波兰博赫尼亚国际AI电影节](https://www.biaiff.pl/)**<br><sub>全球18岁或当地法定成年个人、团队；1–15分钟、至少70%内容由AI生成或实质处理，至少2种AI工具，1080p，非英语作品附英语或波兰语字幕 · [规则](https://filmfreeway.com/BIAIFF2026)</sub> | 波兰 / 全球开放 | 保证评审现金奖US$3,000；大奖US$1,000、4个类别各US$500；观众奖另定<br><sub>费用：US$12至1月31日；之后15/25/30美元分阶段</sub> |
+| 🟢 报名中 | 2027-04-21<br><sub>太平洋夏令时间（PDT），23:59（UTC-7；FilmFreeway 平台规则，北京时间次日 14:59）</sub> | 🎬 视频 | **[英国 UK Film AI Awards 2027](https://filmfreeway.com/UKFilmAI)**<br><sub>全球电影创作者或团队；短片3–10分钟，较长作品另行考虑；生成AI须有实质创作贡献，接受实拍混合 · [规则](https://filmfreeway.com/UKFilmAI)</sub> | 英国 / 全球开放 | Top 10官方入围及奖项、月桂标；未确认现金奖或赞助奖<br><sub>费用：常规£20/学生£12至2月28日，晚期£25/£15，延长£50/£25</sub> |
+| 🟢 报名中 | 2027-08-22<br><sub>太平洋夏令时间（PDT），23:59（UTC-7；FilmFreeway 平台规则，北京时间次日 14:59）</sub> | 🎬 视频 | **[第二届波兰博赫尼亚国际AI电影节](https://www.biaiff.pl/)**<br><sub>全球18岁或当地法定成年个人、团队；1–15分钟、至少70%内容由AI生成或实质处理，至少2种AI工具，1080p，非英语作品附英语或波兰语字幕 · [规则](https://filmfreeway.com/BIAIFF2026)</sub> | 波兰 / 全球开放 | 保证评审现金奖US$3,000；大奖US$1,000、4个类别各US$500；观众奖另定<br><sub>费用：US$12至1月31日；之后15/25/30美元分阶段</sub> |
 
 ## 即将开始
 
