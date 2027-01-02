@@ -1296,20 +1296,6 @@
     "review_notes": "官网类别与提交页：1月1日至3月1日23:59 KST（北京22:59），韩国国籍/长期居住、14+、未满19需监护确认，2026/27完片，实质AI至少3工具含图像生成，英文字幕；投稿JS页、报名费/现金未核。"
   },
   {
-    "id": "world-ai-film-festival-938cf82d1ba7986f",
-    "source_id": "world-ai-film-festival",
-    "title": "WAIFF Abidjan 2027",
-    "discovered_url": "https://worldaifilmfestival.com/abidjan/",
-    "source_tier": "official-page",
-    "first_seen": "2026-12-31",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-call"
-    ],
-    "review_notes": "主办方更新页及2027最新版规则 https://worldaifilmfestival.com/wp-content/uploads/2026/12/Reglement-WAIFF-Africa-Abidjan-2027.pdf 确认十国：科特迪瓦、塞内加尔、贝宁、几内亚、马里、毛里塔尼亚、尼日尔、多哥、布基纳法索、乍得；国籍/合法居住；9月24日10:00至1月15日23:59 GMT，免费，实质AI、近12个月作品，不得同时参加其他WAIFF。官方投稿 https://worldaifilmfestival.com/registration-2026-ab/ 可读取表单；Cannes仅提名和最终审核。待专属图齐后发布。"
-  },
-  {
     "id": "world-ai-film-festival-d0deb71cccf56761",
     "source_id": "world-ai-film-festival",
     "title": "WAIFF Cannes 2027",
@@ -1733,104 +1719,6 @@
       "manual:official-call"
     ],
     "review_notes": "主办方1月7日为评审期结束，投稿期已于12月24日截止，不作为当前开放赛事。"
-  },
-  {
-    "id": "cdec-contests-b2288cdea52674f8",
-    "source_id": "cdec-contests",
-    "title": "第21届中国好创意 百度S5 AI互动内容专项赛",
-    "discovered_url": "https://cdec.org.cn/articleDetail/2552",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "官方完整规则：11月20日开，百度强制投稿最迟1月23日（请提前完成审核；未明具体时刻），好创意同步提交1月25日17:00；国内外高校在校生，免费；视频≥30秒及≥50% AI、游戏H5 ZIP、互动剧≥10分钟/5节点/2结局。计划税前总奖金CNY275,000（名额可调），游戏一等奖最高CNY100,000。待专属图齐后发布。"
-  },
-  {
-    "id": "filmfreeway-festivals-7fc36f6769a664fc",
-    "source_id": "filmfreeway-festivals",
-    "title": "第七届FECIMU国际电影与多媒体节 AI短片组",
-    "discovered_url": "https://filmfreeway.com/fecimu",
-    "source_tier": "discovery-only",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "2026-10-28—2027-02-07 23:59 PST（北京2月8日15:59）；国际/阿根廷AI组US$10/$3，另有Festhome不同费率；≤22分钟、2025年1月至2027年1月完成、非西语须西语字幕，证书非现金。待专属图齐后发布。"
-  },
-  {
-    "id": "ai-film-awards-global-d46f0d0fb12b97ed",
-    "source_id": "ai-film-awards-global",
-    "title": "AI Film Awards 2027 戛纳（French Riviera）",
-    "discovered_url": "https://filmfreeway.com/Aifilmawards2027",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "官网直接链接该届FilmFreeway：12月5日开，4月24日23:59 PDT最终（北京4月25日14:59），国际，AI须为根本性创作成分；短片≤15分钟且全AI生成，其他分类时长不同，US$30/类别，奖杯/数字证书。与WAIFF Cannes不同。待专属图齐后发布。"
-  },
-  {
-    "id": "toronto-ai-new-wave-bf9272d0ce326a42",
-    "source_id": "toronto-ai-new-wave",
-    "title": "Toronto AI New Wave Film Festival 2027",
-    "discovered_url": "https://filmfreeway.com/TorontoAINewWaveFilmFestival",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "11月27日开，2月21日23:59 PST最终（北京2月22日15:59）；全球，AI参与或AI题材均可，无最低比例；常规US$38.50–65，晚期US$42.35–75，月桂标非现金。按可选分片；官网早鸟12月31日与平台12月18日不同，均已过。待专属图齐后发布。"
-  },
-  {
-    "id": "vibeask-jams-a52a17348d3be69b",
-    "source_id": "vibeask-jams",
-    "title": "Agentic Game Jam #1",
-    "discovered_url": "https://itch.io/jam/agentic-game-jam-1",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "1月9日00:00 UTC启动，首个可玩版1月11日00:00 UTC，1月15日00:00 UTC最终更新；免费、全球个人/队伍、有实质AI编程、免费浏览器游戏及披露；当前主办规则明确US$140现金、US$300另计非现金测试积分，支付方式仍待主办方落实。待专属图齐后发布。"
-  },
-  {
-    "id": "one-odd-rule-jam-bd428b20cc2b1b27",
-    "source_id": "one-odd-rule-jam",
-    "title": "AI Game Jam — One Odd Rule #1",
-    "discovered_url": "https://itch.io/jam/ai-game-jam-one-odd-rule-1",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "1月15日18:00 UTC至1月25日18:00 UTC；免费、13岁以上，未成年人监护许可和代收奖，地域法律和支付限制；新作、实质生成AI、不可跨jam投稿、网页免费试玩。唯一现金一等奖EUR100（并列均分），其他数字荣誉。待专属图齐后发布。"
-  },
-  {
-    "id": "duomika-jam-77372b9c1c906814",
-    "source_id": "duomika-jam",
-    "title": "Duomika AI Game Jam #2",
-    "discovered_url": "https://itch.io/jam/duomika-ai-game-jam-2",
-    "source_tier": "official-page",
-    "first_seen": "2027-01-02",
-    "last_seen": "2027-01-02",
-    "status": "accepted",
-    "match_reason": [
-      "manual:official-event-review"
-    ],
-    "review_notes": "主办方及itch规则确认1月12日00:00至1月26日23:59 UTC、全球免费，HTML5网页游戏须在itch和Duomika双渠道；AI工具欢迎而非明确强制，按可选分片；现金US$100（50/30/20），不计#1。待专属图齐后发布。"
   },
   {
     "id": "jindo-festival-6321f0c83308e275",
