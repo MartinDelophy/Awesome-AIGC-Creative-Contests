@@ -440,5 +440,112 @@
         "https://www.souna.app/selects/details"
       ]
     }
+  },
+  {
+    "id": "toronto-ai-new-wave-2027",
+    "title": "多伦多AI新潮电影节 2027",
+    "region": "加拿大 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Phoenix Cultural Centre of Toronto",
+    "start_date": "2026-11-27",
+    "deadline": "2027-02-21",
+    "timezone": "太平洋标准时间 23:59（UTC-8；FilmFreeway，北京2月22日15:59）",
+    "eligibility": "全球创作者和团队，允许AI生成、混合或AI题材，无最低AI比例；不限长度（类别另有规定），无首映限制，非英语须英字幕",
+    "fee": "常规US$38.50–65，晚期US$42.35–75（按类别；会员折扣）",
+    "prize": "7类荣誉与官方月桂标，未确认现金奖",
+    "official_url": "https://torontoainewwave.com/",
+    "rules_url": "https://filmfreeway.com/TorontoAINewWaveFilmFestival",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "Toronto AI New Wave Film Festival 2027",
+      "region": "Canada / Open worldwide",
+      "organizer": "Phoenix Cultural Centre of Toronto",
+      "timezone": "PST, 23:59 (UTC-8; FilmFreeway)",
+      "eligibility": "Worldwide filmmakers and teams; AI-generated, hybrid or AI-themed films; no minimum AI use; all lengths (category restrictions apply), no premiere requirement, English subtitles where needed",
+      "fee": "Regular US$38.50–65, late US$42.35–75 by category (member discounts)",
+      "prize": "Seven honors and official laurels; no confirmed cash prize"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "ai-ml",
+      "film-video"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "hybrid",
+      "eligibility_scope": "global",
+      "country_code": "CA",
+      "city": "Toronto"
+    },
+    "source_meta": {
+      "source_id": "toronto-ai-new-wave",
+      "source_tier": "official-page",
+      "first_seen": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "evidence_urls": [
+        "https://torontoainewwave.com/",
+        "https://filmfreeway.com/TorontoAINewWaveFilmFestival"
+      ]
+    }
+  },
+  {
+    "id": "duomika-ai-game-jam-2-2027",
+    "title": "Duomika AI Game Jam #2 — 一月网页游戏赛",
+    "region": "全球线上",
+    "categories": [
+      "app"
+    ],
+    "organizer": "Duomika",
+    "start_date": "2027-01-12",
+    "deadline": "2027-01-26",
+    "timezone": "UTC 23:59（北京时间1月27日07:59，itch.io时间）",
+    "eligibility": "全球创作者，HTML5网页游戏免费即玩；在itch.io提交并在Duomika托管；AI或传统工作流均欢迎，未成年人依平台要求取得监护许可；须原创、保留权利",
+    "fee": "免费，无押金",
+    "prize": "US$100现金（50/30/20美元）及平台推荐",
+    "official_url": "https://itch.io/jam/duomika-ai-game-jam-2",
+    "rules_url": "https://itch.io/jam/duomika-ai-game-jam-2",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "Duomika AI Game Jam #2 — January Browser Games",
+      "region": "Global online",
+      "organizer": "Duomika",
+      "timezone": "UTC 23:59 (itch.io)",
+      "eligibility": "Worldwide creators, free instant-play HTML5 game; submit on itch.io and host on Duomika; AI and traditional workflows welcome; guardian consent for minors under platform terms; original work and rights cleared",
+      "fee": "Free; no deposit",
+      "prize": "US$100 cash (50/30/20) plus homepage features"
+    },
+    "scope": "ai-compatible",
+    "opportunity_type": "contest",
+    "industries": [
+      "ai-ml",
+      "games",
+      "software"
+    ],
+    "audiences": [
+      "individual",
+      "team"
+    ],
+    "ai_policy": "allowed",
+    "geography": {
+      "event_mode": "online",
+      "eligibility_scope": "global"
+    },
+    "source_meta": {
+      "source_id": "duomika-jam",
+      "source_tier": "official-page",
+      "first_seen": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "evidence_urls": [
+        "https://itch.io/jam/duomika-ai-game-jam-2",
+        "https://duomika.com/jam"
+      ]
+    }
   }
 ]

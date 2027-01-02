@@ -17,9 +17,10 @@
       },
       "region_codes": [
         "GLOBAL",
-        "US"
+        "US",
+        "CA"
       ],
-      "record_count": 8,
+      "record_count": 10,
       "default_included": false
     },
     {

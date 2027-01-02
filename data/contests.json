@@ -1006,5 +1006,168 @@
       "fee": "US$73 standard per category in current late phase (student/Gold discounts)",
       "prize": "Monthly/annual honors, certificate and exposure; trophy available to purchase, no cash prize stated"
     }
+  },
+  {
+    "id": "cdec-baidu-s5-interactive-2027",
+    "title": "第21届中国好创意·百度S5 AI互动内容专项赛",
+    "region": "中国大陆 / 国内外高校",
+    "categories": [
+      "app",
+      "video"
+    ],
+    "organizer": "中国好创意大赛组委会、百度",
+    "start_date": "2026-11-20",
+    "deadline": "2027-01-23",
+    "timezone": "百度投稿1月23日截止，未注明具体时刻；好创意同步提交1月25日17:00（北京时间）",
+    "eligibility": "国内外普通高校、高职在校学生；双平台提交；视频≥30秒且核心AI≥50%，游戏H5 ZIP≤50MB，互动剧≥10分钟/5互动节点/2结局；游戏审核约3工作日，须提前完成百度审核",
+    "fee": "免费",
+    "prize": "计划税前现金总奖CNY275,000（名额可调）；互动游戏最高CNY100,000，视频与互动剧各最高CNY20,000",
+    "official_url": "https://cdec.org.cn/articleDetail/2552",
+    "rules_url": "https://cdec.org.cn/articleDetail/2552",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "China Creative Challenges × Baidu S5 AI Interactive Content Contest",
+      "region": "Mainland China / University students worldwide",
+      "organizer": "China Creative Challenges Contest Organizing Committee and Baidu",
+      "timezone": "Baidu upload by Jan 23, exact time not stated; CDEC synced entry Jan 25 at 17:00 China time",
+      "eligibility": "Current higher education / vocational college students in China and abroad; dual submission; ≥30 sec video and ≥50% core AI, H5 game ZIP ≤50 MB, ≥10 min interactive drama with ≥5 nodes and ≥2 endings; allow ~3 business days for game review",
+      "fee": "Free",
+      "prize": "Planned pre-tax cash CNY275,000 (award counts may vary); top interactive game CNY100,000; top video and drama CNY20,000 each"
+    }
+  },
+  {
+    "id": "fecimu-ai-short-2027",
+    "title": "第七届FECIMU国际电影与多媒体节 — AI短片竞赛",
+    "region": "阿根廷 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "FECIMU",
+    "start_date": "2026-10-28",
+    "deadline": "2027-02-07",
+    "timezone": "太平洋标准时间 23:59（UTC-8；FilmFreeway，北京2月8日15:59）；Festhome同日时刻未注明",
+    "eligibility": "国际/阿根廷创作者，AI短片≤22分钟含片尾，2025年1月至2027年1月完片，非西语须西语字幕；作品需具备全部权利",
+    "fee": "FilmFreeway国际组US$10、阿根廷组US$3；Festhome费率不同",
+    "prize": "最佳国际及阿根廷AI短片；数字证书及可选评审提名，非现金",
+    "official_url": "https://filmfreeway.com/fecimu",
+    "rules_url": "https://filmmakers.festhome.com/es/festival/fecimu",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "7th FECIMU International Film & Multimedia Festival — AI Shorts",
+      "region": "Argentina / Open worldwide",
+      "organizer": "FECIMU",
+      "timezone": "PST, 23:59 (UTC-8; FilmFreeway); Festhome same date, exact time unstated",
+      "eligibility": "International and Argentine creators; AI shorts ≤22 min including credits, completed Jan 2025–Jan 2027 inclusive; Spanish subtitles for other languages; all rights cleared",
+      "fee": "FilmFreeway US$10 international / US$3 Argentine; Festhome rates differ",
+      "prize": "Best international and Argentine AI short films; digital certificates and possible jury mentions; no cash stated"
+    }
+  },
+  {
+    "id": "waiff-abidjan-2027",
+    "title": "WAIFF 2027 西非阿比让AI电影节",
+    "region": "科特迪瓦 / 限十个法语非洲国家",
+    "categories": [
+      "video"
+    ],
+    "organizer": "Institut EuropIA、Studio Laffitte、DUX Côte d’Ivoire",
+    "start_date": "2026-09-24",
+    "deadline": "2027-01-15",
+    "timezone": "GMT 23:59（UTC+0，北京1月16日07:59）",
+    "eligibility": "限科特迪瓦、塞内加尔、贝宁、几内亚、马里、毛里塔尼亚、尼日尔、多哥、布基纳法索及乍得创作者（国籍/合法居住）；未成年人需监护许可；近12个月作品，AI实质参与，含短片/竖屏微剧/广告/MV/纪录片；英字幕；不可重复参加其他WAIFF分站",
+    "fee": "免费",
+    "prize": "赛道荣誉；5项推荐戛纳并须经最终审核，不保证现金、参展或差旅",
+    "official_url": "https://worldaifilmfestival.com/abidjan/",
+    "rules_url": "https://worldaifilmfestival.com/wp-content/uploads/2026/12/Reglement-WAIFF-Africa-Abidjan-2027.pdf",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "WAIFF Africa Abidjan 2027",
+      "region": "Côte d’Ivoire / Restricted to ten covered countries",
+      "organizer": "Institut EuropIA, Studio Laffitte and DUX Côte d’Ivoire",
+      "timezone": "GMT, 23:59 (UTC+0)",
+      "eligibility": "Nationals or legal residents of Côte d’Ivoire, Senegal, Benin, Guinea, Mali, Mauritania, Niger, Togo, Burkina Faso and Chad; guardian consent for minors; work within 12 months with meaningful AI, shorts/vertical series/ads/MV/documentary; embedded English subtitles advised; no simultaneous WAIFF entries",
+      "fee": "Free",
+      "prize": "Category honors; five works proposed for Cannes subject to final validation; no guaranteed cash, screening or travel"
+    }
+  },
+  {
+    "id": "cannes-ai-film-awards-2027",
+    "title": "AI Film Awards 2027 戛纳国际AI电影奖",
+    "region": "法国 / 全球开放",
+    "categories": [
+      "video"
+    ],
+    "organizer": "AI Film Awards",
+    "start_date": "2026-12-05",
+    "deadline": "2027-04-24",
+    "timezone": "太平洋夏令时间 23:59（UTC-7；FilmFreeway，北京4月25日14:59）",
+    "eligibility": "全球电影人、艺术家、团队；AI须为根本且实质创作成分；短片≤15分钟且100% AI生成，动画、MV、剧集、纪录片、广告各有时长要求；允许传统后期",
+    "fee": "US$30/类别（Gold会员US$25）",
+    "prize": "Crystal Brain 奖杯（现场领取）、数字证书；未公布现金奖",
+    "official_url": "https://www.filmawards.ai/",
+    "rules_url": "https://filmfreeway.com/Aifilmawards2027",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "AI Film Awards 2027 — French Riviera, Cannes",
+      "region": "France / Open worldwide",
+      "organizer": "AI Film Awards",
+      "timezone": "PDT, 23:59 (UTC-7; FilmFreeway)",
+      "eligibility": "Worldwide filmmakers, artists and teams; fundamental and substantial creative AI use; shorts ≤15 min and fully AI-generated, other category-specific runtimes; traditional post-production allowed",
+      "fee": "US$30/category (US$25 Gold members)",
+      "prize": "Crystal Brain trophy at ceremony and digital award certificate; no cash announced"
+    }
+  },
+  {
+    "id": "agentic-game-jam-1-2027",
+    "title": "Agentic Game Jam #1 — AI智能体网页游戏挑战",
+    "region": "全球线上",
+    "categories": [
+      "app"
+    ],
+    "organizer": "VibeAsk",
+    "start_date": "2027-01-09",
+    "deadline": "2027-01-15",
+    "timezone": "UTC 00:00:00（北京时间1月15日08:00；首版1月11日08:00）",
+    "eligibility": "全球个人或团队，1月9–11日48小时新做可玩的免费网页游戏，AI编程智能体须实质参与，披露工具及人工贡献；1月11日先交可玩版，再按反馈至1月15日更新；一队一件，VibeAsk可选",
+    "fee": "免费；无需付费、捐赠或VibeAsk账号",
+    "prize": "现金US$140（100/30/10）及另计US$300非现金测试积分；支付方式待主办落实、受地区法律限制",
+    "official_url": "https://itch.io/jam/agentic-game-jam-1",
+    "rules_url": "https://itch.io/jam/agentic-game-jam-1",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "Agentic Game Jam #1 — AI Agent Browser Games",
+      "region": "Global online",
+      "organizer": "VibeAsk",
+      "timezone": "UTC 00:00:00 (Jan 15); first build Jan 11 00:00 UTC",
+      "eligibility": "Worldwide solo or teams; build a new free browser game in 48 hours January 9–11, meaningful AI coding agent use and disclosure; first playable by Jan 11, improve with feedback until Jan 15; one entry per team, VibeAsk optional",
+      "fee": "Free, no purchase, donation or VibeAsk registration",
+      "prize": "US$140 monetary prizes (100/30/10) plus separate US$300 noncash playtest credits; payout methods pending and subject to applicable law"
+    }
+  },
+  {
+    "id": "one-odd-rule-ai-game-jam-1-2027",
+    "title": "One Odd Rule #1 AI 游戏创作赛",
+    "region": "全球线上 / 地方法律及支付限制",
+    "categories": [
+      "app"
+    ],
+    "organizer": "Sven Ferber (Erathul)",
+    "start_date": "2027-01-15",
+    "deadline": "2027-01-25",
+    "timezone": "UTC 18:00:00（北京时间1月26日02:00）",
+    "eligibility": "13+个人或团队，未成年人监护许可及代收；比赛期间原创免费网页游戏，必须融合主题和规则、实质生成AI并披露；不接受旧原型或跨jam投稿，每人/队一件",
+    "fee": "免费",
+    "prize": "唯一现金一等奖EUR100（并列均分）；其余为数字荣誉，须满足资格及支付条款",
+    "official_url": "https://oneoddrule.com/",
+    "rules_url": "https://itch.io/jam/ai-game-jam-one-odd-rule-1",
+    "verified_on": "2027-01-02",
+    "en": {
+      "title": "One Odd Rule #1 — AI Game Jam",
+      "region": "Global online / legal and payout restrictions",
+      "organizer": "Sven Ferber (Erathul)",
+      "timezone": "UTC 18:00:00",
+      "eligibility": "Solo or teams aged 13+, guardian permission/payout for minors; new free browser game during jam, theme and rule must affect play, meaningful generative AI and disclosure; no old prototype or cross-jam entry, one per person/team",
+      "fee": "Free",
+      "prize": "EUR100 total first-place cash prize (split if tied); other digital honors, subject to eligibility and payout terms"
+    }
   }
 ]

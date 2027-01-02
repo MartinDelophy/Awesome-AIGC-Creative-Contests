@@ -159,6 +159,22 @@ URL:https://www.piclumen.com/piclumen-happywan-creator-challenge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agentic-game-jam-1-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Agentic Game Jam #1 — AI Agent Browser Games
+DESCRIPTION:Worldwide solo or teams\; build a new free browser game in 48 h
+ ours January 9–11\, meaningful AI coding agent use and disclosure\; firs
+ t playable by Jan 11\, improve with feedback until Jan 15\; one entry per 
+ team\, VibeAsk optional\nTime zone: UTC 00:00:00 (Jan 15)\; first build Ja
+ n 11 00:00 UTC\nFee: Free\, no purchase\, donation or VibeAsk registration
+ \nPrize: US$140 monetary prizes (100/30/10) plus separate US$300 noncash p
+ laytest credits\; payout methods pending and subject to applicable law
+URL:https://itch.io/jam/agentic-game-jam-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:indian-pixels-ai-film-2026-27@awesome-aigc-creative-contests
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -170,6 +186,22 @@ DESCRIPTION:India residents\, 18+ or minors with guardian consent\; new 1
  award has separate tool requirement\nPrize: INR 230\,000 total cash\; INR 
  100\,000 best film\; INR 50\,000 platform award
 URL:https://www.indianpixels.com/ai-film-festival
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waiff-abidjan-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: WAIFF Africa Abidjan 2027
+DESCRIPTION:Nationals or legal residents of Côte d’Ivoire\, Senegal\, Be
+ nin\, Guinea\, Mali\, Mauritania\, Niger\, Togo\, Burkina Faso and Chad\; 
+ guardian consent for minors\; work within 12 months with meaningful AI\, s
+ horts/vertical series/ads/MV/documentary\; embedded English subtitles advi
+ sed\; no simultaneous WAIFF entries\nTime zone: GMT\, 23:59 (UTC+0)\nFee: 
+ Free\nPrize: Category honors\; five works proposed for Cannes subject to f
+ inal validation\; no guaranteed cash\, screening or travel
+URL:https://worldaifilmfestival.com/abidjan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -204,6 +236,39 @@ DESCRIPTION:Individuals or teams with personal Qwen Work accounts\; 30 sec
  d prize 300\,000 credits\, MacBook Neo\, DJI Pocket 4 and Qwen Note A1\; n
  oncash
 URL:https://poweroftaste.qwenwork.host/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdec-baidu-s5-interactive-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Deadline: China Creative Challenges × Baidu S5 AI Interactive Cont
+ ent Contest
+DESCRIPTION:Current higher education / vocational college students in China
+  and abroad\; dual submission\; ≥30 sec video and ≥50% core AI\, H5 ga
+ me ZIP ≤50 MB\, ≥10 min interactive drama with ≥5 nodes and ≥2 end
+ ings\; allow ~3 business days for game review\nTime zone: Baidu upload by 
+ Jan 23\, exact time not stated\; CDEC synced entry Jan 25 at 17:00 China t
+ ime\nFee: Free\nPrize: Planned pre-tax cash CNY275\,000 (award counts may 
+ vary)\; top interactive game CNY100\,000\; top video and drama CNY20\,000 
+ each
+URL:https://cdec.org.cn/articleDetail/2552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:one-odd-rule-ai-game-jam-1-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: One Odd Rule #1 — AI Game Jam
+DESCRIPTION:Solo or teams aged 13+\, guardian permission/payout for minors\
+ ; new free browser game during jam\, theme and rule must affect play\, mea
+ ningful generative AI and disclosure\; no old prototype or cross-jam entry
+ \, one per person/team\nTime zone: UTC 18:00:00\nFee: Free\nPrize: EUR100 
+ total first-place cash prize (split if tied)\; other digital honors\, subj
+ ect to eligibility and payout terms
+URL:https://oneoddrule.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -283,6 +348,23 @@ DESCRIPTION:Worldwide\; named human author responsible for AI-assisted work
  ; waiver applications available\nPrize: Grand\, category and special honor
  s\; prize amounts announced after submissions close
 URL:https://insilicoawards.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fecimu-ai-short-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: 7th FECIMU International Film & Multimedia Festival — A
+ I Shorts
+DESCRIPTION:International and Argentine creators\; AI shorts ≤22 min incl
+ uding credits\, completed Jan 2025–Jan 2027 inclusive\; Spanish subtitle
+ s for other languages\; all rights cleared\nTime zone: PST\, 23:59 (UTC-8\
+ ; FilmFreeway)\; Festhome same date\, exact time unstated\nFee: FilmFreewa
+ y US$10 international / US$3 Argentine\; Festhome rates differ\nPrize: Bes
+ t international and Argentine AI short films\; digital certificates and po
+ ssible jury mentions\; no cash stated
+URL:https://filmfreeway.com/fecimu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -571,6 +653,21 @@ DESCRIPTION:Worldwide filmmakers/teams\; short films 3–10 min\, longer wo
  50/£25\nPrize: Top 10 selection\, awards and laurels\; no confirmed cash 
  or sponsored prize
 URL:https://filmfreeway.com/UKFilmAI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cannes-ai-film-awards-2027@awesome-aigc-creative-contests
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Deadline: AI Film Awards 2027 — French Riviera\, Cannes
+DESCRIPTION:Worldwide filmmakers\, artists and teams\; fundamental and subs
+ tantial creative AI use\; shorts ≤15 min and fully AI-generated\, other 
+ category-specific runtimes\; traditional post-production allowed\nTime zon
+ e: PDT\, 23:59 (UTC-7\; FilmFreeway)\nFee: US$30/category (US$25 Gold memb
+ ers)\nPrize: Crystal Brain trophy at ceremony and digital award certificat
+ e\; no cash announced
+URL:https://www.filmawards.ai/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
