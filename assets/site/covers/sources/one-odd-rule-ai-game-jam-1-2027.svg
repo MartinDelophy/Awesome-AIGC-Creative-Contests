@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<defs><radialGradient id="bg"><stop stop-color="#342955"/><stop offset="1" stop-color="#09091c"/></radialGradient><linearGradient id="top" x2="0" y2="1"><stop stop-color="#abbcda"/><stop offset="1" stop-color="#60799a"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff7b2"/><stop offset="1" stop-color="#f6a22c"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<path fill="url(#bg)" d="M0 0H960V540H0Z"/><ellipse cx="500" cy="432" rx="335" ry="35" fill="#030314" opacity=".55" filter="url(#g)"/>
+<g stroke="#7c99c1" stroke-width="1.5" opacity=".25" fill="none"><path d="M0 415L480 145 960 415M0 453L480 183 960 453M0 491L480 221 960 491M0 529L480 259 960 529"/><path d="M-150 540L480 180 1110 540M-20 540L480 255 980 540M110 540L480 330 850 540"/></g>
+<g stroke="#293754" stroke-width="2" stroke-linejoin="round">
+<path fill="#344c72" d="M100 307L252 395V449L100 361Z"/><path fill="#203452" d="M252 395L406 307V361L252 449Z"/><path fill="url(#top)" d="M100 307L252 219 406 307 252 395Z"/>
+<path fill="#344c72" d="M406 307L560 395V449L406 361Z"/><path fill="#203452" d="M560 395L714 307V361L560 449Z"/><path fill="url(#top)" d="M406 307L560 219 714 307 560 395Z"/>
+<path fill="#344c72" d="M252 219L406 307V361L252 273Z"/><path fill="#203452" d="M406 307L560 219V273L406 361Z"/><path fill="url(#top)" d="M252 219L406 131 560 219 406 307Z"/>
+<path fill="#344c72" d="M560 219L714 307V361L560 273Z"/><path fill="#203452" d="M714 307L868 219V273L714 361Z"/><path fill="url(#top)" d="M560 219L714 131 868 219 714 307Z"/>
+<path fill="#344c72" d="M406 131L560 219V273L406 185Z"/><path fill="#203452" d="M560 219L714 131V185L560 273Z"/><path fill="url(#top)" d="M406 131L560 43 714 131 560 219Z"/>
+</g>
+<g fill="none" stroke="#d6f0ff" stroke-width="3" opacity=".35"><path d="M138 307l114-66 116 66-116 66zM292 219l114-66 116 66-116 66zM444 131l116-66 116 66-116 66zM444 307l116-66 116 66-116 66zM599 219l115-66 116 66-116 66z"/></g>
+<ellipse cx="560" cy="294" rx="80" ry="28" fill="#f59c29" opacity=".7" filter="url(#g)"/>
+<g stroke-linejoin="round" stroke="#d47d20" stroke-width="1.5"><path fill="#e39724" d="M494 214l66 38v70l-66-38z"/><path fill="#c45227" d="M560 252l66-38v70l-66 38z"/><path fill="url(#gold)" d="M494 214l66-38 66 38-66 38z"/></g>
+<path fill="none" stroke="#fff4b2" stroke-width="6" stroke-linecap="round" d="M540 212l17 11 27-22"/><g stroke="#f4cf91" fill="none" opacity=".7"><circle cx="560" cy="247" r="93" stroke-dasharray="5 16"/><circle cx="560" cy="247" r="110" stroke-dasharray="70 80"/></g>
+</svg>
