@@ -53,6 +53,7 @@ const artwork = new Map([
 ]);
 // New editorial cover assets are named by stable contest ID. Keep the
 // historical artwork map and featured ordering unchanged.
+// Dedicated local artwork, including licensed editorial images (see covers/SOURCES.md).
 const generatedArtwork = new Set([
   'handan-heshibi-aigc-2026',
   'qwen-power-of-taste-2027',
@@ -79,11 +80,6 @@ const generatedArtwork = new Set([
   'nextsound-ai-music-2026',
   'vibegame-ai-jam-1-2027',
   'fundex-beyond-prompt-2027',
-]);
-// Temporary, explicit backlog from the already-published January 1 batch.
-// Retire each ID when its dedicated assets are registered (or it expires).
-// Unregistered records never borrow another contest's image or preview.
-const pendingArtwork = new Set([
   'sapporo-ai-film-festival-2027',
   'bochnia-ai-film-festival-2027',
   'uk-film-ai-awards-2027',
@@ -92,11 +88,21 @@ const pendingArtwork = new Set([
   'mdesignweek-aigc-2027',
   'numeracy-ai-poetry-2027',
   'world-ai-music-festival-jan-2027',
+  'cdec-baidu-s5-interactive-2027',
+  'fecimu-ai-short-2027',
+  'waiff-abidjan-2027',
+  'cannes-ai-film-awards-2027',
+  'agentic-game-jam-1-2027',
+  'one-odd-rule-ai-game-jam-1-2027',
   'prix-ars-electronica-music-sound-performance-2027',
   'dbew-ai-future-design-2027',
   'webq3-browser-game-jam-2027',
   'aimee-awards-2026-27',
+  'toronto-ai-new-wave-2027',
+  'duomika-ai-game-jam-2-2027',
 ]);
+// Keep runtime fallback for unregistered records; checked-in contests must have art.
+const pendingArtwork = new Set();
 export const hasDedicatedArtwork = row => artwork.has(row.id) || generatedArtwork.has(row.id);
 export const isArtworkPending = row => pendingArtwork.has(row.id);
 export function art(row) {

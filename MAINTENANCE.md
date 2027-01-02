@@ -19,7 +19,7 @@ GitHub Pages serves [the directory](https://martindelophy.github.io/Awesome-AIGC
 
 Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open [the local site](http://127.0.0.1:8000/). Run `node --test tests/site.test.mjs` (Node.js 24; on Node.js 22 use `node --experimental-default-type=module --test tests/site.test.mjs`) to check the directory, deadline logic, media paths and individual calendar exports.
 
-网站直接读取已发布的赛事数据，无需单独构建。新增赛事须提供独立创意封面：为每个新增赛事生成与赛事主题相关、无文字或主办方标志的原创横图，避免重复构图和配图；将原图处理为同名 WebP（建议 960×540）与静音 MP4（640×360、24 fps、6秒，使用该图的缓慢推拉即可）放入 `assets/site/covers/`，文件名使用稳定的赛事 ID，在 `assets/site/catalog.js` 的 `generatedArtwork` 中登记。旧版 `artwork` 对应原有封面并保留不变；未登记赛事严禁复用旧封面或预览；对已发布但暂缺封面的赛事，使用明确标记的无图卡片。2027 年 1 月 1 日已合并的 12 个暂缺 ID 明确登记在 `pendingArtwork`，仅作本批临时补图清单；不为未登记新赛事自动放宽检查，补齐后移出待补清单并登记专属媒体。可运行 `bash scripts/render_contest_cover.sh <赛事ID> <原图路径>` 导出媒体；提交前运行上述 Node 站点测试检查所有发布记录的文件、路径和内容哈希唯一性。待审与已过期赛事无需生成新封面。站内封面和短片是为本项目制作的 AI 辅助创意配图，并非主办方官方海报，赛事信息以主办方发布的规则为准。字体与图标许可随文件保存在 `assets/site/fonts/` 和 `assets/site/icons/`。
+网站直接读取已发布的赛事数据，无需单独构建。每个正式发布赛事（含扩展赛事）必须配有独立、契合主题的 16:9 横向封面和对应静音预览，不能复用其他赛事图片，也不能以无图卡片代替完成的封面。优先使用明确允许再发布的官方宣传图、具备可核实授权的网络图片，或原创视觉作品。第三方图片应在 [封面来源与授权](assets/site/covers/SOURCES.md) 中记录原作品、作者、来源链接、授权条款和修改说明；遵守署名与相同方式共享要求，不将第三方媒体声明为 MIT。未经明确许可的素材不能使用，不盗链、不误称普通配图为官方海报。按稳定赛事 ID 命名同名 WebP（960×540）与静音 MP4（640×360、24 fps、6 秒）置于 `assets/site/covers/`，登记在 `assets/site/catalog.js` 的 `generatedArtwork` 集合中。可运行 `bash scripts/render_contest_cover.sh <赛事ID> <原图路径>` 导出媒体。保留旧版 `artwork` 中已有的独立封面；运行时未知 ID 仍安全显示无图，但站点测试必须拒绝所有已发布的缺图或待补 ID。新增数据及其专属媒体一同提交，通过 Node 站点测试（文件、路径、内容哈希唯一性）后方可发布。待审与已过期赛事无需新增封面。字体与图标许可随文件保存在 `assets/site/fonts/` 和 `assets/site/icons/`。
 
 ## Discovery and review / 发现与审核
 

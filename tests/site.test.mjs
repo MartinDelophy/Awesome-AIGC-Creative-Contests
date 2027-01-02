@@ -17,7 +17,7 @@ const sample = {
     fee:'Free', eligibility:'Individuals', prize:'Souvenir' },
 };
 
-test('each record has unique dedicated media or an explicitly tracked temporary missing cover', () => {
+test('each record has unique dedicated media and no pending cover', () => {
   const manifest = json('data/opportunities/manifest.json');
   const rows = json('data/contests.json').concat(...manifest.datasets.map(d=>json('data/opportunities/'+d.path)));
   const posterPaths = new Set();
@@ -25,11 +25,7 @@ test('each record has unique dedicated media or an explicitly tracked temporary 
   const previewHashes = new Set();
   for (const row of rows) {
     assert.ok(isRecord(row),row.id);
-    if (isArtworkPending(row)) {
-      assert.equal(hasDedicatedArtwork(row), false, 'Remove completed cover from backlog: ' + row.id);
-      assert.equal(art(row), null, 'Pending contest must never reuse another cover: ' + row.id);
-      continue;
-    }
+    assert.equal(isArtworkPending(row), false, 'Published contest must have a cover: ' + row.id);
     assert.ok(hasDedicatedArtwork(row), "Missing dedicated cover registration: " + row.id);
     const poster = art(row);
     assert.ok(existsSync(new URL(poster,root)),poster);
